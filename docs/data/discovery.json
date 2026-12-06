@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T15:28:37+00:00",
- "tracked": 324,
+ "generated_at": "2026-12-06T17:24:31+00:00",
+ "tracked": 328,
  "total": 419,
  "results": [
   {
@@ -41,7 +41,7 @@
   {
    "source": null,
    "unsupported": null,
-   "careers_url": null,
+   "careers_url": "https://www.allen.in/careers",
    "notes": [],
    "name": "ALLEN Digital"
   },
@@ -127,8 +127,11 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
-   "name": "Atomicwork",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.atomicwork.com/company/careers",
+   "notes": [],
+   "name": "Atomicwork"
   },
   {
    "source": null,
@@ -178,13 +181,13 @@
    },
    "verify": {
     "ok": true,
-    "total": 28,
-    "india": 28,
+    "total": 29,
+    "india": 29,
     "via": "http",
     "sample": [
+     "Group Product Manager - Enterprise Data Products",
      "Full Stack Engineer II",
-     "Release & Change Engineer",
-     "Account Executive-Delhi"
+     "Release & Change Engineer"
     ]
    },
    "via": "careers page",
@@ -337,7 +340,7 @@
    "unsupported": null,
    "careers_url": "https://clevertap.com/careers/",
    "notes": [
-    "darwinbox found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:311:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:318:18)\n    at U"
+    "darwinbox found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at U"
    ],
    "name": "CleverTap"
   },
@@ -449,8 +452,11 @@
    "name": "Coschool"
   },
   {
-   "name": "Country Delight",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Country Delight"
   },
   {
    "name": "Coursera",
@@ -566,8 +572,33 @@
    "name": "Delhivery"
   },
   {
-   "name": "Delta Air Lines",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": {
+    "type": "dom",
+    "url": "https://delta.avature.net/en_US/careers/SearchJobs",
+    "found_count": 30,
+    "sample_titles": [
+     "Ad Products Lead, Media Network",
+     "Share",
+     "Share Ad Products Lead, Media Network with LinkedIn",
+     "Ad Products Senior Analyst, Media Network",
+     "Share"
+    ]
+   },
+   "verify": {
+    "ok": true,
+    "total": 30,
+    "india": 0,
+    "via": "browser",
+    "sample": [
+     "Ad Products Lead, Media Network",
+     "Share",
+     "Share Ad Products Lead, Media Network with LinkedIn"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://delta.avature.net/en_US/careers/SearchJobs",
+   "notes": [],
+   "name": "Delta Air Lines"
   },
   {
    "source": {
@@ -599,8 +630,47 @@
    "name": "Delta Exchange"
   },
   {
-   "name": "Dezerv",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": {
+    "type": "api",
+    "url": "https://nexus.dezerv.in/app-server/v1/job-postings?limit=500&sourceId=1",
+    "method": "GET",
+    "items_path": [
+     "data"
+    ],
+    "fields": {
+     "title": "designation",
+     "id": "id",
+     "url": "jobDetailUrl"
+    },
+    "headers": {
+     "x-device-id": "27f37224-a2fe-40d8-9ec8-85a4ca2827d3",
+     "accept": "application/json"
+    },
+    "page_url": "https://www.dezerv.in/careers/",
+    "sample_titles": [
+     "Business Development Associate",
+     "Head Of IT",
+     "Product Manager",
+     "Security Engineer",
+     "DevOps Engineer"
+    ],
+    "found_count": 19
+   },
+   "verify": {
+    "ok": true,
+    "total": 19,
+    "india": 17,
+    "via": "http",
+    "sample": [
+     "Business Development Associate",
+     "Head Of IT",
+     "Product Manager"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.dezerv.in/careers/",
+   "notes": [],
+   "name": "Dezerv"
   },
   {
    "name": "DigiCert",
@@ -618,8 +688,28 @@
    "name": "District"
   },
   {
-   "name": "Docusign",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": {
+    "type": "jibe",
+    "base": "https://careers.docusign.com",
+    "found_on": "https://careers.docusign.com/careers-home"
+   },
+   "verify": {
+    "ok": true,
+    "total": 115,
+    "india": 34,
+    "via": "http",
+    "sample": [
+     "Process Transformation Director",
+     "Process Transformation Director",
+     "Process Transformation Director"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.docusign.com/careers-home",
+   "notes": [
+    "suggested workday didn't work: Error: Page.evaluate: TypeError: Failed to fetch\n    at https://app.jibecdn.com/prod/search-bar/0.2.83/polyfills.js:1:40997\n    at Vt.p.<computed> (https://app.jibecdn"
+   ],
+   "name": "Docusign"
   },
   {
    "name": "DoorDash",
@@ -637,7 +727,7 @@
    "unsupported": null,
    "careers_url": "https://www.dreamsports.group/lifeatdreamsports",
    "notes": [
-    "lever found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:311:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:318:18)\n    at U"
+    "lever found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at U"
    ],
    "name": "Dream11"
   },
@@ -695,8 +785,8 @@
    "via": "browser",
    "careers_url": "https://app.eightfold.ai/careers?start=0&pid=68763888174&sort_by=hot",
    "notes": [
-    "suggested eightfold didn't work: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:311:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:318:18)\n    at U",
-    "eightfold found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:311:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:318:18)\n    at U"
+    "suggested eightfold didn't work: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at U",
+    "eightfold found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at U"
    ],
    "name": "Eightfold"
   },
@@ -732,8 +822,11 @@
    "name": "Emergent"
   },
   {
-   "name": "Emiza Inc.",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Emiza Inc."
   },
   {
    "name": "Ericsson",
@@ -1075,8 +1168,11 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
-   "name": "Gupshup",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.gupshup.ai:443/careers",
+   "notes": [],
+   "name": "Gupshup"
   },
   {
    "source": null,
@@ -1395,7 +1491,7 @@
   {
    "source": null,
    "unsupported": null,
-   "careers_url": "https://www.kissht.com/careers/jobs",
+   "careers_url": "https://www.kissht.com/careers",
    "notes": [],
    "name": "Kissht"
   },
@@ -1411,8 +1507,11 @@
    "name": "Kotak Mahindra Bank"
   },
   {
-   "name": "Kulu",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://erikkulu.com",
+   "notes": [],
+   "name": "Kulu"
   },
   {
    "source": null,
@@ -1483,8 +1582,11 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
-   "name": "Media.net",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.media.net/",
+   "notes": [],
+   "name": "Media.net"
   },
   {
    "name": "MeltPlan",
@@ -1613,7 +1715,7 @@
    "via": "browser",
    "careers_url": "https://mygate.darwinbox.in/ms/candidatev2/main/careers/home",
    "notes": [
-    "darwinbox found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:311:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:318:18)\n    at U"
+    "darwinbox found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at U"
    ],
    "name": "Mygate"
   },
@@ -1678,8 +1780,11 @@
    "name": "NatWest Group"
   },
   {
-   "name": "Navi",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://navi.com:443/careers",
+   "notes": [],
+   "name": "Navi"
   },
   {
    "name": "NetApp",
@@ -1709,8 +1814,11 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
-   "name": "noon",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "noon"
   },
   {
    "source": {
@@ -1796,8 +1904,11 @@
    "name": "Observe.AI"
   },
   {
-   "name": "Obvitree",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Obvitree"
   },
   {
    "source": null,
@@ -1811,8 +1922,11 @@
    "name": "Octave"
   },
   {
-   "name": "OLX India",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.olx.in/",
+   "notes": [],
+   "name": "OLX India"
   },
   {
    "name": "Omnissa",
@@ -1938,7 +2052,7 @@
     "type": "oracle_hcm",
     "host": "evac.fa.us2.oraclecloud.com",
     "site": "CX_1",
-    "found_on": "https://providence.jobs/"
+    "found_on": "https://providence.jobs/jobs/"
    },
    "verify": {
     "ok": true,
@@ -1951,8 +2065,8 @@
      "Rehabilitation Aide"
     ]
    },
-   "via": "careers page",
-   "careers_url": "https://providence.jobs/",
+   "via": "browser",
+   "careers_url": "https://providence.jobs/jobs/",
    "notes": [],
    "name": "Providence India"
   },
@@ -1965,8 +2079,11 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
-   "name": "PW (PhysicsWallah)",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "PW (PhysicsWallah)"
   },
   {
    "source": null,
@@ -2061,8 +2178,11 @@
    "name": "Recykal.com"
   },
   {
-   "name": "Redpin",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Redpin"
   },
   {
    "name": "Rippling",
@@ -2085,7 +2205,7 @@
   {
    "source": null,
    "unsupported": null,
-   "careers_url": null,
+   "careers_url": "https://rupeek.com/careers",
    "notes": [],
    "name": "Rupeek"
   },
@@ -2115,7 +2235,7 @@
   {
    "source": null,
    "unsupported": null,
-   "careers_url": null,
+   "careers_url": "https://www.scapia.cards/careers",
    "notes": [],
    "name": "Scapia"
   },
@@ -2182,8 +2302,11 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
-   "name": "ShopDeck",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://shopdeck.com?utm_campaign=Invalid%20Web%20Prefix%20for%20Seller&utm_medium=weberror&utm_source=careers.shopdeck.com&utm_content=%7B%22headers%22:%7B%22connection%22:%22upgrade%22,%22host%22:%22careers.shopdeck.com%22,%22x-nginx-proxy%22:%22true%22,%22x-real-ip%22:%2220.246.55.5%22,%22x-forwarded-for%22:%2220.246.55.5%22,%22x-forwarded-proto%22:%22https%22,%22x-wm-forwarded-proto%22:%22https%22,%22user-agent%22:%22Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0.0.0%20Safari/537.36%22,%22accept-encoding%22:%22gzip,%20deflate%22,%22accept%22:%22text/html,application/json;q=0.9,*/*;q=0.8%22,%22accept-language%22:%22en-US,en;q=0.9%22%7D,%22additionalHeaders%22:%7B%22wm_visitor_id%22:%22e86ecaabf5db443d82977a6d842bab34%22,%22wm_lang%22:%22en%22,%22wm_platform%22:%22web%22,%22wm_device_type%22:%22desktop%22,%22wm_seller_website%22:%22careers.shopdeck.com%22,%22wm_viewport%22:%22desktop%22%7D%7D",
+   "notes": [],
+   "name": "ShopDeck"
   },
   {
    "source": {
@@ -2318,8 +2441,11 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
-   "name": "super.money",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "super.money"
   },
   {
    "name": "Sureify",
@@ -2330,10 +2456,42 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
-   "source": null,
-   "unsupported": null,
-   "careers_url": "https://careers.t-mobile.com/",
-   "notes": [],
+   "source": {
+    "type": "api",
+    "url": "https://api.paradox.ai/api/v3/widget/slciskbvcazgzobolbpd/w/rules?referrer=https:%2F%2Fcareers.t-mobile.com%2F&widget_page_url=https:%2F%2Fcareers.t-mobile.com%2Fjobs",
+    "method": "GET",
+    "items_path": [
+     "widget_targets"
+    ],
+    "fields": {
+     "title": "name"
+    },
+    "headers": {
+     "accept": "application/json, text/plain, */*"
+    },
+    "page_url": "https://careers.t-mobile.com/jobs",
+    "sample_titles": [
+     "Job Search & Candidate Care Only",
+     "Mobile Associate & Care & Virtual Retail C2A & Intern"
+    ],
+    "found_count": 2,
+    "browser": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 2,
+    "india": 0,
+    "via": "browser",
+    "sample": [
+     "Job Search & Candidate Care Only",
+     "Mobile Associate & Care & Virtual Retail C2A & Intern"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://careers.t-mobile.com/jobs",
+   "notes": [
+    "workday found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at U"
+   ],
    "name": "T-Mobile"
   },
   {
@@ -2384,8 +2542,11 @@
    "name": "Teachmint"
   },
   {
-   "name": "TechMojo Solutions",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://techmojo.com/company/careers/",
+   "notes": [],
+   "name": "TechMojo Solutions"
   },
   {
    "source": {
@@ -2673,9 +2834,9 @@
   {
    "source": null,
    "unsupported": null,
-   "careers_url": "https://www.wayfair.com/careers/jobs",
+   "careers_url": null,
    "notes": [
-    "suggested greenhouse didn't work: Error: Page.evaluate: TypeError: Failed to fetch\n    at https://client.px-cloud.net/PX3Vk96I6i/main.min.js:4:97672\n    at eval (eval at evaluate (:311:30), <anonymous>",
+    "suggested greenhouse didn't work: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at U",
     "suggested workday didn't work: Blocked: HTTP 401 from https://wayfair.wd1.myworkdayjobs.com/wday/cxs/wayfair/Wayfair_Careers/jobs"
    ],
    "name": "Wayfair"
@@ -2716,7 +2877,7 @@
   {
    "source": null,
    "unsupported": null,
-   "careers_url": "https://www.zact.ai/careers",
+   "careers_url": null,
    "notes": [],
    "name": "Zact"
   },
