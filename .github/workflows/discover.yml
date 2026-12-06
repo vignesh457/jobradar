@@ -1,0 +1,55 @@
+name: Discover career sites
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "new = companies not found yet; retry = also retry 'not found'; all = re-check everyone"
+        default: retry
+        type: choice
+        options: [new, retry, all]
+  schedule:
+    - cron: "41 2 * * 0"   # weekly (Sunday 08:11 IST): retry companies not found, catch careers-site changes
+  push:
+    paths: ["config/companies.yaml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jobradar-data
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+      - run: python -m playwright install --with-deps chromium
+      - name: Find each company's careers system (search + browser network sniffing) and test it
+        run: |
+          MODE="${{ inputs.mode }}"
+          FLAG=""
+          if [ "$MODE" = "retry" ] || [ "${{ github.event_name }}" = "schedule" ]; then FLAG="--retry"; fi
+          if [ "$MODE" = "all" ]; then FLAG="--all"; fi
+          python scripts/discover.py $FLAG --workers 10 --browser-workers 3
+      - name: Fetch jobs with the updated list
+        run: python scripts/fetch_jobs.py --workers 12 --browser-workers 3
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "job-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/companies.yaml docs/data
+          git diff --cached --quiet || git commit -m "Discover career sites $(date -u +'%Y-%m-%d')"
+          git pull --rebase -X theirs && git push

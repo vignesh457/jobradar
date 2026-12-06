@@ -1,0 +1,2841 @@
+{
+ "generated_at": "2026-12-06T15:28:37+00:00",
+ "tracked": 324,
+ "total": 419,
+ "results": [
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "abacus",
+    "found_on": "name guess",
+    "india_jobs": 4,
+    "total_jobs": 32
+   },
+   "verify": {
+    "ok": true,
+    "total": 32,
+    "india": 4,
+    "via": "http",
+    "sample": [
+     "Analyst, Cybersecurity",
+     "Analyst, Enterprise Service Desk",
+     "Coordinator, People Operations"
+    ]
+   },
+   "via": "name guess",
+   "careers_url": "name guess",
+   "notes": [],
+   "name": "Abacus.AI"
+  },
+  {
+   "name": "Accordion India",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Algoquant"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "ALLEN Digital"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "alteryx.wd108.myworkdayjobs.com",
+    "tenant": "alteryx",
+    "site": "AlteryxCareers",
+    "found_on": "https://www.alteryx.com/about-us/careers"
+   },
+   "verify": {
+    "ok": true,
+    "total": 9,
+    "india": 9,
+    "via": "http",
+    "sample": [
+     "Customer Success Manager",
+     "Sr. AI Data Engineer",
+     "Sr. Technical Writer"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.alteryx.com/about-us/careers",
+   "notes": [],
+   "name": "Alteryx"
+  },
+  {
+   "name": "Altimetrik",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "amadeus.wd502.myworkdayjobs.com",
+    "tenant": "amadeus",
+    "site": "jobs",
+    "found_on": "https://amadeus.wd502.myworkdayjobs.com/jobs"
+   },
+   "verify": {
+    "ok": true,
+    "total": 13,
+    "india": 13,
+    "via": "http",
+    "sample": [
+     "QA Engineer (SDET)",
+     "Software Development Engineer - Java",
+     "Product Definition Analyst"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://amadeus.wd502.myworkdayjobs.com/jobs",
+   "notes": [
+    "suggested workday didn't work: HTTPError: HTTP 422 from https://amadeus.wd3.myworkdayjobs.com/wday/cxs/amadeus/jobs/jobs"
+   ],
+   "name": "Amadeus"
+  },
+  {
+   "name": "Amdocs",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "apna",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Arctic Wolf",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Arista Networks",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Arkahub"
+  },
+  {
+   "name": "Ather Energy",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Atomicwork",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://avaamo.ai/career",
+   "notes": [],
+   "name": "Avaamo"
+  },
+  {
+   "name": "Barclays",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.beacon.li/careers",
+   "notes": [],
+   "name": "Beacon.li"
+  },
+  {
+   "name": "bigbasket",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.birlapivot.com/careers",
+   "notes": [],
+   "name": "Birla Pivot"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.eternal.com/careers/",
+   "notes": [],
+   "name": "Blinkit"
+  },
+  {
+   "name": "Blue Yonder",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "jibe",
+    "base": "https://jobs.booking.com",
+    "found_on": "https://jobs.booking.com/booking/jobs"
+   },
+   "verify": {
+    "ok": true,
+    "total": 28,
+    "india": 28,
+    "via": "http",
+    "sample": [
+     "Full Stack Engineer II",
+     "Release & Change Engineer",
+     "Account Executive-Delhi"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://jobs.booking.com/booking/jobs",
+   "notes": [
+    "suggested workday didn't work: HTTPError: HTTP 422 from https://bookinggroup.wd3.myworkdayjobs.com/wday/cxs/bookinggroup/BookingCom/jobs"
+   ],
+   "name": "Booking.com"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.brightmoney.co/careers",
+   "notes": [],
+   "name": "Bright Money"
+  },
+  {
+   "name": "Bristol Myers Squibb",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Capillary Technologies",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "api",
+    "url": "https://careers.kula.ai/api/internal/ats_job_posts?accountName=cashfree&page=1&type=ats_job_post.index&items=99",
+    "method": "GET",
+    "items_path": [
+     "data"
+    ],
+    "fields": {
+     "title": "title",
+     "id": "id"
+    },
+    "headers": {
+     "accept": "*/*",
+     "x-request-id": "31889961-cd12-443b-9357-bf0cc2c15a47"
+    },
+    "page_url": "https://www.cashfree.com/careers/#open-positions",
+    "paging": {
+     "where": "query",
+     "path": [
+      "page"
+     ],
+     "kind": "page",
+     "start": 1,
+     "size": null
+    },
+    "sample_titles": [
+     "Security Engineer-2",
+     "Software Development Engineer 1",
+     "Software Development Engineer 3",
+     "Software Development Engineer 2",
+     "Security Compliance Specialist"
+    ],
+    "found_count": 36
+   },
+   "verify": {
+    "ok": true,
+    "total": 36,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "Security Engineer-2",
+     "Software Development Engineer 1",
+     "Software Development Engineer 3"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.cashfree.com/careers/#open-positions",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Cashfree Payments"
+  },
+  {
+   "name": "Centific",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.linkedin.com/company/chargebee/jobs/",
+   "notes": [],
+   "name": "Chargebee Technologies Pvt. Ltd."
+  },
+  {
+   "name": "Chubb",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "ciena.wd5.myworkdayjobs.com",
+    "tenant": "ciena",
+    "site": "Careers",
+    "found_on": "https://ciena.wd5.myworkdayjobs.com/Careers"
+   },
+   "verify": {
+    "ok": true,
+    "total": 11,
+    "india": 11,
+    "via": "http",
+    "sample": [
+     "Compliance Operations & Technology Analyst",
+     "Insider Risk Specialist (Corporate Security)",
+     "Talent Sourcer - 6 Months contract Role"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://ciena.wd5.myworkdayjobs.com/Careers",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Ciena"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Circles"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://clairlabs.ai/careers",
+   "notes": [],
+   "name": "ClairLabs"
+  },
+  {
+   "name": "Clario",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Clazar"
+  },
+  {
+   "name": "Cleartrip",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://clevertap.com/careers/",
+   "notes": [
+    "darwinbox found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:311:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:318:18)\n    at U"
+   ],
+   "name": "CleverTap"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "cloudera.wd5.myworkdayjobs.com",
+    "tenant": "cloudera",
+    "site": "External_Career",
+    "found_on": "https://www.cloudera.com/careers.html"
+   },
+   "verify": {
+    "ok": true,
+    "total": 2,
+    "india": 2,
+    "via": "http",
+    "sample": [
+     "Presales Solutions Engineer",
+     "Solutions Architect"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.cloudera.com/careers.html",
+   "notes": [],
+   "name": "Cloudera"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://codebasics.io/",
+   "notes": [],
+   "name": "Codebasics"
+  },
+  {
+   "name": "Coforge",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.cohesity.com/",
+   "notes": [],
+   "name": "Cohesity"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://coindcx.com/about-us",
+   "notes": [],
+   "name": "CoinDCX"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "CoinSwitch"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "commerceiq",
+    "found_on": "https://www.commerceiq.ai/careers"
+   },
+   "verify": {
+    "ok": true,
+    "total": 15,
+    "india": 8,
+    "via": "http",
+    "sample": [
+     "Associate Director, DSP",
+     "Business Development Representative",
+     "Customer Success Manager, Advertising (Retail Search)"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.commerceiq.ai/careers",
+   "notes": [],
+   "name": "CommerceIQ"
+  },
+  {
+   "name": "Commvault",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Compass",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.ibm.com/careers/search?q=confluent",
+   "notes": [],
+   "name": "Confluent"
+  },
+  {
+   "name": "ConverzAI",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Cornerstone",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.coschool.ai/careers",
+   "notes": [],
+   "name": "Coschool"
+  },
+  {
+   "name": "Country Delight",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Coursera",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Crunchyroll",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Curefit",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "D. E. Shaw India Private Limited",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "api",
+    "url": "https://careers.dazn.com/postings.json?_=1796524212507",
+    "method": "GET",
+    "items_path": [
+     "data"
+    ],
+    "fields": {
+     "title": "title",
+     "id": "id",
+     "url": "url",
+     "location": "location",
+     "desc": "description"
+    },
+    "headers": {
+     "accept": "application/json, text/javascript, */*; q=0.01",
+     "x-requested-with": "XMLHttpRequest"
+    },
+    "page_url": "https://careers.dazn.com/all-jobs",
+    "sample_titles": [
+     "Freelance Broadcast Professional",
+     "Freelance MCR Operator",
+     "Platform Editor",
+     "Senior Product Manager ",
+     "CRM Executive"
+    ],
+    "found_count": 56
+   },
+   "verify": {
+    "ok": true,
+    "total": 56,
+    "india": 8,
+    "via": "http",
+    "sample": [
+     "Freelance Broadcast Professional",
+     "Freelance MCR Operator",
+     "Platform Editor"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://careers.dazn.com/all-jobs",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "DAZN India"
+  },
+  {
+   "source": {
+    "type": "api",
+    "url": "https://www.deepen.ai/api/careers",
+    "method": "GET",
+    "items_path": [
+     "items"
+    ],
+    "fields": {
+     "title": "title",
+     "id": "id",
+     "location": "location",
+     "posted": "publishedAt",
+     "desc": "description"
+    },
+    "headers": {
+     "accept": "*/*"
+    },
+    "page_url": "https://www.deepen.ai/careers#roles",
+    "url_template": "https://www.deepen.ai/careers/{id}",
+    "sample_titles": [
+     "Sales Director \u2013 Frontier AI Labs"
+    ],
+    "found_count": 1
+   },
+   "verify": {
+    "ok": true,
+    "total": 1,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "Sales Director \u2013 Frontier AI Labs"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.deepen.ai/careers#roles",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Deepen AI"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.delhivery.com/careers",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Delhivery"
+  },
+  {
+   "name": "Delta Air Lines",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "dom",
+    "url": "https://careers.delta.exchange/",
+    "found_count": 6,
+    "sample_titles": [
+     "Senior QA Engineer - AI",
+     "Performance Marketing",
+     "Data Engineer",
+     "Quantitative Risk",
+     "Flow Trader (Night Trader)"
+    ]
+   },
+   "verify": {
+    "ok": true,
+    "total": 6,
+    "india": 1,
+    "via": "browser",
+    "sample": [
+     "Senior QA Engineer - AI",
+     "Performance Marketing",
+     "Data Engineer"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://careers.delta.exchange/",
+   "notes": [],
+   "name": "Delta Exchange"
+  },
+  {
+   "name": "Dezerv",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "DigiCert",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "DigitalOcean",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.eternal.com/careers/",
+   "notes": [],
+   "name": "District"
+  },
+  {
+   "name": "Docusign",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "DoorDash",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Draup"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.dreamsports.group/lifeatdreamsports",
+   "notes": [
+    "lever found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:311:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:318:18)\n    at U"
+   ],
+   "name": "Dream11"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "DreamStreet"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "druva",
+    "found_on": "https://www.druva.com/why-druva/explore/careers/jobs/7679725002?gh_jid=7679725002"
+   },
+   "verify": {
+    "ok": true,
+    "total": 15,
+    "india": 4,
+    "via": "http",
+    "sample": [
+     "Bay Area Sales - Future Opportunities",
+     "Field CTO",
+     "Global Account Manager (NY/NJ)"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.druva.com/why-druva/explore/careers/jobs/7679725002?gh_jid=7679725002",
+   "notes": [],
+   "name": "Druva"
+  },
+  {
+   "name": "eBay",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "eightfold",
+    "host": "app.eightfold.ai",
+    "domain": "volkscience.com",
+    "found_on": "https://app.eightfold.ai/careers?start=0&pid=68763888174&sort_by=hot"
+   },
+   "verify": {
+    "ok": true,
+    "total": 17,
+    "india": 14,
+    "via": "http",
+    "sample": [
+     "Sr. Revenue Accountant (Shift: 3 PM IST onwards)",
+     "Senior Secuirty Engineer",
+     "Staff, Engineering Operations"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://app.eightfold.ai/careers?start=0&pid=68763888174&sort_by=hot",
+   "notes": [
+    "suggested eightfold didn't work: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:311:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:318:18)\n    at U",
+    "eightfold found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:311:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:318:18)\n    at U"
+   ],
+   "name": "Eightfold"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.ea.com/careers",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Electronic Arts (EA)"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "emergentlabsinc",
+    "found_on": "https://job-boards.greenhouse.io:443/emergentlabsinc"
+   },
+   "verify": {
+    "ok": true,
+    "total": 27,
+    "india": 24,
+    "via": "http",
+    "sample": [
+     "AI Filmmaker",
+     "Analytics & Data Science Leader",
+     "Business Development Representative - Enterprise"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://job-boards.greenhouse.io:443/emergentlabsinc",
+   "notes": [],
+   "name": "Emergent"
+  },
+  {
+   "name": "Emiza Inc.",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Ericsson",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "F5",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.fanaticsinc.com/careers",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Fanatics"
+  },
+  {
+   "name": "FedEx",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "api",
+    "url": "https://app.reczee.com/api/v1/requisitions/get-open-requisitions?company_slug=finbox",
+    "method": "GET",
+    "items_path": [
+     "data",
+     "requisitions"
+    ],
+    "fields": {
+     "title": "title",
+     "id": "id",
+     "location": "locations",
+     "posted": "posted_on",
+     "desc": "job_description"
+    },
+    "headers": {
+     "accept": "application/json, text/plain, */*"
+    },
+    "page_url": "https://www.finbox.in/careers",
+    "sample_titles": [
+     "Lead Data Scientist",
+     "Staff ML Engineer"
+    ],
+    "found_count": 2
+   },
+   "verify": {
+    "ok": true,
+    "total": 2,
+    "india": 2,
+    "via": "http",
+    "sample": [
+     "Lead Data Scientist",
+     "Staff ML Engineer"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.finbox.in/careers",
+   "notes": [],
+   "name": "FinBox"
+  },
+  {
+   "source": {
+    "type": "smartrecruiters",
+    "id": "finmo",
+    "found_on": "https://www.finmo.net/about/careers#careers"
+   },
+   "verify": {
+    "ok": true,
+    "total": 0,
+    "india": 0,
+    "via": "http",
+    "sample": []
+   },
+   "via": "browser",
+   "careers_url": "https://www.finmo.net/about/careers#careers",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Finmo"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.flexmoney.in/careers",
+   "notes": [],
+   "name": "Flexmoney Technologies Pvt Ltd"
+  },
+  {
+   "name": "Flipkart",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "fluxon",
+    "found_on": "https://www.fluxon.com/careers"
+   },
+   "verify": {
+    "ok": true,
+    "total": 12,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "Head of Talent",
+     "Senior Product Designer",
+     "Senior Product Designer"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.fluxon.com/careers",
+   "notes": [],
+   "name": "Fluxon"
+  },
+  {
+   "source": {
+    "type": "talentbrew",
+    "base": "https://www.careers.ford.com",
+    "found_on": "https://www.careers.ford.com/en"
+   },
+   "verify": {
+    "ok": true,
+    "total": 400,
+    "india": 8,
+    "via": "http",
+    "sample": [
+     "Finance Analyst - France",
+     "VEV Test Engineer",
+     "Connected DTCs Triage & Resolution Supervisor"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.careers.ford.com/en",
+   "notes": [],
+   "name": "Ford Motor Company"
+  },
+  {
+   "source": {
+    "type": "api",
+    "url": "https://hiring.fynd.com/api/public/careers/gofynd/jobs",
+    "method": "GET",
+    "items_path": [
+     "jobs"
+    ],
+    "fields": {
+     "title": "title",
+     "id": "id",
+     "location": "location",
+     "posted": "publishedAt"
+    },
+    "headers": {},
+    "page_url": "https://www.fynd.com/careers#open-positions",
+    "url_template": "https://hiring.fynd.com/careers/gofynd/jobs/{id}",
+    "sample_titles": [
+     "Python Developer |  SDE 1 / 2",
+     "Senior Merchandiser - Fynd Create",
+     "Key Account Manager | Commerce India",
+     "Business Development Executive | Retail Tech",
+     "Technical Integration Manager - 2 | Konnect"
+    ],
+    "found_count": 62
+   },
+   "verify": {
+    "ok": true,
+    "total": 62,
+    "india": 57,
+    "via": "http",
+    "sample": [
+     "Python Developer | SDE 1 / 2",
+     "Senior Merchandiser - Fynd Create",
+     "Key Account Manager | Commerce India"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.fynd.com/careers#open-positions",
+   "notes": [],
+   "name": "Fynd"
+  },
+  {
+   "name": "Gameberry Labs",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "gevernova.wd5.myworkdayjobs.com",
+    "tenant": "gevernova",
+    "site": "Vernova_ExternalSite",
+    "found_on": "https://careers.gevernova.com/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 347,
+    "india": 347,
+    "via": "http",
+    "sample": [
+     "Responsable de la transformation IA (F/H)/ AI Transformation Leader (F/M)",
+     "Lead Engineer - Systems Engineering",
+     "Assistant Manager - Maintenance"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.gevernova.com/",
+   "notes": [],
+   "name": "GE Vernova"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://geekyants.com/",
+   "notes": [],
+   "name": "GeekyAnts"
+  },
+  {
+   "name": "GlobalLogic",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "GoKwik",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.goldcast.io/company/careers",
+   "notes": [],
+   "name": "Goldcast"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "GoodScore"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "goto.wd5.myworkdayjobs.com",
+    "tenant": "goto",
+    "site": "gotocareers",
+    "found_on": "https://goto.wd5.myworkdayjobs.com/gotocareers"
+   },
+   "verify": {
+    "ok": true,
+    "total": 12,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "Financial Analyst (SaaS Specialist)",
+     "Senior Manager, Regional Partner Sales",
+     "Business Development Representative"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://goto.wd5.myworkdayjobs.com/gotocareers",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "GoTo Group"
+  },
+  {
+   "name": "Grab",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Graviton Research Capital LLP",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Greenlight",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "api",
+    "url": "https://www.greyorange.com/wp-admin/admin-ajax.php",
+    "method": "POST",
+    "items_path": [
+     "data",
+     "jobs"
+    ],
+    "fields": {
+     "title": "jobTitle",
+     "id": "id",
+     "url": "jobUrl",
+     "location": "location"
+    },
+    "headers": {
+     "x-newrelic-id": "VwEDVFNVARABUVZaBQAFVVYG",
+     "x-requested-with": "XMLHttpRequest",
+     "accept": "*/*",
+     "content-type": "application/x-www-form-urlencoded; charset=UTF-8"
+    },
+    "page_url": "https://www.greyorange.com/company/careers/#th-job-section",
+    "body": "action=go_fetch_jobs&page=1",
+    "paging": {
+     "where": "body",
+     "path": [
+      "page"
+     ],
+     "kind": "page",
+     "start": 1,
+     "size": null
+    },
+    "sample_titles": [
+     "Senior Product Manager",
+     "Principal Architect",
+     "Assistant Manager - Implementation Excellence",
+     "Manager - Projects",
+     "Manager - Projects"
+    ],
+    "found_count": 10
+   },
+   "verify": {
+    "ok": true,
+    "total": 40,
+    "india": 21,
+    "via": "http",
+    "sample": [
+     "Senior Product Manager",
+     "Principal Architect",
+     "Assistant Manager - Implementation Excellence"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.greyorange.com/company/careers/#th-job-section",
+   "notes": [],
+   "name": "GreyOrange"
+  },
+  {
+   "name": "Groupon",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Groww",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Gupshup",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.habuild.in/careers",
+   "notes": [],
+   "name": "Habuild"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.hakimo.ai/careers",
+   "notes": [],
+   "name": "Hakimo"
+  },
+  {
+   "name": "HashedIn by Deloitte",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Headout",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "HighLevel",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "highradius",
+    "found_on": "https://www.highradius.com/about-old/careers/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 66,
+    "india": 39,
+    "via": "http",
+    "sample": [
+     "Account Executive - Enterprise Net-New",
+     "Account Manager",
+     "Account Manager - Mid-Market Expansion"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.highradius.com/about-old/careers/",
+   "notes": [],
+   "name": "HighRadius"
+  },
+  {
+   "name": "Highspot",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "HiLabs",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Hitachi Digital Services",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Hitachi Solutions India Pvt Ltd",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Hitachi Vantara",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "IBM",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "phenom",
+    "host": "careers.idfcfirst.bank.in",
+    "refnum": "IFBAIN",
+    "locale": "en_global",
+    "found_on": "https://idfcfirst.manipalbfsi.com/emerging-bankers/?utm_source=IDFCFIRST_Careers&utm_medium=CareersPage&utm_campaign=Career_Home"
+   },
+   "verify": {
+    "ok": true,
+    "total": 150,
+    "india": 150,
+    "via": "http",
+    "sample": [
+     "Credit Manager-FI Risk",
+     "Credit Manager-Commercial Banking",
+     "Deputy Manager-Acquisition (Corporate Salary)"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://idfcfirst.manipalbfsi.com/emerging-bankers/?utm_source=IDFCFIRST_Careers&utm_medium=CareersPage&utm_campaign=Career_Home",
+   "notes": [],
+   "name": "IDFC FIRST Bank"
+  },
+  {
+   "source": {
+    "type": "api",
+    "url": "https://impactanalytics.keka.com/careers/api/embedjobs/default/active/e4db400e-3d3b-41de-9f1e-647fc202838b",
+    "method": "GET",
+    "items_path": [],
+    "fields": {
+     "title": "title",
+     "id": "id",
+     "location": "jobLocations",
+     "desc": "description",
+     "exp_text": "experience"
+    },
+    "headers": {},
+    "page_url": "https://impactanalytics.keka.com/careers",
+    "url_template": "https://impactanalytics.keka.com/careers/jobdetails/{id}",
+    "sample_titles": [
+     "Data Science Lead - Operations Research",
+     "Principal QA Automation Engineer",
+     "DevOps Architect",
+     "Senior Software Engineer - Mobile (Android)",
+     "Performance QA Lead"
+    ],
+    "found_count": 14
+   },
+   "verify": {
+    "ok": true,
+    "total": 14,
+    "india": 13,
+    "via": "http",
+    "sample": [
+     "Data Science Lead - Operations Research",
+     "Principal QA Automation Engineer",
+     "DevOps Architect"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://impactanalytics.keka.com/careers",
+   "notes": [],
+   "name": "Impact Analytics"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.indeed.com/careers",
+   "notes": [],
+   "name": "Indeed"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.goindigo.in/",
+   "notes": [],
+   "name": "IndiGo (InterGlobe Aviation Ltd)"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "IndiQube"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.infoedge.com/",
+   "notes": [],
+   "name": "Info Edge India Ltd"
+  },
+  {
+   "name": "Infor",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "dom",
+    "url": "https://careers.inkle.ai/#jobs",
+    "found_count": 5,
+    "sample_titles": [
+     "US Bookkeeper Intern",
+     "US Bookkeeper",
+     "US Tax Consultant (1065/1120-S)",
+     "Account Executive (LATAM, Remote)",
+     "Account Executive (US or Canada)"
+    ],
+    "assume_india": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 5,
+    "india": 5,
+    "via": "browser",
+    "sample": [
+     "US Bookkeeper Intern",
+     "US Bookkeeper",
+     "US Tax Consultant (1065/1120-S)"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://careers.inkle.ai/#jobs",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Inkle"
+  },
+  {
+   "name": "InMobi Advertising",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Innovaccer",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "interface.ai",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Ivanti",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "smartrecruiters",
+    "id": "ixigo",
+    "found_on": "name guess",
+    "india_jobs": 8,
+    "total_jobs": 8
+   },
+   "verify": {
+    "ok": true,
+    "total": 8,
+    "india": 8,
+    "via": "http",
+    "sample": [
+     "Executive - Customer Experience",
+     "Director of Technology",
+     "Senior Software Engineer - Android"
+    ]
+   },
+   "via": "name guess",
+   "careers_url": "name guess",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "ixigo"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "jazzx-ai",
+    "found_on": "name guess",
+    "india_jobs": 13,
+    "total_jobs": 21
+   },
+   "verify": {
+    "ok": true,
+    "total": 21,
+    "india": 13,
+    "via": "http",
+    "sample": [
+     "Associate \u2013 Mortgage AI",
+     "Business Analyst \u2013 Mortgage Loan Origination",
+     "Mortgage Underwriting Policy SME"
+    ]
+   },
+   "via": "name guess",
+   "careers_url": "name guess",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "JazzX AI"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "jiostar.wd102.myworkdayjobs.com",
+    "tenant": "jiostar",
+    "site": "JioStar",
+    "found_on": "https://www.jiostar.com/careers"
+   },
+   "verify": {
+    "ok": true,
+    "total": 140,
+    "india": 140,
+    "via": "http",
+    "sample": [
+     "Senior Data Scientist",
+     "Senior Producer - Creative Communications (On Air Promos), Colors",
+     "Assistant Manager - Entertainment Client Strategy and Solutions, Digital"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.jiostar.com/careers",
+   "notes": [],
+   "name": "JioHotstar"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "JobTwine"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://juspay.io/careers",
+   "notes": [],
+   "name": "JUSPAY"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.kenyt.ai/careers",
+   "notes": [],
+   "name": "Kenyt.AI"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.kissht.com/careers/jobs",
+   "notes": [],
+   "name": "Kissht"
+  },
+  {
+   "name": "Komodo Health",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.kotak.bank.in/error/err.html",
+   "notes": [],
+   "name": "Kotak Mahindra Bank"
+  },
+  {
+   "name": "Kulu",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": {
+    "type": "unsupported:darwinbox",
+    "careers_url": "https://leadsquaredhrms.darwinbox.in",
+    "found_on": "https://www.leadsquared.com/careers/"
+   },
+   "careers_url": "https://leadsquaredhrms.darwinbox.in",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "LeadSquared"
+  },
+  {
+   "name": "Lenskart.com",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Liberis",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Licious",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.lightmetrics.ai/company/careers",
+   "notes": [],
+   "name": "LightMetrics"
+  },
+  {
+   "name": "Livspace",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Lloyds Technology Centre India",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Locus",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Loop",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "MakeMyTrip",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Mamaearth",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "MAQ Software",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Matillion",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "McKinsey & Company",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Media.net",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "MeltPlan",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "ashby",
+    "name": "mindbody",
+    "found_on": "name guess",
+    "india_jobs": 1,
+    "total_jobs": 18
+   },
+   "verify": {
+    "ok": true,
+    "total": 18,
+    "india": 1,
+    "via": "http",
+    "sample": [
+     "Software Engineer III",
+     "Technical Support Specialist I (Spanish Speaker)",
+     "Data Engineer III \u2014 Database & Platform Engineering"
+    ]
+   },
+   "via": "name guess",
+   "careers_url": "name guess",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Mindbody"
+  },
+  {
+   "source": {
+    "type": "lever",
+    "slug": "mindtickle",
+    "found_on": "https://jobs.lever.co/mindtickle"
+   },
+   "verify": {
+    "ok": true,
+    "total": 17,
+    "india": 16,
+    "via": "http",
+    "sample": [
+     "AI Product Engineer",
+     "Customer Success Engineer - II",
+     "Group Product Manager (Manager Effectiveness)"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://jobs.lever.co/mindtickle",
+   "notes": [],
+   "name": "Mindtickle"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://daaz.com/lander/?name=mittilabs.com",
+   "notes": [],
+   "name": "Mitti Labs"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Mobile Premier League (MPL)"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "modmed.wd501.myworkdayjobs.com",
+    "tenant": "modmed",
+    "site": "ModMed12",
+    "found_on": "https://modmed.wd501.myworkdayjobs.com/ModMed12"
+   },
+   "verify": {
+    "ok": true,
+    "total": 22,
+    "india": 22,
+    "via": "http",
+    "sample": [
+     "Senior Software Engineer 1 (Java Fullstack)",
+     "Transport Manager",
+     "Director, RCM Digital Innovation"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://modmed.wd501.myworkdayjobs.com/ModMed12",
+   "notes": [],
+   "name": "ModMed India"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Mojro"
+  },
+  {
+   "name": "Moneyview",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Moody's Corporation",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "darwinbox",
+    "host": "mygate.darwinbox.in",
+    "found_on": "https://mygate.darwinbox.in/ms/candidatev2/main/careers/home",
+    "browser": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 2,
+    "india": 2,
+    "via": "browser",
+    "sample": [
+     "Brand Sales Manager",
+     "Product Analyst"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://mygate.darwinbox.in/ms/candidatev2/main/careers/home",
+   "notes": [
+    "darwinbox found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:311:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:318:18)\n    at U"
+   ],
+   "name": "Mygate"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Namma Yatri"
+  },
+  {
+   "source": {
+    "type": "ashby",
+    "name": "nanonets",
+    "found_on": "https://nanonets.com/careers"
+   },
+   "verify": {
+    "ok": true,
+    "total": 0,
+    "india": 0,
+    "via": "http",
+    "sample": []
+   },
+   "via": "careers page",
+   "careers_url": "https://nanonets.com/careers",
+   "notes": [],
+   "name": "Nanonets"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "narvar",
+    "found_on": "https://corp.narvar.com/careers/all#openings"
+   },
+   "verify": {
+    "ok": true,
+    "total": 5,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "Director, Global People Operations",
+     "Director, Global People Operations",
+     "Director, Machine Learning"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://corp.narvar.com/careers/all#openings",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Narvar"
+  },
+  {
+   "name": "National Payments Corporation Of India (NPCI)",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://jobs.natwestgroup.com/",
+   "notes": [],
+   "name": "NatWest Group"
+  },
+  {
+   "name": "Navi",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "NetApp",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Netcracker Technology",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "NEWME"
+  },
+  {
+   "name": "Nielsen",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Ninjacart",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "NoBroker.com",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "noon",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "nttglobaldatacenters.wd501.myworkdayjobs.com",
+    "tenant": "nttglobaldatacenters",
+    "site": "External",
+    "found_on": "https://careers.nttdata.com/global/en"
+   },
+   "verify": {
+    "ok": true,
+    "total": 69,
+    "india": 69,
+    "via": "http",
+    "sample": [
+     "Lead Critical Facilities Operations and Maintenance Technician",
+     "Associate specialist - Construction projects",
+     "Associate Specialist- Construction Projects"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.nttdata.com/global/en",
+   "notes": [],
+   "name": "NTT Data"
+  },
+  {
+   "name": "Nutanix",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "NxtWave",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.nykaa.com/",
+   "notes": [],
+   "name": "Nykaa"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "octanner.wd501.myworkdayjobs.com",
+    "tenant": "octanner",
+    "site": "O_C_Tanner",
+    "found_on": "https://www.octanner.com/company/careers"
+   },
+   "verify": {
+    "ok": true,
+    "total": 1,
+    "india": 1,
+    "via": "http",
+    "sample": [
+     "Sr Executive - Client Success"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.octanner.com/company/careers",
+   "notes": [],
+   "name": "O.C. Tanner"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "observeai",
+    "found_on": "https://www.observe.ai/careers"
+   },
+   "verify": {
+    "ok": true,
+    "total": 10,
+    "india": 5,
+    "via": "http",
+    "sample": [
+     "AI Agent Engineer, Client Facing",
+     "AI Agent Experience Designer",
+     "Director, Accounting"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.observe.ai/careers",
+   "notes": [],
+   "name": "Observe.AI"
+  },
+  {
+   "name": "Obvitree",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": {
+    "type": "unsupported:successfactors",
+    "careers_url": "https://career5.successfactors.eu/career?site=&amp;company=intergraphP2&amp;lang=en_US&amp;login_ns=register&amp;career_ns=home&amp;navBarLevel=MY_PROFILE",
+    "found_on": "https://career5.successfactors.eu/career?site=&amp;company=intergraphP2&amp;lang=en_US&amp;login_ns=register&amp;career_ns=home&amp;navBarLevel=MY_PROFILE"
+   },
+   "careers_url": "https://career5.successfactors.eu/career?site=&amp;company=intergraphP2&amp;lang=en_US&amp;login_ns=register&amp;career_ns=home&amp;navBarLevel=MY_PROFILE",
+   "notes": [],
+   "name": "Octave"
+  },
+  {
+   "name": "OLX India",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Omnissa",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Palo Alto Networks",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "ashby",
+    "name": "parspec",
+    "found_on": "https://www.parspec.io/careers"
+   },
+   "verify": {
+    "ok": true,
+    "total": 14,
+    "india": 3,
+    "via": "http",
+    "sample": [
+     "Applied AI Engineer Intern",
+     "Demand Generation Manager",
+     "Account Executive, Manufacturer & Rep Channel"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.parspec.io/careers",
+   "notes": [],
+   "name": "Parspec"
+  },
+  {
+   "name": "Pearson",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "PhonePe",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": {
+    "type": "unsupported:keka",
+    "careers_url": "https://phronetic.keka.com/careers",
+    "found_on": "https://phronetic.keka.com/careers/Content/403.html"
+   },
+   "careers_url": "https://phronetic.keka.com/careers",
+   "notes": [],
+   "name": "Phronetic AI"
+  },
+  {
+   "name": "Pine Labs",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://pixis.ai/careers/",
+   "notes": [],
+   "name": "Pixis"
+  },
+  {
+   "name": "Pixxel",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Planview",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Pocket FM",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Porter",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": {
+    "type": "unsupported:freshteam",
+    "careers_url": "https://www.freshteam.com",
+    "found_on": "https://careers.getpowerplay.in/"
+   },
+   "careers_url": "https://www.freshteam.com",
+   "notes": [],
+   "name": "Powerplay"
+  },
+  {
+   "name": "PowerSchool",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Pragmatyc",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "PriceLabs",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.procore.com/",
+   "notes": [
+    "suggested workday didn't work: HTTPError: HTTP 422 from https://procore.wd1.myworkdayjobs.com/wday/cxs/procore/External/jobs"
+   ],
+   "name": "Procore Technologies"
+  },
+  {
+   "name": "Progress",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Prosperr.io"
+  },
+  {
+   "source": {
+    "type": "oracle_hcm",
+    "host": "evac.fa.us2.oraclecloud.com",
+    "site": "CX_1",
+    "found_on": "https://providence.jobs/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 75,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "Medical Assistant - GENERAL SURGERY",
+     "Mental Health Counselor Bachelors - Providence Anchorage Mental Health Unit",
+     "Rehabilitation Aide"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://providence.jobs/",
+   "notes": [],
+   "name": "Providence India"
+  },
+  {
+   "name": "Publicis Sapient",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "PubMatic",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "PW (PhysicsWallah)",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.quadeye.com/jobs",
+   "notes": [],
+   "name": "Quadeye"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.quickads.ai/careers",
+   "notes": [],
+   "name": "Quickads"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "rakuten.wd1.myworkdayjobs.com",
+    "tenant": "rakuten",
+    "site": "RakutenRewards",
+    "found_on": "https://www.rakuten.com/careers"
+   },
+   "verify": {
+    "ok": true,
+    "total": 5,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "Sr. Director, Business Development",
+     "Sr. Director, FP&A",
+     "Product Marketing Manager"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.rakuten.com/careers",
+   "notes": [],
+   "name": "Rakuten"
+  },
+  {
+   "name": "Rapido",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "api",
+    "url": "https://app.recrihire.com/api/careers/jobs",
+    "method": "GET",
+    "items_path": [
+     "jobs"
+    ],
+    "fields": {
+     "title": "title",
+     "id": "slug",
+     "url": "url",
+     "location": "location",
+     "desc": "description",
+     "exp_text": "experience"
+    },
+    "headers": {},
+    "page_url": "https://www.recrivio.com/careers/open-roles",
+    "sample_titles": [
+     "National/Regional/Country Sales Manager - Phillippines",
+     "Oracle Functional Consultant \u2013 Supply Chain & Field Services",
+     "Founder's Office Intern / Associate - Sales & Business Growth",
+     "Microsoft Dynamics 365 CRM Developer",
+     "Business Development Specialist / Manager (Mumbai / Navi Mumbai)"
+    ],
+    "found_count": 10
+   },
+   "verify": {
+    "ok": true,
+    "total": 10,
+    "india": 9,
+    "via": "http",
+    "sample": [
+     "National/Regional/Country Sales Manager - Phillippines",
+     "Oracle Functional Consultant \u2013 Supply Chain & Field Services",
+     "Founder's Office Intern / Associate - Sales & Business Growth"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.recrivio.com/careers/open-roles",
+   "notes": [],
+   "name": "RECRIVIO"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Recykal.com"
+  },
+  {
+   "name": "Redpin",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Rippling",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Riva Money"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://runo.ai/",
+   "notes": [],
+   "name": "Runo"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Rupeek"
+  },
+  {
+   "name": "Samsung R&D Institute India",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Sapiens",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Sauce Labs",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Saviynt",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "ScanPay"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Scapia"
+  },
+  {
+   "name": "Schindler India",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.sensehq.com/",
+   "notes": [],
+   "name": "Sense"
+  },
+  {
+   "source": {
+    "type": "api",
+    "url": "https://sharechat.com/api/careersList?limit=100",
+    "method": "GET",
+    "items_path": [
+     "data",
+     "careersList",
+     0,
+     "data"
+    ],
+    "fields": {
+     "title": "designation",
+     "id": "requisitionId"
+    },
+    "headers": {
+     "accept": "application/json",
+     "content-type": "application/json"
+    },
+    "page_url": "https://sharechat.com/careers",
+    "sample_titles": [
+     "Intern-Creator Success (Hindi)",
+     "AI-Screenplay Writer",
+     "AI Animator"
+    ],
+    "found_count": 3
+   },
+   "verify": {
+    "ok": true,
+    "total": 3,
+    "india": 3,
+    "via": "http",
+    "sample": [
+     "Intern-Creator Success (Hindi)",
+     "AI-Screenplay Writer",
+     "AI Animator"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://sharechat.com/careers",
+   "notes": [],
+   "name": "ShareChat"
+  },
+  {
+   "name": "Shell",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "ShipBob",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "ShopDeck",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "lever",
+    "slug": "shyftlabs",
+    "found_on": "name guess",
+    "india_jobs": 9,
+    "total_jobs": 26
+   },
+   "verify": {
+    "ok": true,
+    "total": 26,
+    "india": 9,
+    "via": "http",
+    "sample": [
+     "AI Engineer Intern",
+     "Amazon Connect Fullstack Developer",
+     "Associate AI Engineer"
+    ]
+   },
+   "via": "name guess",
+   "careers_url": "name guess",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "ShyftLabs"
+  },
+  {
+   "name": "Signzy",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "slice",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://app.pyjamahr.com/careers?company=smallcase&company_uuid=2615584222",
+   "notes": [],
+   "name": "smallcase"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Snabbit"
+  },
+  {
+   "source": {
+    "type": "dom",
+    "url": "https://jobs.goodfit.so/jobs/springworks",
+    "found_count": 10,
+    "sample_titles": [
+     "Payroll & Compliance Executive",
+     "Customer Success Manager - Goodfit",
+     "Sales \u2013 Customer Revenue (Upsell & Cross-sell)",
+     "Customer Success Associate / Manager - New Business Vertical",
+     "Account Executive (AE+SDR)- Insure"
+    ]
+   },
+   "verify": {
+    "ok": true,
+    "total": 10,
+    "india": 0,
+    "via": "browser",
+    "sample": [
+     "Payroll & Compliance Executive",
+     "Customer Success Manager - Goodfit",
+     "Sales \u2013 Customer Revenue (Upsell & Cross-sell)"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://jobs.goodfit.so/jobs/springworks",
+   "notes": [],
+   "name": "Springworks"
+  },
+  {
+   "name": "Sprinklr",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.sprinto.com/careers",
+   "notes": [],
+   "name": "Sprinto"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Stable Money"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "StepOut"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "stockx",
+    "found_on": "https://careers.stockx.com/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 19,
+    "india": 6,
+    "via": "http",
+    "sample": [
+     "Asset Protection Associate",
+     "Director, AI/ML Engineering",
+     "Don\u2019t See the Right Role? Join Our Talent Community!"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.stockx.com/",
+   "notes": [],
+   "name": "StockX"
+  },
+  {
+   "name": "Storable India",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Sumo Logic",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "super.money",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Sureify",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Sutherland",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.t-mobile.com/",
+   "notes": [],
+   "name": "T-Mobile"
+  },
+  {
+   "name": "Tanla Platforms Limited",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "api",
+    "url": "https://teachmint.keka.com/careers/api/embedjobs/default/active/a2d014c9-834b-4fa1-a3e5-d2a66769d64d",
+    "method": "GET",
+    "items_path": [],
+    "fields": {
+     "title": "title",
+     "id": "id",
+     "desc": "description"
+    },
+    "headers": {
+     "accept": "*/*"
+    },
+    "page_url": "https://teachmint.keka.com/careers",
+    "url_template": "https://teachmint.keka.com/careers/jobdetails/{id}",
+    "sample_titles": [
+     "Manager - Business & Partnerships (Meerut)",
+     "Intern - Product Designer",
+     "Associate \u2013 L2 Service Operations",
+     "Manager - Business & Partnerships (Jharkhand)",
+     "Manager - Business & Partnerships (Gorakhpur and Bareilly)"
+    ],
+    "found_count": 42
+   },
+   "verify": {
+    "ok": true,
+    "total": 42,
+    "india": 25,
+    "via": "http",
+    "sample": [
+     "Manager - Business & Partnerships (Meerut)",
+     "Intern - Product Designer",
+     "Associate \u2013 L2 Service Operations"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://teachmint.keka.com/careers",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Teachmint"
+  },
+  {
+   "name": "TechMojo Solutions",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "ashby",
+    "name": "tekion",
+    "found_on": "name guess",
+    "india_jobs": 55,
+    "total_jobs": 82
+   },
+   "verify": {
+    "ok": true,
+    "total": 82,
+    "india": 55,
+    "via": "http",
+    "sample": [
+     "Manager, Engineering - BE",
+     "Manager / Sr. Manager AI",
+     "Associate Principal Graphic Designer"
+    ]
+   },
+   "via": "name guess",
+   "careers_url": "name guess",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Tekion Corp"
+  },
+  {
+   "name": "TEKsystems",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "api",
+    "url": "https://careers.teradata.com/graphql",
+    "method": "POST",
+    "items_path": [
+     "data",
+     "searchJobs",
+     "results",
+     "nodes"
+    ],
+    "fields": {
+     "title": "title",
+     "id": "id",
+     "posted": "postedOn",
+     "desc": "descriptionHTML"
+    },
+    "headers": {
+     "accept": "*/*",
+     "content-type": "application/json"
+    },
+    "page_url": "https://careers.teradata.com/jobs",
+    "body": "{\"operationName\":\"searchJobs\",\"variables\":{\"hasPositionTitle\":false,\"hasEmploymentType\":false,\"hasJobCategory\":false,\"hasClassificationType\":false,\"hasGradeLevel\":false,\"hasRecruiter\":false,\"hasHiringManager\":false,\"hasUserDefined1\":false,\"hasUserDefined2\":false,\"hasUserDefined3\":false,\"hasUserDefined4\":false,\"hasUserDefined5\":false,\"hasUserDefined6\":false,\"hasUserDefined7\":false,\"hasUserDefined8\":false,\"hasUserDefined9\":false,\"hasUserDefined10\":false,\"hasUserDefined11\":false,\"hasUserDefined12\":false,\"hasUserDefined13\":false,\"hasUserDefined14\":false,\"hasUserDefined15\":false,\"hasUserDefined16\":false,\"hasUserDefined17\":false,\"hasUserDefined18\":false,\"hasUserDefined19\":false,\"hasUserDefined20\":false,\"hasUserDefined21\":false,\"hasUserDefined22\":false,\"hasUserDefined23\":false,\"hasUserDefined24\":false,\"hasUserDefined25\":false,\"hasUserDefined26\":false,\"hasUserDefined27\":false,\"hasUserDefined28\":false,\"hasUserDefined29\":false,\"hasUserDefined30\":false,\"hasUserDefined31\":false,\"hasUserDefined32\":false,\"hasUserDefined33\":false,\"hasUserDefined34\":false,\"hasUserDefined35\":false,\"hasUserDefined36\":false,\"hasUserDefined37\":false,\"hasUserDefined38\":false,\"hasUserDefined39\":false,\"hasUserDefined40\":false,\"hasUserDefined41\":false,\"hasUserDefined42\":false,\"hasUserDefined43\":false,\"hasUserDefined44\":false,\"hasUserDefined45\":false,\"hasUserDefinedBit1\":false,\"hasUserDefinedDecimal1\":false,\"hasUserDefinedDecimal2\":false,\"hasUserDefinedDecimal3\":false,\"hasUserDefinedDecimal4\":false,\"hasUserDefinedDecimal5\":false,\"hasUserDefinedDecimal6\":false,\"hasUserDefinedDecimal7\":false,\"hasUserDefinedDecimal8\":false,\"hasUserDefinedDecimal9\":false,\"hasUserDefinedDecimal10\":false,\"hasUserDefinedDecimal11\":false,\"hasUserDefinedDecimal12\":false,\"hasUserDefinedDecimal13\":false,\"hasUserDefinedDecimal14\":false,\"hasUserDefinedDecimal15\":false,\"hasUserDefinedDecimal16\":false,\"hasUserDefinedDecimal17\":false,\"hasUserDefinedDecimal18\":false,\"hasUserDefinedDecimal19\":false,\"hasUserDefinedDecimal20\":false,\"hasUserDefinedDecimal21\":false,\"hasUserDefinedDecimal22\":false,\"hasUserDefinedDecimal23\":false,\"hasUserDefinedDecimal24\":false,\"hasUserDefinedDecimal25\":false,\"hasUserDefinedDecimal50\":false,\"hasUserDefinedDecimal51\":false,\"hasUserDefinedSmallText1\":false,\"hasUserDefinedSmallText2\":false,\"hasUserDefinedSmallText3\":false,\"hasUserDefinedSmallText4\":false,\"hasUserDefinedSmallText5\":false,\"hasUserDefinedMediumText1\":false,\"hasUserDefinedMediumText2\":false,\"hasUserDefinedMediumText3\":false,\"hasUserDefinedMediumText4\":false,\"hasUserDefinedMediumText5\":false,\"hasUserDefinedLargeText1\":false,\"hasUserDefinedLargeText2\":false,\"hasUserDefinedLargeText3\":false,\"hasUserDefinedLargeText4\":false,\"hasUserDefinedLargeText5\":false,\"hasCurrencyCode\":false,\"hasNumPositionsOpen\":false,\"hasSalaryRange\":false,\"hasPrimaryLocation\":false,\"query\":\"\",\"first\":10,\"start\":0,\"filters\":{\"location\":[],\"workplaceType\":[],\"jobCategory\":[],\"positionType\":[]},\"after\":\"YT05JmQ9JTdCJTIybG9jYXRpb24lMjIlM0ElNUIlNUQlMkMlMjJ3b3JrcGxhY2VUeXBlJTIyJTNBJTVCJTVEJTJDJTIyam9iQ2F0ZWdvcnklMjIlM0ElNUIlNUQlMkMlMjJwb3NpdGlvblR5cGUlMjIlM0ElNUIlNUQlN0Q=\"},\"extensions\":{\"trustedDocument\":{\"id\":\"search-google-jobs\"}}}",
+    "paging": {
+     "where": "body",
+     "path": [
+      "variables",
+      "first"
+     ],
+     "kind": "offset",
+     "start": 10,
+     "size": null,
+     "size_path": null
+    },
+    "sample_titles": [
+     "Senior Applied Data Scientist, Context Intelligence & Autonomous Systems",
+     "Director, Product Management, Context Engine",
+     "Global Mobility Manager",
+     "Sr. Software Engineer",
+     "Platform Engineer - AI Infrastructure & Multi-Cloud Platform"
+    ],
+    "found_count": 10
+   },
+   "verify": {
+    "ok": true,
+    "total": 80,
+    "india": 28,
+    "via": "http",
+    "sample": [
+     "Senior Applied Data Scientist, Context Intelligence & Autonomous Systems",
+     "Director, Product Management, Context Engine",
+     "Global Mobility Manager"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://careers.teradata.com/jobs",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Teradata"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.tesco.com/en_GB/careers",
+   "notes": [],
+   "name": "Tesco"
+  },
+  {
+   "source": {
+    "type": "oracle_hcm",
+    "host": "edbz.fa.us2.oraclecloud.com",
+    "site": "CX",
+    "found_on": "https://careers.ti.com/en/sites/CX/jobs"
+   },
+   "verify": {
+    "ok": true,
+    "total": 75,
+    "india": 75,
+    "via": "http",
+    "sample": [
+     "Analog IC Design Engineer",
+     "Validation Engineer",
+     "Digital Validation/AVV Engineer"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://careers.ti.com/en/sites/CX/jobs",
+   "notes": [
+    "suggested oracle_hcm didn't work: Blocked: not JSON from https://careers.ti.com/errors/404: '<!doctype html>\\n<html lang=\"en\">\\n    <head>\\n        <meta ch'"
+   ],
+   "name": "Texas Instruments"
+  },
+  {
+   "name": "Tide",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Toast",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Toddle",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Traya"
+  },
+  {
+   "name": "Treebo Hospitality Ventures",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "tripadvisor",
+    "found_on": "https://careers.tripadvisor.com/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 21,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "B2B Marketing Specialist",
+     "Back-end Software Engineer",
+     "Business Development Executive"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.tripadvisor.com/",
+   "notes": [],
+   "name": "Tripadvisor"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "truefoundry",
+    "found_on": "name guess",
+    "india_jobs": 10,
+    "total_jobs": 22
+   },
+   "verify": {
+    "ok": true,
+    "total": 22,
+    "india": 10,
+    "via": "http",
+    "sample": [
+     "Account Executive (Focus on Enterprise Sales)",
+     "Account Executive (Focus on Enterprise Sales)",
+     "Account Executive (Focus on Enterprise Sales)"
+    ]
+   },
+   "via": "name guess",
+   "careers_url": "name guess",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "TrueFoundry"
+  },
+  {
+   "source": {
+    "type": "lever",
+    "slug": "turvo",
+    "found_on": "name guess",
+    "india_jobs": 5,
+    "total_jobs": 6
+   },
+   "verify": {
+    "ok": true,
+    "total": 6,
+    "india": 5,
+    "via": "http",
+    "sample": [
+     "Digital Marketing Manager",
+     "Engineering Manager - Data",
+     "Senior Site Reliability Engineer"
+    ]
+   },
+   "via": "name guess",
+   "careers_url": "name guess",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Turvo"
+  },
+  {
+   "name": "UBS",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "udaan.com",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "UiPath",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "eightfold",
+    "host": "apply.ukg.com",
+    "domain": "ukg.com",
+    "found_on": "https://apply.ukg.com/careers?start=0&pid=893399111588&sort_by=timestamp"
+   },
+   "verify": {
+    "ok": true,
+    "total": 40,
+    "india": 40,
+    "via": "http",
+    "sample": [
+     "AI Data Engineer II",
+     "Lead Product Manager- Integration Platform",
+     "Staff Software Engineer- Eng"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://apply.ukg.com/careers?start=0&pid=893399111588&sort_by=timestamp",
+   "notes": [],
+   "name": "UKG"
+  },
+  {
+   "name": "Uniphore",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.unisys.com/careers",
+   "notes": [
+    "search: 0 candidate pages"
+   ],
+   "name": "Unisys"
+  },
+  {
+   "name": "Vegapay",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Verizon",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "VIRGIO"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.wayfair.com/careers/jobs",
+   "notes": [
+    "suggested greenhouse didn't work: Error: Page.evaluate: TypeError: Failed to fetch\n    at https://client.px-cloud.net/PX3Vk96I6i/main.min.js:4:97672\n    at eval (eval at evaluate (:311:30), <anonymous>",
+    "suggested workday didn't work: Blocked: HTTP 401 from https://wayfair.wd1.myworkdayjobs.com/wday/cxs/wayfair/Wayfair_Careers/jobs"
+   ],
+   "name": "Wayfair"
+  },
+  {
+   "name": "Weave",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://whatfix.com/careers/",
+   "notes": [],
+   "name": "Whatfix"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Wint Wealth"
+  },
+  {
+   "name": "Wise",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.wishlink.com/careers",
+   "notes": [],
+   "name": "Wishlink"
+  },
+  {
+   "name": "Wissen Technology",
+   "error": "ValueError: \"'website'\" does not appear to be an IPv4 or IPv6 address"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.zact.ai/careers",
+   "notes": [],
+   "name": "Zact"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.zaggle.in/careers",
+   "notes": [],
+   "name": "Zaggle"
+  },
+  {
+   "source": {
+    "type": "ashby",
+    "name": "zapier",
+    "found_on": "https://zapier.com/jobs"
+   },
+   "verify": {
+    "ok": true,
+    "total": 6,
+    "india": 1,
+    "via": "http",
+    "sample": [
+     "Sales Assist Representative",
+     "Account Executive, Mid Market",
+     "Sr. Technical Account Manager"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://zapier.com/jobs",
+   "notes": [],
+   "name": "Zapier"
+  },
+  {
+   "name": "Zebra Technologies",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "phenom",
+    "host": "careers.zelis.com",
+    "refnum": "ZOBZDHUS",
+    "locale": "en_in",
+    "found_on": "https://careers.zelis.com/in/en"
+   },
+   "verify": {
+    "ok": true,
+    "total": 18,
+    "india": 18,
+    "via": "http",
+    "sample": [
+     "Salesforce Manager",
+     "Software Engineer",
+     "Senior Software Engineer"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.zelis.com/in/en",
+   "notes": [],
+   "name": "Zelis"
+  },
+  {
+   "name": "Zemoso Technologies",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Zenduty"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.eternal.com/careers/",
+   "notes": [],
+   "name": "Zomato"
+  },
+  {
+   "name": "ZoomInfo",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "name": "Zscaler",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "dom",
+    "url": "https://www.zuddl.com/culture#job-listing",
+    "found_count": 12,
+    "sample_titles": [
+     "Senior Product Manager",
+     "Enterprise Account Executive",
+     "Manager, Sales Development",
+     "Software Engineer",
+     "Product Marketing Specialist"
+    ],
+    "assume_india": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 12,
+    "india": 12,
+    "via": "browser",
+    "sample": [
+     "Senior Product Manager",
+     "Enterprise Account Executive",
+     "Manager, Sales Development"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.zuddl.com/culture#job-listing",
+   "notes": [],
+   "name": "Zuddl"
+  },
+  {
+   "name": "Zuora",
+   "error": "TaskTimeout: took longer than 210s"
+  }
+ ]
+}

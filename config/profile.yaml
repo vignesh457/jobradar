@@ -1,0 +1,59 @@
+# What counts as "a job for me". Built from your resume, then widened on purpose: any SDE / full-stack /
+# backend / frontend / AI / FDE-style engineering role is kept. The dashboard then lets you narrow by role,
+# experience and location, so nothing is thrown away too early.
+# Patterns are case-insensitive regular expressions matched against the job TITLE.
+
+# A title must match at least one of these to be kept
+include_titles:
+  - 'software|\bsde\b|\bswe\b|\bsdet\b|s\.d\.e'
+  - '\bdevelop'                                   # developer, development engineer
+  - 'programmer|\bcoder\b'
+  - 'full[\s-]?stack|back[\s-]?end|front[\s-]?end|\bui engineer|web engineer'
+  - '\bjava\b|spring|node|react|angular|javascript|typescript|\bmern\b|\bmean\b|python|golang|\bgo engineer|\.net\b|c\+\+|kotlin|\bscala\b|\brust\b'
+  - '\bai\b|\bml\b|machine learning|gen[\s-]?ai|\bllm|applied (ai|ml|scien)|artificial intelligence|deep learning|\bnlp\b|computer vision|ai agents?|agentic'
+  - 'forward[\s-]deployed|\bfde\b|deployment engineer|solutions? engineer|customer engineer|implementation engineer|integration engineer'
+  - 'member of technical staff|\bmts\b|technical staff|founding engineer|product engineer|founding'
+  - '(application|applications|platform|product|web|mobile|cloud|api|systems?|infrastructure|distributed|data|devops|site reliability|sre|reliability|security|automation|tools?|android|ios|flutter|backend|frontend)\s+engineer'
+  - '\bengineer\s*(i|ii|1|2|3|-\s*i|-\s*ii)\b|^(senior |sr\.? |staff |lead |principal )?engineer\b'
+  - 'associate engineer|graduate engineer|engineer trainee|trainee engineer|technology analyst|engineering analyst|analyst.*(engineer|developer|technology)|(software|application|systems|it) (technical )?analyst|graduate (trainee|programme|program)|new grad|fresher'
+  - 'android|\bios\b|react native|flutter'
+  - 'devops|\bsre\b|site reliability|cloud engineer|platform engineer|data engineer|mlops'
+
+# ...and must not match any of these
+exclude_titles:
+  - 'sales|pre[\s-]?sales|account (manager|executive|director)|marketing|recruit|talent acquisition|\bhr\b|human resources|finance|legal|accountant|payroll|customer success|customer support|business development|learning (and|&) development|\bl&d\b'
+  - 'hardware|asic|\brtl\b|fpga|vlsi|physical design|silicon|analog|layout|mechanical|electrical|civil|chemical|manufacturing|process engineer|mechatronics|maintenance engineer|production engineer|piping|hvac'
+  - 'design verification|post[\s-]?silicon|pre[\s-]?silicon|dft\b|\bsta\b|circuit|pcb|antenna|\brf\b|optical'
+  - 'technical support|helpdesk|help desk|desktop support|field (service )?engineer|service desk|it support|noc engineer'
+  - 'network engineer|telecom engineer|voice engineer'
+  - 'apprentice|trainee \(non'          # tech internships are kept: they show only with the "Entry level" filter
+  - 'embedded|firmware|autosar|device driver|\bbsp\b|microcontroller|\bmcu\b|\bplc\b|scada|bootloader|\becu\b|infotainment|adas|automotive (software|engineer)'
+  - 'supply chain|procurement|sourcing|logistics|warehouse|inventory|demand plann|\bbuyer\b|commodity|packaging|regulatory|clinical|pharmacovigilance|medical (writer|affairs)|actuar|underwrit|\baudit|\btax\b|treasury|compliance analyst|risk analyst|credit analyst|fraud analyst|business analyst|operations (analyst|associate|executive|manager)'
+  - 'manual test|\bqa analyst|automation tester'
+  - '\bsap\b|abap|salesforce (developer|admin)|servicenow developer|mainframe|cobol|\bas400\b|oracle ebs|peoplesoft|dynamics 365|sharepoint|guidewire|pega\b|appian|mulesoft developer'
+
+# Titles that usually need more than ~3 years. Tagged "Senior"; the dashboard hides them by default (one click to show).
+senior_titles: 'senior|\bsr\.?\b|\bstaff (software |data |ml |machine learning |backend |frontend |full[\s-]?stack |site reliability |security |product |platform |ai )?(engineer|developer|scientist)|principal|\blead\b|manager|director|head of|\bhead\b|architect|\bvp\b|vice president|distinguished|fellow|\biii\b|\biv\b|\bsde\s*-?\s*3|\bl[5-9]\b|expert|specialist ii'
+
+# Your skills (from the resume). Used to show matches and to rank jobs by fit.
+skills:
+  Java: '\bjava\b(?!script)'
+  Spring Boot: 'spring\s*boot|spring\s*(framework|mvc|cloud|security|data|batch)'
+  Node.js: 'node\.?js|\bnodejs\b|\bnode\s+js\b|express\.?js|\bnest\.?js'
+  React: '\breact(\.?js)?\b'
+  Next.js: 'next\.?js'
+  TypeScript: 'typescript'
+  JavaScript: 'javascript'
+  Python: '\bpython'
+  Microservices: 'micro[\s-]?services?'
+  REST APIs: '\brest(ful)?\s*(apis?|services?|web)|\brestful\b|web services|\bgraphql\b|api (design|development|integration)s?'
+  SQL: '\bsql\b|postgres|mysql'
+  MongoDB: 'mongo'
+  Redis: '\bredis'
+  Kafka/Queues: 'kafka|rabbitmq|service bus|\bsqs\b|message queue|pub/?sub'
+  Azure: '\bazure'
+  AWS: '\baws\b|amazon web services'
+  Docker/K8s: 'docker|kubernetes|\bk8s'
+  GenAI/LLM: 'gen[\s-]?ai|\bllms?\b|large language|\brag\b|retrieval[\s-]augmented|langchain|llamaindex|prompt engineering|ai agents?|agentic|vector (db|database|search|store)|\bembeddings?\b|spring ai|\bmcp\b'
+  DSA/System design: 'data structures|algorithms|system design|low[\s-]level design|high[\s-]level design|\blld\b|\bhld\b'
+  React Native: 'react native|\bexpo\b'

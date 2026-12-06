@@ -1,0 +1,3624 @@
+- name: HighRadius
+  hyderabad_office: true
+  domain: highradius.com
+  source:
+    type: greenhouse
+    token: highradius
+  status: found
+- name: Tekion Corp
+  hyderabad_office: true
+  domain: tekion.com
+  source:
+    type: ashby
+    name: tekion
+  status: found
+- name: Deepen AI
+  hyderabad_office: true
+  domain: deepen.ai
+  source:
+    type: api
+    url: https://www.deepen.ai/api/careers
+    method: GET
+    items_path:
+    - items
+    fields:
+      title: title
+      id: id
+      location: location
+      posted: publishedAt
+      desc: description
+    page_url: https://www.deepen.ai/careers#roles
+    url_template: https://www.deepen.ai/careers/{id}
+  status: found
+- name: Rupeek
+  hyderabad_office: false
+  domain: rupeek.com
+- name: Avaamo
+  hyderabad_office: false
+  domain: avaamo.ai
+  careers_url: https://avaamo.ai/career
+- name: Mindtickle
+  hyderabad_office: false
+  domain: mindtickle.com
+  source:
+    type: lever
+    slug: mindtickle
+  status: found
+- name: Electronic Arts (EA)
+  hyderabad_office: true
+  domain: ea.com
+  source:
+    type: avature
+    base: https://jobs.ea.com/en_US/careers
+    manual: true
+  status: found
+  researched: jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-I/213038
+- name: smallcase
+  hyderabad_office: false
+  domain: smallcase.com
+  careers_url: https://app.pyjamahr.com/careers?company=smallcase&company_uuid=2615584222
+- name: noon
+  hyderabad_office: false
+  domain: noon.com
+- name: ScanPay
+  hyderabad_office: false
+  domain: scanpay.ai
+- name: Mindbody
+  hyderabad_office: false
+  domain: mindbodyonline.com
+  source:
+    type: ashby
+    name: mindbody
+  status: found
+- name: Goldcast
+  hyderabad_office: false
+  domain: goldcast.io
+  careers_url: https://www.goldcast.io/company/careers
+- name: Inkle
+  hyderabad_office: false
+  domain: inkle.ai
+  source:
+    type: dom
+    url: https://careers.inkle.ai/#jobs
+  status: found
+- name: Emergent
+  hyderabad_office: false
+  domain: emergent.sh
+  source:
+    type: greenhouse
+    token: emergentlabsinc
+  status: found
+- name: Bosch
+  hyderabad_office: true
+  domain: bosch.com
+  source:
+    type: smartrecruiters
+    id: BoschGroup
+- name: Mobile Premier League (MPL)
+  hyderabad_office: false
+  domain: mpl.live
+  source:
+    type: darwinbox
+    host: mpl.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://mpl.darwinbox.in/ms/candidatev2/main/careers/allJobs
+- name: Cashfree Payments
+  hyderabad_office: false
+  domain: cashfree.com
+  source:
+    type: api
+    url: https://careers.kula.ai/api/internal/ats_job_posts?accountName=cashfree&page=1&type=ats_job_post.index&items=99
+    method: GET
+    items_path:
+    - data
+    fields:
+      title: title
+      id: id
+    page_url: https://www.cashfree.com/careers/#open-positions
+    assume_india: true
+  status: found
+- name: Quickads
+  hyderabad_office: false
+  domain: quickads.ai
+  careers_url: https://www.quickads.ai/careers
+- name: StepOut
+  hyderabad_office: false
+  domain: stepout.studio
+- name: Powerplay
+  hyderabad_office: false
+  domain: getpowerplay.in
+  careers_url: https://www.freshteam.com
+- name: Tripadvisor
+  hyderabad_office: false
+  domain: tripadvisor.com
+  source:
+    type: greenhouse
+    token: tripadvisor
+  status: found
+- name: Fynd
+  hyderabad_office: false
+  domain: fynd.com
+  careers_url: https://www.fynd.com/careers
+- name: Teradata
+  hyderabad_office: true
+  domain: teradata.com
+  source:
+    type: api
+    url: https://careers.teradata.com/graphql
+    method: POST
+    items_path:
+    - data
+    - searchJobs
+    - results
+    - nodes
+    fields:
+      title: title
+      id: id
+      posted: postedOn
+      desc: descriptionHTML
+    headers:
+      accept: '*/*'
+      content-type: application/json
+    page_url: https://careers.teradata.com/jobs
+    body: '{"operationName": "searchJobs", "variables": {"query": "", "first": 200, "start": 0, "filters": {"location": [], "workplaceType": [], "jobCategory": [], "positionType": []}}, "extensions": {"trustedDocument": {"id":
+      "search-google-jobs"}}}'
+    note: if this fails, discovery re-learns it
+  status: found
+- name: Delhivery
+  hyderabad_office: true
+  domain: delhivery.com
+  careers_url: https://delhivery.darwinbox.in/ms/candidatev2/main/careers/allJobs
+  source:
+    type: darwinbox
+    host: delhivery.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Zapier
+  hyderabad_office: false
+  domain: zapier.com
+  source:
+    type: ashby
+    name: zapier
+  status: found
+- name: LeadSquared
+  hyderabad_office: true
+  domain: leadsquared.com
+  careers_url: https://leadsquaredhrms.darwinbox.in/ms/candidatev2/main/careers/allJobs
+  source:
+    type: darwinbox
+    host: leadsquaredhrms.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: StockX
+  hyderabad_office: false
+  domain: stockx.com
+  source:
+    type: greenhouse
+    token: stockx
+  status: found
+- name: TrueFoundry
+  hyderabad_office: false
+  domain: truefoundry.com
+  source:
+    type: greenhouse
+    token: truefoundry
+  status: found
+- name: District
+  hyderabad_office: false
+  domain: district.in
+  careers_url: https://www.eternal.com/careers/
+  researched: true
+  note: Eternal group (Zomato/Blinkit/District) hires only through employee referrals; no public job list.
+- name: GoodScore
+  hyderabad_office: false
+  domain: goodscore.app
+- name: CommerceIQ
+  hyderabad_office: false
+  domain: commerceiq.ai
+  source:
+    type: greenhouse
+    token: commerceiq
+  status: found
+- name: Observe.AI
+  hyderabad_office: false
+  domain: observe.ai
+  source:
+    type: greenhouse
+    token: observeai
+  status: found
+- name: DAZN India
+  hyderabad_office: true
+  domain: dazn.com
+  source:
+    type: api
+    url: https://careers.dazn.com/postings.json
+    method: GET
+    items_path:
+    - data
+    fields:
+      title: title
+      id: id
+      url: url
+      location: location
+      desc: description
+    headers:
+      accept: application/json, text/javascript, */*; q=0.01
+      x-requested-with: XMLHttpRequest
+    page_url: https://careers.dazn.com/all-jobs
+  status: found
+- name: Unisys
+  hyderabad_office: true
+  domain: unisys.com
+  source:
+    type: workday
+    host: unisys.wd5.myworkdayjobs.com
+    tenant: unisys
+    site: External
+    manual: true
+  status: found
+  researched: unisys.wd5.myworkdayjobs.com/en-US/External/job/Hyderabad-TS-India/...
+- name: Fanatics
+  hyderabad_office: true
+  domain: fanaticsinc.com
+  source:
+    type: greenhouse
+    token: fanaticscommerce
+    manual: true
+  status: found
+  researched: job-boards.greenhouse.io/fanaticscommerce/jobs/4337440009 (Hyderabad)
+- name: Delta Air Lines
+  hyderabad_office: false
+  domain: delta.com
+  careers_url: https://delta.avature.net/careers
+- name: Octave
+  hyderabad_office: false
+  domain: octave.com
+  careers_url: https://career5.successfactors.eu/career?site=&amp;company=intergraphP2&amp;lang=en%5FUS&amp;login_ns=register&amp;career_ns=home&amp;navBarLevel=MY_PROFILE
+- name: Zelis
+  hyderabad_office: true
+  domain: zelis.com
+  source:
+    type: phenom
+    host: careers.zelis.com
+    refnum: ZOBZDHUS
+    locale: en_in
+  status: found
+- name: ShopDeck
+  hyderabad_office: false
+  domain: shopdeck.com
+- name: Nanonets
+  hyderabad_office: false
+  domain: nanonets.com
+  source:
+    type: ashby
+    name: nanonets
+  status: found
+- name: Country Delight
+  hyderabad_office: false
+  domain: countrydelight.in
+- name: Wissen Technology
+  hyderabad_office: true
+  domain: wissen.com
+  source:
+    type: dom
+    url: https://careers.wissen.com/jobs/Careers
+    assume_india: true
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://careers.wissen.com/jobs/Careers
+- name: Kulu
+  hyderabad_office: false
+  domain: kulu.ai
+- name: ixigo
+  hyderabad_office: false
+  domain: ixigo.com
+  source:
+    type: smartrecruiters
+    id: ixigo
+  status: found
+- name: PW (PhysicsWallah)
+  hyderabad_office: true
+  domain: pw.live
+  note: pw.live/careers returns 404.
+  researched: true
+- name: OLX India
+  hyderabad_office: false
+  domain: olx.in
+- name: Kenyt.AI
+  hyderabad_office: false
+  domain: kenyt.ai
+- name: Cleartrip
+  hyderabad_office: false
+  domain: cleartrip.com
+  careers_url: https://flipkart.turbohire.co/careerpage/4d757ba0-3d57-448a-b82c-238ed87ac90f
+  source:
+    type: dom
+    url: https://flipkart.turbohire.co/careerpage/4d757ba0-3d57-448a-b82c-238ed87ac90f
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  note: Uses Flipkart's TurboHire, which was down for maintenance on Dec 6.
+- name: Alteryx
+  hyderabad_office: true
+  domain: alteryx.com
+  source:
+    type: workday
+    host: alteryx.wd108.myworkdayjobs.com
+    tenant: alteryx
+    site: AlteryxCareers
+  status: found
+- name: GE Vernova
+  hyderabad_office: true
+  also_known_as:
+  - GE Digital
+  domain: gevernova.com
+  source:
+    type: workday
+    host: gevernova.wd5.myworkdayjobs.com
+    tenant: gevernova
+    site: Vernova_ExternalSite
+  status: found
+- name: Parspec
+  hyderabad_office: false
+  domain: parspec.io
+  source:
+    type: ashby
+    name: parspec
+  status: found
+- name: Ciena
+  hyderabad_office: true
+  domain: ciena.com
+  source:
+    type: workday
+    host: ciena.wd5.myworkdayjobs.com
+    tenant: ciena
+    site: Careers
+  status: found
+- name: Indeed
+  hyderabad_office: true
+  also_known_as:
+  - Indeed.com
+  domain: indeed.com
+  careers_url: https://indeed.jobs/
+  researched: true
+  note: indeed.jobs shows a bot check; check manually.
+- name: Oracle
+  hyderabad_office: true
+  also_known_as:
+  - Oracle_NetSuite
+  domain: oracle.com
+  source:
+    type: oracle_hcm
+    host: eeho.fa.us2.oraclecloud.com
+    site: CX_45001
+- name: JobTwine
+  hyderabad_office: false
+  domain: jobtwine.com
+- name: Bright Money
+  hyderabad_office: false
+  domain: brightmoney.co
+- name: PayPal
+  hyderabad_office: true
+  also_known_as:
+  - Venmo
+  domain: paypal.com
+  source:
+    type: eightfold
+    host: paypal.eightfold.ai
+    domain: paypal.com
+- name: Turvo
+  hyderabad_office: true
+  domain: turvo.com
+  source:
+    type: lever
+    slug: turvo
+  status: found
+- name: Birla Pivot
+  hyderabad_office: false
+  domain: birlapivot.com
+- name: Phronetic AI
+  hyderabad_office: false
+  domain: phronetic.ai
+  careers_url: https://phronetic.keka.com/careers
+- name: Omnissa
+  hyderabad_office: false
+  domain: omnissa.com
+  source:
+    type: dom
+    url: https://www.omnissa.com/careers/jobs/?location=india
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: GeekyAnts
+  hyderabad_office: false
+  domain: geekyants.com
+- name: Kotak Mahindra Bank
+  hyderabad_office: true
+  also_known_as:
+  - Kotak811
+  domain: kotak.com
+  note: moved to kotak.bank.in; careers page not found there.
+  researched: true
+- name: DreamStreet
+  hyderabad_office: false
+  domain: dreamstreet.in
+- name: Finmo
+  hyderabad_office: false
+  domain: finmo.net
+  source:
+    type: smartrecruiters
+    id: finmo
+  status: found
+- name: Zact
+  hyderabad_office: false
+  domain: zact.ai
+- name: Habuild
+  hyderabad_office: false
+  domain: habuild.in
+- name: Gupshup
+  hyderabad_office: false
+  domain: gupshup.io
+- name: Narvar
+  hyderabad_office: false
+  domain: narvar.com
+  source:
+    type: greenhouse
+    token: narvar
+  status: found
+- name: Kissht
+  hyderabad_office: false
+  domain: kissht.com
+- name: GoTo Group
+  hyderabad_office: false
+  domain: goto.com
+  source:
+    type: workday
+    host: goto.wd5.myworkdayjobs.com
+    tenant: goto
+    site: gotocareers
+  status: found
+- name: Cloudera
+  hyderabad_office: false
+  domain: cloudera.com
+  source:
+    type: workday
+    host: cloudera.wd5.myworkdayjobs.com
+    tenant: cloudera
+    site: External_Career
+  status: found
+- name: Traya
+  hyderabad_office: false
+  domain: traya.health
+- name: Warner Bros. Discovery
+  hyderabad_office: true
+  domain: wbd.com
+  source:
+    type: workday
+    host: warnerbros.wd5.myworkdayjobs.com
+    tenant: warnerbros
+    site: global
+- name: Notion
+  hyderabad_office: false
+  domain: notion.so
+  source:
+    type: ashby
+    name: notion
+- name: Teachmint
+  hyderabad_office: false
+  domain: teachmint.com
+  source:
+    type: api
+    url: https://teachmint.keka.com/careers/api/embedjobs/default/active/a2d014c9-834b-4fa1-a3e5-d2a66769d64d
+    method: GET
+    items_path: []
+    fields:
+      title: title
+      id: id
+      desc: description
+    page_url: https://teachmint.keka.com/careers
+    url_template: https://teachmint.keka.com/careers/jobdetails/{id}
+  status: found
+- name: JioHotstar
+  hyderabad_office: false
+  also_known_as:
+  - Viacom18 Media Private Limited
+  - Hotstar
+  domain: jiostar.com
+- name: Sapiens
+  hyderabad_office: true
+  domain: sapiens.com
+  source:
+    type: hibob
+    slug: sapiens
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://careers.sapiens.com
+- name: Altimetrik
+  hyderabad_office: true
+  domain: altimetrik.com
+  source:
+    type: dom
+    url: https://altimetrik.ripplehire.com/candidate/?token=SWCslMw2ct8eSm7LyqVb&source=CAREERSITE#list
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://altimetrik.ripplehire.com/candidate/?token=SWCslMw2ct8eSm7LyqVb&source=CAREERSITE#list
+- name: Druva
+  hyderabad_office: false
+  domain: druva.com
+  source:
+    type: greenhouse
+    token: druva
+  status: found
+- name: Okta
+  hyderabad_office: false
+  domain: okta.com
+  source:
+    type: greenhouse
+    token: okta
+- name: Fluxon
+  hyderabad_office: false
+  domain: fluxon.com
+  source:
+    type: greenhouse
+    token: fluxon
+  status: found
+- name: Wint Wealth
+  hyderabad_office: false
+  domain: wintwealth.com
+- name: NTT Data
+  hyderabad_office: true
+  domain: nttdata.com
+  careers_url: https://careers.nttdata.com/global/en
+  source:
+    type: phenom
+    host: careers.nttdata.com
+    locale: en_global
+    url_prefix: /global/en
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Pixis
+  hyderabad_office: false
+  domain: pixis.ai
+- name: JazzX AI
+  hyderabad_office: false
+  domain: jazzx.ai
+  source:
+    type: greenhouse
+    token: jazzx-ai
+  status: found
+- name: Porter
+  hyderabad_office: false
+  domain: porter.in
+  source:
+    type: darwinbox
+    host: porter.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://porter.darwinbox.in/ms/candidatev2/main/careers/allJobs
+- name: IBM
+  hyderabad_office: true
+  also_known_as:
+  - HashiCorp
+  domain: ibm.com
+  source:
+    type: ibm
+    manual: true
+  status: ok
+  researched: true
+  checked: '2026-12-06'
+- name: Locus
+  hyderabad_office: false
+  domain: locus.sh
+  source:
+    type: darwinbox
+    host: locus.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://locus.darwinbox.in/ms/candidatev2/main/careers/allJobs
+- name: Trimble Inc.
+  hyderabad_office: false
+  domain: trimble.com
+  source:
+    type: workday
+    host: trimble.wd1.myworkdayjobs.com
+    tenant: trimble
+    site: TrimbleCareers
+- name: Snabbit
+  hyderabad_office: false
+  domain: snabbit.in
+- name: Hitachi Vantara
+  hyderabad_office: true
+  domain: hitachivantara.com
+  source:
+    type: workday
+    host: hitachi.wd1.myworkdayjobs.com
+    tenant: hitachi
+    site: hitachi
+    manual: true
+  status: found
+  researched: hitachi.wd1…/hitachi/job/Hyderabad-Telangana-India/… (Vantara + Digital Services share it)
+  also_known_as:
+  - Hitachi Digital Services
+- name: GreyOrange
+  hyderabad_office: false
+  domain: greyorange.com
+- name: ShyftLabs
+  hyderabad_office: false
+  domain: shyftlabs.io
+  source:
+    type: lever
+    slug: shyftlabs
+  status: found
+- name: Zenduty
+  hyderabad_office: false
+  domain: zenduty.com
+- name: ModMed India
+  hyderabad_office: true
+  domain: modmed.com
+  source:
+    type: workday
+    host: modmed.wd501.myworkdayjobs.com
+    tenant: modmed
+    site: ModMed12
+  status: found
+- name: Hitachi Solutions India Pvt Ltd
+  hyderabad_office: true
+  domain: hitachi-solutions.com
+  source:
+    type: smartrecruiters
+    id: hitachisolutions
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Flipkart
+  hyderabad_office: true
+  also_known_as:
+  - Filpkart
+  domain: flipkart.com
+  careers_url: https://flipkart.turbohire.co/careerpage/4d757ba0-3d57-448a-b82c-238ed87ac90f
+  careers_url_manual: true
+  careers_system: turbohire
+  source:
+    type: dom
+    url: https://flipkart.turbohire.co/careerpage/4d757ba0-3d57-448a-b82c-238ed87ac90f
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  note: TurboHire (Flipkart's hiring system) was down for maintenance on Dec 6; the browser source should work once it is back.
+- name: Sprinklr
+  hyderabad_office: true
+  domain: sprinklr.com
+  source:
+    type: workday
+    host: sprinklr.wd1.myworkdayjobs.com
+    tenant: sprinklr
+    site: careers
+    manual: true
+  status: found
+  researched: sprinklr.wd1…/en-US/careers/job/…_113301-JOB-1
+- name: Recykal.com
+  hyderabad_office: true
+  domain: recykal.com
+- name: Signzy
+  hyderabad_office: false
+  domain: signzy.com
+  source:
+    type: api
+    url: https://signzy.keka.com/careers/api/embedjobs/default/active/54e30b3d-e138-4862-8055-8b2ce8c31009
+    method: GET
+    items_path: []
+    fields:
+      title: title
+      id: id
+      location: jobLocations
+      desc: description
+      exp_text: experience
+    headers:
+      accept: '*/*'
+    page_url: https://signzy.keka.com/careers
+    url_template: https://signzy.keka.com/careers/jobdetails/{id}
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://signzy.keka.com/careers
+- name: Invesco Ltd.
+  hyderabad_office: true
+  domain: invesco.com
+  source:
+    type: workday
+    host: invesco.wd1.myworkdayjobs.com
+    tenant: invesco
+    site: IVZ
+- name: NxtWave
+  hyderabad_office: true
+  domain: nxtwave.tech
+  source:
+    type: html_list
+    url: https://nxtwave.freshteam.com/jobs
+    link: freshteam\.com/jobs/[^/?#]+/[^/?#]+
+    max_pages: 1
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://nxtwave.freshteam.com/jobs
+- name: Sureify
+  hyderabad_office: true
+  domain: sureify.com
+  source:
+    type: greenhouse
+    token: sureify
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: Blue Yonder
+  hyderabad_office: true
+  domain: blueyonder.com
+  source:
+    type: workday
+    host: jda.wd5.myworkdayjobs.com
+    tenant: jda
+    site: JDA_Careers
+    manual: true
+  status: found
+  researched: jda.wd5.myworkdayjobs.com/JDA_Careers
+- name: Zuddl
+  hyderabad_office: false
+  domain: zuddl.com
+- name: Obvitree
+  hyderabad_office: false
+  domain: obvitree.com
+- name: Tide
+  hyderabad_office: true
+  domain: tide.co
+  source:
+    type: greenhouse
+    token: tide
+    manual: true
+  status: found
+  researched: job-boards.greenhouse.io/tide/jobs/6672054003 (India, Hyderabad)
+- name: Wise
+  hyderabad_office: true
+  domain: wise.com
+  source:
+    type: smartrecruiters
+    id: Wise
+    manual: true
+  status: found
+  researched: jobs.smartrecruiters.com/Wise/744000143168697 (HITEC City, Hyderabad)
+- name: Moody's Corporation
+  hyderabad_office: true
+  domain: moodys.com
+  source:
+    type: talentbrew
+    base: https://careers.moodys.com
+    manual: true
+  status: ok
+  researched: true
+  checked: '2026-12-06'
+- name: Uniphore
+  hyderabad_office: false
+  domain: uniphore.com
+  source:
+    type: workday
+    host: uniphore.wd503.myworkdayjobs.com
+    tenant: uniphore
+    site: Uniphore
+    found_on: https://www.uniphore.com/careers/
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://www.uniphore.com/careers/
+- name: HashedIn by Deloitte
+  hyderabad_office: true
+  domain: hashedin.com
+  source:
+    type: dom
+    url: https://hashedin.com/careers
+    manual: true
+  status: found
+  researched: jobs listed on page; Deloitte USI Avature also covers
+- name: Codebasics
+  hyderabad_office: false
+  domain: codebasics.io
+- name: Innovaccer
+  hyderabad_office: false
+  domain: innovaccer.com
+  source:
+    type: dom
+    url: https://innovaccer.com/careers/jobs
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://innovaccer.com/careers/jobs
+- name: Synopsys Inc
+  hyderabad_office: true
+  domain: synopsys.com
+  source:
+    type: talentbrew
+    base: https://careers.synopsys.com
+    manual: true
+  careers_url: https://careers.synopsys.com/search-jobs
+  careers_url_manual: true
+- name: ShipBob
+  hyderabad_office: true
+  domain: shipbob.com
+  source:
+    type: greenhouse
+    token: shipbobinc
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: Draup
+  hyderabad_office: true
+  domain: draup.com
+- name: Pragmatyc
+  hyderabad_office: false
+  domain: pragmatyc.com
+  source:
+    type: api
+    url: https://cms.pragmatyc.com/api/job-post-forms?filters[reqclosed][$eq]=false&sort=publishedAt:desc&populate=*
+    method: GET
+    items_path:
+    - data
+    fields:
+      title: title
+      id: id
+      location: location
+      posted: publishedAt
+    headers:
+      accept: '*/*'
+    page_url: https://pragmatyc.com/careers
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://pragmatyc.com/careers
+- name: ZoomInfo
+  hyderabad_office: false
+  domain: zoominfo.com
+  source:
+    type: greenhouse
+    token: zoominfo
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: Ericsson
+  hyderabad_office: true
+  domain: ericsson.com
+  source:
+    type: eightfold
+    host: jobs.ericsson.com
+    domain: ericsson.com
+    browser: true
+    manual: true
+  status: found
+  researched: Powered by eightfold.ai pcsx
+- name: InMobi Advertising
+  hyderabad_office: false
+  domain: inmobi.com
+  source:
+    type: greenhouse
+    token: inmobi
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: Saviynt
+  hyderabad_office: false
+  domain: saviynt.com
+  source:
+    type: lever
+    slug: saviynt
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: Liberis
+  hyderabad_office: false
+  domain: liberis.com
+  source:
+    type: greenhouse
+    token: liberis
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: RECRIVIO
+  hyderabad_office: false
+  domain: recrivio.com
+- name: PriceLabs
+  hyderabad_office: true
+  domain: pricelabs.co
+  source:
+    type: workable
+    slug: pricelabs
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: udaan.com
+  hyderabad_office: false
+  domain: udaan.com
+  source:
+    type: darwinbox
+    host: udaan.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://udaan.darwinbox.in/ms/candidatev2/main/careers/allJobs
+- name: ClairLabs
+  hyderabad_office: false
+  domain: clairlabs.ai
+- name: Progress
+  hyderabad_office: true
+  domain: progress.com
+  source:
+    type: html_list
+    url: https://jobs.jobvite.com/progress/search?p={page}
+    start: 0
+    link: /progress/job/
+    manual: true
+  status: found
+  researched: jobs.jobvite.com/progress/job/oT43yfwi Hyderabad
+- name: Gameberry Labs
+  hyderabad_office: false
+  domain: gameberrylabs.com
+  source:
+    type: api
+    url: https://gameberry.keka.com/careers/api/embedjobs/default/active/c69cfb2f-b876-4b10-bba3-a2f6411cd7f5
+    method: GET
+    items_path: []
+    fields:
+      title: title
+      id: id
+      location: jobLocations
+      desc: description
+      exp_text: experience
+    headers:
+      accept: '*/*'
+    page_url: https://gameberry.keka.com/careers
+    url_template: https://gameberry.keka.com/careers/jobdetails/{id}
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://gameberry.keka.com/careers
+- name: Delta Exchange
+  hyderabad_office: false
+  domain: delta.exchange
+- name: Sumo Logic
+  hyderabad_office: false
+  domain: sumologic.com
+  source:
+    type: greenhouse
+    token: sumologic
+    found_on: https://www.sumologic.com/company/careers
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://www.sumologic.com/company/careers
+- name: Rapido
+  hyderabad_office: true
+  domain: rapido.bike
+  source:
+    type: darwinbox
+    host: rapido.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://rapido.darwinbox.in/ms/candidatev2/main/careers/allJobs
+- name: Pearson
+  hyderabad_office: true
+  domain: pearson.com
+  source:
+    type: oracle_hcm
+    host: hccz.fa.em3.oraclecloud.com
+    site: CX_2
+    manual: true
+  status: found
+  researched: hccz.fa.em3.oraclecloud.com/…/sites/CX_2/jobs (Pearson Candidate Experience Site)
+- name: Sutherland
+  hyderabad_office: true
+  domain: sutherlandglobal.com
+  source:
+    type: smartrecruiters
+    id: sutherland
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: Clario
+  hyderabad_office: true
+  domain: clario.com
+  source:
+    type: workday
+    host: clarioclinical.wd1.myworkdayjobs.com
+    tenant: clarioclinical
+    site: clarioclinical_careers
+    found_on: https://clario.com/careers/
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://clario.com/careers/
+- name: Shell
+  hyderabad_office: false
+  domain: shell.com
+  source:
+    type: workday
+    host: shell.wd3.myworkdayjobs.com
+    tenant: shell
+    site: shellcareers
+    found_on: https://shell.wd3.myworkdayjobs.com/shellcareers
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://shell.wd3.myworkdayjobs.com/shellcareers
+- name: Impact Analytics
+  hyderabad_office: false
+  domain: impactanalytics.co
+- name: Pixxel
+  hyderabad_office: false
+  domain: pixxel.space
+  careers_url: https://pixxel.darwinbox.in/ms/candidatev2/main/careers/allJobs
+  source:
+    type: darwinbox
+    host: pixxel.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Clazar
+  hyderabad_office: false
+  domain: clazar.io
+- name: PhonePe
+  hyderabad_office: true
+  also_known_as:
+  - Pincode
+  domain: phonepe.com
+  source:
+    type: smartrecruiters
+    id: PHONEPELIMITED
+    found_on: https://www.phonepe.com/careers/job-openings/
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://www.phonepe.com/careers/job-openings/
+- name: DigiCert
+  hyderabad_office: false
+  domain: digicert.com
+  source:
+    type: greenhouse
+    token: digicert
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: Abacus.AI
+  hyderabad_office: true
+  domain: abacus.ai
+  careers_url: https://abacus.ai/jobs
+  researched: true
+- name: Mitti Labs
+  hyderabad_office: false
+  domain: mittilabs.com
+- name: Springworks
+  hyderabad_office: false
+  domain: springworks.in
+- name: Graviton Research Capital LLP
+  hyderabad_office: false
+  domain: gravitontrading.com
+  source:
+    type: greenhouse
+    token: gravitonresearchcapital
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: Groupon
+  hyderabad_office: false
+  domain: groupon.com
+  source:
+    type: greenhouse
+    token: groupon
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: Crunchyroll
+  hyderabad_office: false
+  domain: crunchyroll.com
+  source:
+    type: greenhouse
+    token: crunchyroll
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: apna
+  hyderabad_office: false
+  domain: apna.co
+  source:
+    type: api
+    url: https://careers.apna.co/api/v3/accounts/apna/jobs
+    method: POST
+    items_path:
+    - results
+    fields:
+      title: title
+      id: id
+      location: locations
+    headers:
+      accept: application/json, text/plain, */*
+      content-type: application/json
+    page_url: https://careers.apna.co/#jobs
+    body: '{"query":"","department":[],"location":[],"workplace":[],"worktype":[]}'
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://careers.apna.co/#jobs
+- name: LSEG
+  hyderabad_office: true
+  domain: lseg.com
+  source:
+    type: workday
+    host: lseg.wd3.myworkdayjobs.com
+    tenant: lseg
+    site: Careers
+- name: Prosperr.io
+  hyderabad_office: false
+  domain: prosperr.io
+- name: Komodo Health
+  hyderabad_office: false
+  domain: komodohealth.com
+  source:
+    type: greenhouse
+    token: komodohealth
+    found_on: https://job-boards.greenhouse.io/komodohealth
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://job-boards.greenhouse.io/komodohealth
+- name: Beacon.li
+  hyderabad_office: false
+  domain: beacon.li
+  careers_url: https://www.beacon.li/careers
+- name: GlobalLogic
+  hyderabad_office: true
+  domain: globallogic.com
+  source:
+    type: html_list
+    url: https://www.globallogic.com/career-search-page/page/{page}/?keywords=&experience=&locations=india&workmodel=
+    start: 1
+    max_pages: 60
+    link: /careers/[^/]+-irc\d+/
+    assume_india: true
+    manual: true
+  status: ok
+  researched: true
+  checked: '2026-12-06'
+- name: Pine Labs
+  hyderabad_office: false
+  domain: pinelabs.com
+  source:
+    type: darwinbox
+    host: pinelabs.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://pinelabs.darwinbox.in/ms/candidatev2/main/careers/allJobs
+- name: Licious
+  hyderabad_office: true
+  domain: licious.in
+  source:
+    type: darwinbox
+    host: licious.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://licious.darwinbox.in/ms/candidatev2/main/careers/allJobs
+- name: IndiQube
+  hyderabad_office: true
+  domain: indiqube.com
+- name: Treebo Hospitality Ventures
+  hyderabad_office: false
+  domain: treebo.com
+  source:
+    type: darwinbox
+    host: treebo.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://treebo.darwinbox.in/ms/candidatev2/main/careers/allJobs
+- name: Tanla Platforms Limited
+  hyderabad_office: true
+  domain: tanla.com
+  source:
+    type: dom
+    url: https://www.tanla.com/careers/jobs-listing
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://www.tanla.com/careers/jobs-listing
+- name: HiLabs
+  hyderabad_office: true
+  domain: hilabs.com
+  source:
+    type: dom
+    url: https://www.hilabs.com/careers/all-open-positions?location=india
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://www.hilabs.com/careers/all-open-positions?location=india
+- name: NEWME
+  hyderabad_office: false
+  domain: newme.asia
+- name: Arkahub
+  hyderabad_office: false
+  domain: arkahub.com
+- name: MeltPlan
+  hyderabad_office: false
+  domain: meltplan.com
+  source:
+    type: greenhouse
+    token: meltplan
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: The Walt Disney Company
+  hyderabad_office: false
+  domain: disneycareers.com
+  source:
+    type: workday
+    host: disney.wd5.myworkdayjobs.com
+    tenant: disney
+    site: disneycareer
+- name: T-Mobile
+  hyderabad_office: false
+  domain: t-mobile.com
+- name: Barclays
+  hyderabad_office: true
+  domain: barclays.com
+  source:
+    type: workday
+    host: barclays.wd3.myworkdayjobs.com
+    tenant: barclays
+    site: External_Career_Site_Barclays
+    manual: true
+  status: found
+  researched: Pune/Chennai Software Engineer listings
+- name: UKG
+  hyderabad_office: false
+  domain: ukg.com
+- name: DoorDash
+  hyderabad_office: false
+  domain: doordash.com
+  source:
+    type: greenhouse
+    token: doordashusa
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Algoquant
+  hyderabad_office: false
+  domain: algoquant.com
+- name: ConverzAI
+  hyderabad_office: false
+  domain: converz.ai
+  source:
+    type: smartrecruiters
+    id: converzai
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: FinBox
+  hyderabad_office: false
+  domain: finbox.in
+- name: Toast
+  hyderabad_office: false
+  domain: toasttab.com
+  source:
+    type: greenhouse
+    token: toast
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Adyen
+  hyderabad_office: false
+  domain: adyen.com
+  source:
+    type: greenhouse
+    token: adyen
+- name: Runo
+  hyderabad_office: true
+  domain: runo.in
+  careers_url: https://runo.ai
+- name: Riva Money
+  hyderabad_office: false
+  domain: rivamoney.com
+- name: GoKwik
+  hyderabad_office: false
+  domain: gokwik.co
+  source:
+    type: api
+    url: https://gokwik.keka.com/careers/api/embedjobs/default/active/19d678f6-8b79-4532-a5f0-d57b593a822e
+    method: GET
+    items_path: []
+    fields:
+      title: title
+      id: id
+      location: jobLocations
+      desc: description
+      exp_text: experience
+    headers:
+      accept: '*/*'
+    page_url: https://gokwik.keka.com/careers
+    url_template: https://gokwik.keka.com/careers/jobdetails/{id}
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://gokwik.keka.com/careers
+- name: Quadeye
+  hyderabad_office: false
+  domain: quadeye.com
+  careers_url: https://www.quadeye.com/jobs
+- name: Planview
+  hyderabad_office: true
+  domain: planview.com
+  source:
+    type: html_list
+    url: https://careers-planview.icims.com/jobs/search?ss=1&in_iframe=1&pr={page}
+    start: 0
+    link: /jobs/\d+/
+    browser: true
+    manual: true
+  status: ok
+  researched: true
+  checked: '2026-12-06'
+- name: McKinsey & Company
+  hyderabad_office: true
+  domain: mckinsey.com
+  source:
+    type: dom
+    url: https://www.mckinsey.com/careers/search-jobs?countries=India
+    assume_india: true
+    manual: true
+  status: ok
+  researched: true
+  checked: '2026-12-06'
+- name: Lloyds Technology Centre India
+  hyderabad_office: true
+  domain: lloydsbankinggroup.com
+  source:
+    type: workday
+    host: lbg.wd3.myworkdayjobs.com
+    tenant: lbg
+    site: Lloyds_Technology_Centre
+    manual: true
+  status: found
+  researched: …/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Software-Engineer_160878
+- name: National Payments Corporation Of India (NPCI)
+  hyderabad_office: true
+  domain: npci.org.in
+  source:
+    type: dom
+    url: https://careers.npci.org.in/jobs/Careers
+    assume_india: true
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://careers.npci.org.in/jobs/Careers
+- name: Curefit
+  hyderabad_office: false
+  domain: cult.fit
+  careers_url: https://curefit.darwinbox.in/ms/candidatev2/main/careers/allJobs
+  source:
+    type: darwinbox
+    host: curefit.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Moneyview
+  hyderabad_office: false
+  domain: moneyview.in
+  careers_url: https://moneyview.darwinbox.in
+  source:
+    type: dom
+    url: https://moneyview.darwinbox.in/ms/candidate/careers
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Mamaearth
+  hyderabad_office: false
+  domain: honasa.in
+  source:
+    type: darwinbox
+    host: honasa.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://honasa.darwinbox.in/ms/candidatev2/main/careers/allJobs
+- name: Samsara
+  hyderabad_office: false
+  domain: samsara.com
+  source:
+    type: greenhouse
+    token: samsara
+- name: VIRGIO
+  hyderabad_office: false
+  domain: virgio.com
+- name: Circles
+  hyderabad_office: false
+  domain: circles.life
+- name: Cisco
+  hyderabad_office: true
+  also_known_as:
+  - Splunk
+  domain: cisco.com
+  source:
+    type: workday
+    host: cisco.wd5.myworkdayjobs.com
+    tenant: cisco
+    site: Cisco_Careers
+- name: Hakimo
+  hyderabad_office: false
+  domain: hakimo.ai
+- name: Compass
+  hyderabad_office: true
+  domain: compass.com
+  source:
+    type: greenhouse
+    token: urbancompass
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: Arista Networks
+  hyderabad_office: false
+  domain: arista.com
+  source:
+    type: smartrecruiters
+    id: aristanetworks
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Weave
+  hyderabad_office: false
+  domain: getweave.com
+  source:
+    type: ashby
+    name: weave
+    found_on: https://www.getweave.com/careers/
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://www.getweave.com/careers/
+- name: Sense
+  hyderabad_office: true
+  domain: sensehq.com
+  careers_url: https://www.sensehq.com/careers
+  researched: true
+- name: HighLevel
+  hyderabad_office: false
+  domain: gohighlevel.com
+  source:
+    type: lever
+    slug: gohighlevel
+    found_on: https://www.gohighlevel.com/careers
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://www.gohighlevel.com/careers
+- name: Sauce Labs
+  hyderabad_office: false
+  domain: saucelabs.com
+  source:
+    type: greenhouse
+    token: saucelabs
+    found_on: https://saucelabs.com/careers
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://saucelabs.com/careers
+- name: Whatfix
+  hyderabad_office: false
+  domain: whatfix.com
+- name: Matillion
+  hyderabad_office: false
+  domain: matillion.com
+  source:
+    type: lever
+    slug: matillion
+    found_on: https://www.matillion.com/careers
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://www.matillion.com/careers
+- name: Flexmoney Technologies Pvt Ltd
+  hyderabad_office: false
+  domain: flexmoney.in
+  careers_url: https://www.flexmoney.in/careers
+- name: Storable India
+  hyderabad_office: true
+  domain: storable.com
+  source:
+    type: greenhouse
+    token: storable
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: LightMetrics
+  hyderabad_office: false
+  domain: lightmetrics.co
+  careers_url: https://www.lightmetrics.ai/company/careers
+- name: Broadridge India
+  hyderabad_office: true
+  domain: broadridge.com
+  source:
+    type: workday
+    host: broadridge.wd5.myworkdayjobs.com
+    tenant: broadridge
+    site: Careers
+- name: Coschool
+  hyderabad_office: false
+  domain: coschool.ai
+- name: Accordion India
+  hyderabad_office: true
+  domain: accordion.com
+  source:
+    type: greenhouse
+    token: accordion
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: FedEx
+  hyderabad_office: true
+  domain: fedex.com
+  source:
+    type: dom
+    url: https://careers.fedex.com/fedex/jobs?location=India
+    manual: true
+  status: found
+  researched: Paradox; job links careers.fedex.com/<slug>/job/<id>
+- name: Schindler India
+  hyderabad_office: true
+  domain: schindler.com
+  source:
+    type: sf_rmk
+    base: https://job.schindler.com/Schindler
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://job.schindler.com/Schindler
+- name: Zemoso Technologies
+  hyderabad_office: true
+  domain: zemosolabs.com
+  source:
+    type: html_list
+    url: https://www.zemosolabs.com/careers?effc570f_page={page}
+    start: 1
+    max_pages: 6
+    link: /careers/[a-z0-9-]{4,}/?$
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://www.zemosolabs.com/careers?effc570f_page={page}
+- name: Palo Alto Networks
+  hyderabad_office: false
+  domain: paloaltonetworks.com
+  source:
+    type: workday
+    host: paloaltonetworks.wd5.myworkdayjobs.com
+    tenant: paloaltonetworks
+    site: panwexternalcareers
+    found_on: https://jobs.paloaltonetworks.com/en
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://jobs.paloaltonetworks.com/en
+- name: Texas Instruments
+  hyderabad_office: false
+  domain: ti.com
+  try:
+  - type: oracle_hcm
+    host: careers.ti.com
+    site: CX
+- name: Coursera
+  hyderabad_office: false
+  domain: coursera.org
+  source:
+    type: greenhouse
+    token: coursera
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: Amdocs
+  hyderabad_office: false
+  domain: amdocs.com
+  source:
+    type: eightfold
+    host: app-eu.eightfold.ai
+    domain: amdocs.com
+    found_on: https://jobs.amdocs.com/candidate/login?domain=amdocs.com&hl=en&next=https%3A%2F%2Fjobs.amdocs.com%2Fcareerhub%2Fme%3Faction%3Dedit%26amp%3BtrackApplicationStatus%3Dfalse%26amp%3Bhl%3Den%26amp%3Bprofile_type%3Dcandidate%26amp%3Bdomain%3Damdocs.com%26amp%3Bcustomredirect%3D1
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://jobs.amdocs.com/candidate/login?domain=amdocs.com&hl=en&next=https%3A%2F%2Fjobs.amdocs.com%2Fcareerhub%2Fme%3Faction%3Dedit%26amp%3BtrackApplicationStatus%3Dfalse%26amp%3Bhl%3Den%26amp%3Bprofile_type%3Dcandidate%26amp%3Bdomain%3Damdocs.com%26amp%3Bcustomredirect%3D1
+- name: Ford Motor Company
+  hyderabad_office: false
+  domain: ford.com
+- name: Chargebee Technologies Pvt. Ltd.
+  hyderabad_office: false
+  domain: chargebee.com
+  careers_url: https://www.linkedin.com/company/chargebee/jobs/
+  researched: true
+- name: Loop
+  hyderabad_office: false
+  domain: loophealth.com
+  source:
+    type: smartrecruiters
+    id: loophealth
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Emiza Inc.
+  hyderabad_office: false
+  domain: emiza.com
+- name: Ather Energy
+  hyderabad_office: false
+  domain: atherenergy.com
+  source:
+    type: darwinbox
+    host: atherenergy.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://atherenergy.darwinbox.in/ms/candidatev2/main/careers/allJobs
+- name: IndiGo (InterGlobe Aviation Ltd)
+  hyderabad_office: false
+  domain: goindigo.in
+- name: NoBroker.com
+  hyderabad_office: false
+  domain: nobroker.in
+  source:
+    type: smartrecruiters
+    id: nobroker
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Mastercard
+  hyderabad_office: false
+  domain: mastercard.com
+  source:
+    type: workday
+    host: mastercard.wd1.myworkdayjobs.com
+    tenant: mastercard
+    site: CorporateCareers
+- name: American Express
+  hyderabad_office: true
+  domain: americanexpress.com
+  source:
+    type: oracle_hcm
+    host: careers.americanexpress.com
+    site: CX_1
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: PubMatic
+  hyderabad_office: false
+  domain: pubmatic.com
+  source:
+    type: greenhouse
+    token: pubmatic
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: O.C. Tanner
+  hyderabad_office: true
+  domain: octanner.com
+  note: careers page returns 404; check manually.
+  researched: true
+- name: F5
+  hyderabad_office: true
+  domain: f5.com
+  source:
+    type: workday
+    host: ffive.wd5.myworkdayjobs.com
+    tenant: ffive
+    site: f5jobs
+    manual: true
+  status: found
+  researched: ffive.wd5…/f5jobs/job/Hyderabad-SEZ/Software-Engineer-III_RP1039379
+- name: NetApp
+  hyderabad_office: false
+  domain: netapp.com
+  source:
+    type: eightfold
+    host: netapp.eightfold.ai
+    domain: netapp.com
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: Zaggle
+  hyderabad_office: true
+  domain: zaggle.in
+  careers_url: https://www.zaggle.in/careers
+  researched: true
+- name: Publicis Sapient
+  hyderabad_office: true
+  domain: publicissapient.com
+  source:
+    type: html_list
+    url: https://careers.publicissapient.com/job-details-sitemap
+    link: /job-details/\d{4}-
+    title_from_slug: true
+    manual: true
+  status: found
+  researched: job-details-sitemap lists …/job-details/2026-166102-1081027-senior-associate-technology-l1-python-hyderabad
+- name: Airbnb
+  hyderabad_office: false
+  domain: airbnb.com
+  source:
+    type: greenhouse
+    token: airbnb
+- name: IDFC FIRST Bank
+  hyderabad_office: true
+  domain: idfcfirstbank.com
+- name: Mojro
+  hyderabad_office: false
+  domain: mojro.com
+- name: interface.ai
+  hyderabad_office: false
+  domain: interface.ai
+  source:
+    type: ashby
+    name: interface-ai
+    found_on: https://interface.ai/careers
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://interface.ai/careers
+- name: MAQ Software
+  hyderabad_office: true
+  domain: maqsoftware.com
+  careers_url: https://www.maqsoftware.com/careers/
+  source:
+    type: html_list
+    url: https://careers.jobscore.com/careers/maqsoftware
+    link: /careers/maqsoftware/jobs/
+    max_pages: 1
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: UBS
+  hyderabad_office: true
+  domain: ubs.com
+  source:
+    type: dom
+    url: https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5012
+    manual: true
+  status: found
+  researched: IBM BrassRing TGnewUI (JS)
+- name: Ivanti
+  hyderabad_office: true
+  domain: ivanti.com
+  source:
+    type: greenhouse
+    token: a3c41b8b71eff8c4
+    manual: true
+  status: found
+  researched: job-boards.greenhouse.io/a3c41b8b71eff8c4 'Current openings at Ivanti' (Hyderabad)
+- name: Thomson Reuters
+  hyderabad_office: true
+  domain: thomsonreuters.com
+  source:
+    type: workday
+    host: thomsonreuters.wd5.myworkdayjobs.com
+    tenant: thomsonreuters
+    site: External_Career_Site
+- name: Stable Money
+  hyderabad_office: false
+  domain: stablemoney.in
+- name: Scapia
+  hyderabad_office: false
+  domain: scapia.cards
+- name: Chubb
+  hyderabad_office: true
+  domain: chubb.com
+  source:
+    type: oracle_hcm
+    host: fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com
+    site: CX_2001
+    manual: true
+  status: found
+  researched: …/sites/CX_2001/job/31493 Hyderabad Java tech lead
+- name: NVIDIA
+  hyderabad_office: true
+  domain: nvidia.com
+  source:
+    type: workday
+    host: nvidia.wd5.myworkdayjobs.com
+    tenant: nvidia
+    site: NVIDIAExternalCareerSite
+    manual: true
+  careers_url: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+  careers_url_manual: true
+- name: TEKsystems
+  hyderabad_office: true
+  domain: teksystems.com
+  source:
+    type: phenom
+    host: careers.teksystems.com
+    refnum: TESYUS
+    locale: en_us
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Workday
+  hyderabad_office: false
+  domain: workday.com
+  source:
+    type: workday
+    host: workday.wd5.myworkdayjobs.com
+    tenant: workday
+    site: Workday
+- name: PowerSchool
+  hyderabad_office: true
+  domain: powerschool.com
+  source:
+    type: html_list
+    url: https://careers-powerschool.icims.com/jobs/search?ss=1&in_iframe=1&pr={page}
+    start: 0
+    link: /jobs/\d+/
+    browser: true
+    manual: true
+  status: ok
+  researched: true
+  checked: '2026-12-06'
+- name: Nykaa
+  hyderabad_office: true
+  domain: nykaa.com
+  careers_url: https://careers.nykaa.com/
+  careers_url_manual: true
+  researched: true
+- name: Commvault
+  hyderabad_office: true
+  domain: commvault.com
+  source:
+    type: greenhouse
+    token: commvault
+    manual: true
+  status: found
+  researched: job-boards.greenhouse.io/commvault (Bangalore/Hyderabad)
+- name: Rippling
+  hyderabad_office: false
+  domain: rippling.com
+  source:
+    type: api
+    url: https://6fnax3tbef-3.algolianet.com/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(5.23.4)%3B%20Lite%20(5.23.4)%3B%20Browser%3B%20instantsearch.js%20(4.78.1)%3B%20react%20(18.3.1)%3B%20react-instantsearch%20(7.15.5)%3B%20react-instantsearch-core%20(7.15.5)%3B%20next.js%20(14.2.35)%3B%20JS%20Helper%20(3.24.3)&x-algolia-api-key=416caa4690f002ff6fe4a2097623640b&x-algolia-application-id=6FNAX3TBEF
+    method: POST
+    items_path:
+    - results
+    - 0
+    - hits
+    fields:
+      title: name
+      id: jobId
+      url: url
+      location: locations
+    headers:
+      accept: application/json
+      content-type: text/plain
+    page_url: https://www.rippling.com/en-IN/careers/open-roles
+    body: '{"requests":[{"indexName":"careers_en-US_production","clickAnalytics":true,"facets":["departmentName","locationNames"],"highlightPostTag":"__/ais-highlight__","highlightPreTag":"__ais-highlight__","hitsPerPage":50,"maxValuesPerFacet":100,"query":"","userToken":"anonymous-ee90644d-78ff-45b9-8772-62b3daccbc9c"}]}'
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://www.rippling.com/en-IN/careers/open-roles
+- name: Toddle
+  hyderabad_office: false
+  domain: toddleapp.com
+  source:
+    type: api
+    url: https://toddle.keka.com/careers/api/embedjobs/default/active/033c739a-87b3-4ce8-98f5-e3e4bfb943f7
+    method: GET
+    items_path: []
+    fields:
+      title: title
+      id: id
+      location: jobLocations
+      desc: description
+      exp_text: experience
+    headers:
+      accept: '*/*'
+    page_url: https://toddle.keka.com/careers
+    url_template: https://toddle.keka.com/careers/jobdetails/{id}
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://toddle.keka.com/careers
+- name: Bristol Myers Squibb
+  hyderabad_office: true
+  domain: bms.com
+  source:
+    type: workday
+    host: bristolmyerssquibb.wd5.myworkdayjobs.com
+    tenant: bristolmyerssquibb
+    site: BMS
+    manual: true
+  status: found
+  researched: bristolmyerssquibb.wd5.myworkdayjobs.com/BMS (Hyderabad - TS - IN)
+- name: Lenskart.com
+  hyderabad_office: true
+  domain: lenskart.com
+  source:
+    type: api
+    url: https://ainterviews.com/api/job_board/lenskart_ho/jobs/
+    method: GET
+    items_path:
+    - jobs
+    fields:
+      title: title
+      id: id
+      url: apply_url
+      location: location
+      posted: posted_date
+      desc: description
+      exp_text: experience_level
+    headers:
+      accept: '*/*'
+    page_url: https://ainterviews.com/job_board/lenskart_ho/#open-positions
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://ainterviews.com/job_board/lenskart_ho/#open-positions
+- name: bigbasket
+  hyderabad_office: true
+  domain: bigbasket.com
+  careers_url: https://bigbasket.darwinbox.in/ms/candidatev2/main/careers/allJobs
+  source:
+    type: darwinbox
+    host: bigbasket.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: MakeMyTrip
+  hyderabad_office: true
+  domain: makemytrip.com
+  source:
+    type: api
+    url: https://careers.makemytrip.com/api/jobs
+    method: GET
+    items_path:
+    - allJobs
+    fields:
+      title: job_title
+      id: job_id
+      location: location
+      exp_min: experience_from
+      exp_max: experience_to
+    headers:
+      accept: application/json
+    page_url: https://careers.makemytrip.com/prod/jobs
+    url_template: https://careers.makemytrip.com/prod/jobs?job={id}
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Highspot
+  hyderabad_office: true
+  domain: highspot.com
+  source:
+    type: lever
+    slug: highspot
+    manual: true
+  status: found
+  researched: jobs.lever.co/highspot (India - Hyderabad)
+- name: Verizon
+  hyderabad_office: true
+  domain: verizon.com
+  source:
+    type: dom
+    url: https://mycareer.verizon.com/jobs/?country=India
+    manual: true
+  status: found
+  researched: JS-loaded list
+- name: Infor
+  hyderabad_office: true
+  domain: infor.com
+  source:
+    type: pinpoint
+    base: https://careers.infor.com
+    manual: true
+  status: ok
+  researched: true
+  checked: '2026-12-06'
+- name: Cornerstone
+  hyderabad_office: true
+  domain: cornerstoneondemand.com
+  source:
+    type: dom
+    url: https://cornerstone.csod.com/ux/ats/careersite/2/home?c=cornerstone
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://cornerstone.csod.com/ux/ats/careersite/2/home?c=cornerstone
+- name: DigitalOcean
+  hyderabad_office: false
+  domain: digitalocean.com
+  source:
+    type: greenhouse
+    token: digitalocean98
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Netcracker Technology
+  hyderabad_office: true
+  domain: netcracker.com
+  source:
+    type: greenhouse
+    token: netcracker
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: Amadeus
+  hyderabad_office: false
+  domain: amadeus.com
+  try:
+  - type: workday
+    host: amadeus.wd3.myworkdayjobs.com
+    tenant: amadeus
+    site: jobs
+- name: Providence India
+  hyderabad_office: true
+  domain: providence.org
+  careers_url: https://providence.jobs/
+  careers_url_manual: true
+  researched: not found
+- name: Intel Corporation
+  hyderabad_office: true
+  domain: intel.com
+  source:
+    type: workday
+    host: intel.wd1.myworkdayjobs.com
+    tenant: intel
+    site: External
+- name: Rakuten
+  hyderabad_office: false
+  domain: rakuten.com
+- name: Target
+  hyderabad_office: false
+  domain: target.com
+  source:
+    type: workday
+    host: target.wd5.myworkdayjobs.com
+    tenant: target
+    site: targetcareers
+- name: Nielsen
+  hyderabad_office: true
+  domain: nielsen.com
+  source:
+    type: smartrecruiters
+    id: TheNielsenCompany
+    found_on: https://www.nielsen.com/careers/
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://www.nielsen.com/careers/
+- name: ALLEN Digital
+  hyderabad_office: true
+  domain: allen.in
+- name: Arctic Wolf
+  hyderabad_office: false
+  domain: arcticwolf.com
+  source:
+    type: workday
+    host: arcticwolf.wd1.myworkdayjobs.com
+    tenant: arcticwolf
+    site: External
+    found_on: https://arcticwolf.com/company/careers/
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://arcticwolf.com/company/careers/
+- name: Sprinto
+  hyderabad_office: false
+  domain: sprinto.com
+- name: Pocket FM
+  hyderabad_office: false
+  domain: pocketfm.com
+  source:
+    type: lever
+    slug: pocketfm
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: D. E. Shaw India Private Limited
+  hyderabad_office: true
+  also_known_as:
+  - The D. E. Shaw Group
+  domain: deshaw.com
+  source:
+    type: dom
+    url: https://www.deshawindia.com/careers
+    assume_india: true
+    manual: true
+  status: found
+  researched: no ATS named; JS page
+- name: Tesco
+  hyderabad_office: false
+  domain: tesco.com
+- name: Zscaler
+  hyderabad_office: true
+  domain: zscaler.com
+  source:
+    type: greenhouse
+    token: zscaler
+    manual: true
+  status: found
+  researched: job-boards.greenhouse.io/zscaler/jobs/5261571007 (Hyderabad, IND)
+- name: Wishlink
+  hyderabad_office: false
+  domain: wishlink.com
+- name: slice
+  hyderabad_office: false
+  domain: sliceit.com
+  source:
+    type: api
+    url: https://careers.kula.ai/api/internal/ats_job_posts?accountName=slice&page=1&type=ats_job_post.index&items=99
+    method: GET
+    items_path:
+    - data
+    fields:
+      title: title
+      id: id
+    headers:
+      accept: '*/*'
+      x-request-id: 312c32be-70f2-446d-8668-68192f84cbc9
+    page_url: https://slice.bank.in/careers/open-positions
+    paging:
+      where: query
+      path:
+      - page
+      kind: page
+      start: 1
+      size: 99
+    assume_india: true
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://slice.bank.in/careers/open-positions
+- name: Vegapay
+  hyderabad_office: false
+  domain: vegapay.tech
+  source:
+    type: api
+    url: https://vegapay.keka.com/careers/api/embedjobs/default/active/367fa333-7734-4f0e-a727-5019b1d2acb3
+    method: GET
+    items_path: []
+    fields:
+      title: title
+      id: id
+      location: jobLocations
+      desc: description
+    headers:
+      accept: '*/*'
+    page_url: https://vegapay.keka.com/careers
+    url_template: https://vegapay.keka.com/careers/jobdetails/{id}
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://vegapay.keka.com/careers
+- name: eBay
+  hyderabad_office: false
+  domain: ebay.com
+  careers_url: https://careers.ebayinc.com/
+  researched: true
+  source:
+    type: workday
+    host: ebay.wd5.myworkdayjobs.com
+    tenant: ebay
+    site: apply
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+- name: UiPath
+  hyderabad_office: true
+  domain: uipath.com
+  source:
+    type: ashby
+    name: uipath
+    manual: true
+  status: found
+  researched: jobs.ashbyhq.com/uipath (Bangalore)
+- name: Coforge
+  hyderabad_office: true
+  domain: coforge.com
+  careers_url: https://www.coforge.com/careers
+  researched: true
+  source:
+    type: zwayam
+    domain: careers.coforge.com
+    company_id: '15173'
+    path: /coforge
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+- name: Ninjacart
+  hyderabad_office: false
+  domain: ninjacart.com
+  source:
+    type: darwinbox
+    host: ninjacart.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://ninjacart.darwinbox.in/ms/candidatev2/main/careers/allJobs
+- name: Livspace
+  hyderabad_office: true
+  domain: livspace.com
+  source:
+    type: dom
+    url: https://careers.livspace.com/livspace/
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://careers.livspace.com/livspace/
+- name: Procore Technologies
+  hyderabad_office: false
+  domain: procore.com
+  try:
+  - type: workday
+    host: procore.wd1.myworkdayjobs.com
+    tenant: procore
+    site: External
+- name: Samsung R&D Institute India
+  hyderabad_office: false
+  domain: samsung.com
+  source:
+    type: workday
+    host: sec.wd3.myworkdayjobs.com
+    tenant: sec
+    site: Samsung_Careers
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Centific
+  hyderabad_office: true
+  domain: centific.com
+  source:
+    type: workday
+    host: centific.wd1.myworkdayjobs.com
+    tenant: centific
+    site: Centific_Global
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: MSD
+  hyderabad_office: true
+  domain: msd.com
+  source:
+    type: workday
+    host: msd.wd5.myworkdayjobs.com
+    tenant: msd
+    site: SearchJobs
+- name: AMD
+  hyderabad_office: true
+  domain: amd.com
+  source:
+    type: jibe
+    base: https://careers.amd.com
+    location: India
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Databricks
+  hyderabad_office: false
+  domain: databricks.com
+  source:
+    type: greenhouse
+    token: databricks
+- name: Groww
+  hyderabad_office: false
+  domain: groww.in
+  source:
+    type: greenhouse
+    token: groww
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Zebra Technologies
+  hyderabad_office: false
+  domain: zebra.com
+  source:
+    type: workday
+    host: zebra.wd501.myworkdayjobs.com
+    tenant: zebra
+    site: Zebra_careers
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: SAP
+  hyderabad_office: true
+  domain: sap.com
+  source:
+    type: html_list
+    url: https://jobs.sap.com/en/jobs/?country=India&page={page}
+    start: 1
+    max_pages: 20
+    link: /en/jobs/\d{9,}/
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: NatWest Group
+  hyderabad_office: false
+  domain: natwestgroup.com
+- name: Eightfold
+  hyderabad_office: false
+  domain: eightfold.ai
+  try:
+  - type: eightfold
+    host: eightfold.eightfold.ai
+    domain: eightfold.ai
+- name: Zuora
+  hyderabad_office: false
+  domain: zuora.com
+  source:
+    type: greenhouse
+    token: zuora
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Blinkit
+  hyderabad_office: true
+  domain: blinkit.com
+  careers_url: https://www.eternal.com/careers/
+  researched: true
+  note: Eternal group (Zomato/Blinkit/District) hires only through employee referrals; no public job list.
+- name: Grab
+  hyderabad_office: false
+  domain: grab.com
+  source:
+    type: smartrecruiters
+    id: grab
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: Headout
+  hyderabad_office: false
+  domain: headout.com
+  source:
+    type: ashby
+    name: headout
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: Greenlight
+  hyderabad_office: false
+  domain: greenlight.com
+  source:
+    type: lever
+    slug: greenlight
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: Redpin
+  hyderabad_office: false
+  domain: redpin.com
+- name: Capillary Technologies
+  hyderabad_office: true
+  domain: capillarytech.com
+  careers_url: https://capillarytech.darwinbox.in/ms/candidatev2/main/careers/allJobs
+  researched: true
+  source:
+    type: darwinbox
+    host: capillarytech.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+- name: Nutanix
+  hyderabad_office: false
+  domain: nutanix.com
+  source:
+    type: html_list
+    url: https://careers.nutanix.com/en/jobs/?page={page}
+    start: 1
+    max_pages: 60
+    link: /en/jobs/\d+/
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://careers.nutanix.com/en/jobs/
+- name: Skillz
+  hyderabad_office: false
+  domain: skillz.com
+  source:
+    type: greenhouse
+    token: skillzinc
+    found_on: https://job-boards.greenhouse.io/skillzinc#.V4Znz5MrJTb
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://job-boards.greenhouse.io/skillzinc#.V4Znz5MrJTb
+- name: Cohesity
+  hyderabad_office: false
+  domain: cohesity.com
+- name: Morgan Stanley
+  hyderabad_office: false
+  domain: morganstanley.com
+  source:
+    type: eightfold
+    host: morganstanley.eightfold.ai
+    domain: morganstanley.com
+- name: Honeywell
+  hyderabad_office: true
+  domain: honeywell.com
+  source:
+    type: oracle_hcm
+    host: ibqbjb.fa.ocs.oraclecloud.com
+    site: Honeywell
+    manual: true
+  status: found
+  researched: careers.honeywell.com/en/sites/Honeywell/jobs og:image ibqbjb.fa.ocs.oraclecloud.com
+- name: Red Hat
+  hyderabad_office: true
+  domain: redhat.com
+  source:
+    type: workday
+    host: redhat.wd5.myworkdayjobs.com
+    tenant: redhat
+    site: jobs
+- name: super.money
+  hyderabad_office: false
+  domain: super.money
+- name: Harness
+  hyderabad_office: false
+  domain: harness.io
+  source:
+    type: greenhouse
+    token: harnessinc
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: TransUnion
+  hyderabad_office: true
+  domain: transunion.com
+  source:
+    type: workday
+    host: transunion.wd5.myworkdayjobs.com
+    tenant: transunion
+    site: TransUnion
+- name: Genpact
+  hyderabad_office: true
+  domain: genpact.com
+  source:
+    type: workday
+    host: genpact.wd108.myworkdayjobs.com
+    tenant: genpact
+    site: External_Careers
+    manual: true
+  status: found
+  researched: genpact.wd108…/External_Careers/job/…-Hyderabad/…
+- name: Accolite
+  hyderabad_office: true
+  domain: accolite.com
+  source:
+    type: lever
+    slug: bounteous
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Roku
+  hyderabad_office: false
+  domain: roku.com
+  source:
+    type: greenhouse
+    token: roku
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Candescent
+  hyderabad_office: true
+  domain: candescent.com
+  source:
+    type: workday
+    host: candescent.wd501.myworkdayjobs.com
+    tenant: candescent
+    site: Hiring
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: Kore.ai
+  hyderabad_office: true
+  domain: kore.ai
+  source:
+    type: greenhouse
+    token: koreaiinc
+    manual: true
+  status: found
+  researched: job-boards.greenhouse.io/koreaiinc
+- name: Experian
+  hyderabad_office: true
+  domain: experian.com
+  source:
+    type: smartrecruiters
+    id: Experian
+- name: Rubrik
+  hyderabad_office: true
+  domain: rubrik.com
+  source:
+    type: greenhouse
+    token: rubrik
+- name: LTIMindtree
+  hyderabad_office: true
+  domain: ltimindtree.com
+  source:
+    type: dom
+    url: https://ltm.ripplehire.com/candidate/?token=xviyQvbnyYZdGtozXoNm&lang=en&source=CAREERSITE#list/geo=India
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://ltm.ripplehire.com/candidate/?token=xviyQvbnyYZdGtozXoNm&lang=en&source=CAREERSITE#list/geo=India
+- name: Keka HR
+  hyderabad_office: true
+  domain: keka.com
+  source:
+    type: dom
+    url: https://hr.keka.com/careers
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://hr.keka.com/careers
+- name: Twilio
+  hyderabad_office: false
+  domain: twilio.com
+  source:
+    type: greenhouse
+    token: twilio
+- name: TechMojo Solutions
+  hyderabad_office: true
+  domain: techmojo.in
+- name: State Street
+  hyderabad_office: true
+  domain: statestreet.com
+  source:
+    type: workday
+    host: statestreet.wd1.myworkdayjobs.com
+    tenant: statestreet
+    site: Global
+- name: Persistent Systems
+  hyderabad_office: true
+  domain: persistent.com
+  source:
+    type: dom
+    url: https://careers.persistent.com/#!/
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://careers.persistent.com/#!/
+- name: Angel One
+  hyderabad_office: true
+  domain: angelone.in
+  source:
+    type: dom
+    url: https://angelone.mynexthire.com/employer/jobs?src=careers
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://angelone.mynexthire.com/employer/jobs?src=careers
+- name: ThoughtSpot
+  hyderabad_office: true
+  domain: thoughtspot.com
+  source:
+    type: workday
+    host: thoughtspot.wd5.myworkdayjobs.com
+    tenant: thoughtspot
+    site: careers
+    manual: true
+  status: found
+  researched: thoughtspot.wd5.myworkdayjobs.com/careers
+- name: S&P Global
+  hyderabad_office: true
+  domain: spglobal.com
+  source:
+    type: workday
+    host: spgi.wd5.myworkdayjobs.com
+    tenant: spgi
+    site: SPGI_Careers
+- name: HDFC securities
+  hyderabad_office: true
+  domain: hdfcsec.com
+  careers_url: https://hdfcsecurities.darwinbox.in/ms/candidatev2/main/careers/allJobs
+  source:
+    type: darwinbox
+    host: hdfcsecurities.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Myntra
+  hyderabad_office: false
+  domain: myntra.com
+  source:
+    type: dom
+    url: https://jobs.myntra.com/home
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://jobs.myntra.com/home
+- name: New Relic
+  hyderabad_office: false
+  domain: newrelic.com
+  source:
+    type: greenhouse
+    token: newrelic
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Evernorth Health Services
+  hyderabad_office: true
+  domain: evernorth.com
+  source:
+    type: workday
+    host: cigna.wd5.myworkdayjobs.com
+    tenant: cigna
+    site: cignacareers
+- name: ADP
+  hyderabad_office: true
+  domain: adp.com
+  source:
+    type: html_list
+    url: https://jobs.adp.com/en/locations/apac/india/
+    max_pages: 1
+    link: /en/jobs/ind\d+/
+    assume_india: true
+    manual: true
+  status: ok
+  researched: true
+  checked: '2026-12-06'
+- name: Navi
+  hyderabad_office: false
+  domain: navi.com
+- name: AVEVA
+  hyderabad_office: true
+  domain: aveva.com
+  source:
+    type: workday
+    host: aveva.wd3.myworkdayjobs.com
+    tenant: aveva
+    site: AVEVA_careers
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: Media.net
+  hyderabad_office: false
+  domain: media.net
+- name: Acko
+  hyderabad_office: true
+  domain: acko.com
+  source:
+    type: dom
+    url: https://www.acko.com/careers/jobs/
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://www.acko.com/careers/jobs/
+- name: Docusign
+  hyderabad_office: false
+  domain: docusign.com
+  careers_url: https://careers.docusign.com/
+  researched: true
+  try:
+  - type: workday
+    host: docusign.wd1.myworkdayjobs.com
+    tenant: docusign
+    site: Docusign_Careers
+- name: Coupang
+  hyderabad_office: false
+  domain: coupang.com
+  source:
+    type: greenhouse
+    token: coupang
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Apollo.io
+  hyderabad_office: true
+  domain: apollo.io
+  source:
+    type: ashby
+    name: apollo
+    manual: true
+  status: found
+  researched: apollo.io/careers links jobs.ashbyhq.com/apollo (36 jobs)
+- name: American Airlines
+  hyderabad_office: true
+  domain: aa.com
+  source:
+    type: sf_rmk
+    base: https://jobs.aa.com
+    manual: true
+  status: found
+  researched: true
+- name: PwC India
+  hyderabad_office: true
+  domain: pwc.in
+  source:
+    type: workday
+    host: pwc.wd3.myworkdayjobs.com
+    tenant: pwc
+    site: Global_Experienced_Careers
+- name: Atomicwork
+  hyderabad_office: false
+  domain: atomicwork.com
+- name: Dezerv
+  hyderabad_office: false
+  domain: dezerv.in
+- name: Quince
+  hyderabad_office: false
+  domain: onequince.com
+  source:
+    type: greenhouse
+    token: quince
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: DBS Bank
+  hyderabad_office: true
+  domain: dbs.com
+  careers_url: https://www.dbs.com/dbstechindia/career.html
+  careers_url_manual: true
+  researched: true
+  source:
+    type: workday
+    host: dbs.wd3.myworkdayjobs.com
+    tenant: dbs
+    site: DBS_Careers
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+- name: Cubic Corporation
+  hyderabad_office: true
+  domain: cubic.com
+  source:
+    type: workday
+    host: cubic.wd1.myworkdayjobs.com
+    tenant: cubic
+    site: cubic_global_careers
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: Info Edge India Ltd
+  hyderabad_office: true
+  domain: infoedge.in
+  note: infoedge.in/careers returns 404; check manually.
+  researched: true
+- name: Postman
+  hyderabad_office: false
+  domain: postman.com
+  source:
+    type: workday
+    host: postman.wd108.myworkdayjobs.com
+    tenant: postman
+    site: careers
+    manual: true
+  status: found
+  researched: postman.wd108…/careers/job/Software-Engineer_JR1000067 (Hyderabad, 2+ yrs)
+- name: Zoho
+  hyderabad_office: true
+  domain: zoho.com
+  source:
+    type: dom
+    url: https://careers.zohocorp.com/jobs/Careers
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://careers.zohocorp.com/jobs/Careers
+- name: RealPage, Inc.
+  hyderabad_office: true
+  domain: realpage.com
+  source:
+    type: html_list
+    url: https://careers-realpagepms.icims.com/jobs/search?ss=1&in_iframe=1&pr={page}
+    start: 0
+    link: /jobs/\d+/
+    browser: true
+    manual: true
+  status: ok
+  researched: true
+  checked: '2026-12-06'
+- name: MathWorks
+  hyderabad_office: true
+  domain: mathworks.com
+  source:
+    type: dom
+    url: https://www.mathworks.com/company/jobs/opportunities/search/
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://www.mathworks.com/company/jobs/opportunities/search/
+  note: mathworks.com blocks automated browsers (Access Denied); check manually.
+- name: Darwinbox
+  hyderabad_office: true
+  domain: darwinbox.com
+  source:
+    type: darwinbox
+    host: dbx.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://dbx.darwinbox.in/ms/candidatev2/main/careers/allJobs
+- name: Deliveroo
+  hyderabad_office: true
+  domain: deliveroo.co.uk
+  source:
+    type: greenhouse
+    token: deliveroo
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Bank of America
+  hyderabad_office: true
+  domain: bankofamerica.com
+  source:
+    type: workday
+    host: ghr.wd1.myworkdayjobs.com
+    tenant: ghr
+    site: lateral-ba_continuum
+    manual: true
+  status: found
+  researched: …/lateral-ba_continuum/job/Hyderabad/Software-Engineer-I-A---GBS-IND_25044307
+- name: Wells Fargo
+  hyderabad_office: true
+  domain: wellsfargo.com
+  source:
+    type: workday
+    host: wf.wd1.myworkdayjobs.com
+    tenant: wf
+    site: WellsFargoJobs
+- name: Zomato
+  hyderabad_office: true
+  domain: zomato.com
+  careers_url: https://www.eternal.com/careers/
+  researched: true
+  note: Eternal group (Zomato/Blinkit/District) hires only through employee referrals; no public job list.
+- name: Siemens EDA (Siemens Digital Industries Software)
+  hyderabad_office: true
+  domain: sw.siemens.com
+  source:
+    type: html_list
+    url: https://jobs.siemens.com/en_US/externaljobs/SearchJobs/India?jobRecordsPerPage=50&jobOffset={offset}
+    step: 50
+    max_pages: 20
+    link: /JobDetail/\d+
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: DP World
+  hyderabad_office: true
+  domain: dpworld.com
+  source:
+    type: dom
+    url: https://www.dpworld.com/en/careers/vacancies
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://www.dpworld.com/en/careers/vacancies
+- name: Capital One
+  hyderabad_office: false
+  domain: capitalone.com
+  source:
+    type: workday
+    host: capitalone.wd12.myworkdayjobs.com
+    tenant: capitalone
+    site: Capital_One
+- name: Mygate
+  hyderabad_office: false
+  domain: mygate.com
+- name: Stripe
+  hyderabad_office: false
+  domain: stripe.com
+  source:
+    type: greenhouse
+    token: stripe
+- name: JPMorganChase
+  hyderabad_office: true
+  also_known_as:
+  - J.P. Morgan
+  - JPMorgan Chase & Co.
+  domain: jpmorganchase.com
+  source:
+    type: oracle_hcm
+    host: jpmc.fa.oraclecloud.com
+    site: CX_1001
+- name: FactSet
+  hyderabad_office: true
+  domain: factset.com
+  source:
+    type: workday
+    host: factset.wd108.myworkdayjobs.com
+    tenant: factset
+    site: FactSetCareers
+    manual: true
+  status: found
+  researched: 'factset.wd108… Hyderabad Senior Software Engineer (was wd1 in config: WRONG)'
+- name: Alter Domus
+  hyderabad_office: true
+  domain: alterdomus.com
+  source:
+    type: talentbrew
+    base: https://careers.alterdomus.com
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://careers.alterdomus.com
+- name: HCLTech
+  hyderabad_office: true
+  domain: hcltech.com
+  source:
+    type: sf_jobs
+    base: https://careers.hcltech.com
+    max_pages: 30
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://careers.hcltech.com
+- name: Booking.com
+  hyderabad_office: false
+  domain: booking.com
+  try:
+  - type: workday
+    host: bookinggroup.wd3.myworkdayjobs.com
+    tenant: bookinggroup
+    site: BookingCom
+- name: CRED
+  hyderabad_office: false
+  domain: cred.club
+  source:
+    type: lever
+    slug: cred
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Xebia
+  hyderabad_office: true
+  domain: xebia.com
+  source:
+    type: greenhouse
+    token: xebiaapac
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: Planon
+  hyderabad_office: true
+  domain: planonsoftware.com
+  source:
+    type: dom
+    url: https://planonsoftware.com/uk/careers/vacancies/
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://planonsoftware.com/uk/careers/vacancies/
+- name: BrowserStack
+  hyderabad_office: false
+  domain: browserstack.com
+  source:
+    type: workday
+    host: browserstack.wd3.myworkdayjobs.com
+    tenant: browserstack
+    site: External
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: Elsevier
+  hyderabad_office: true
+  domain: elsevier.com
+  source:
+    type: workday
+    host: relx.wd3.myworkdayjobs.com
+    tenant: relx
+    site: ElsevierJobs
+- name: Meta
+  hyderabad_office: false
+  domain: metacareers.com
+  careers_url: https://www.metacareers.com/jobsearch/
+  source:
+    type: dom
+    url: https://www.metacareers.com/jobsearch/?offices[0]=Hyderabad%2C%20India&offices[1]=Bangalore%2C%20India&offices[2]=Gurgaon%2C%20India&offices[3]=Mumbai%2C%20India&offices[4]=New%20Delhi%2C%20India
+    assume_india: true
+    max_more: 10
+    manual: true
+  careers_url_manual: true
+- name: OpenText
+  hyderabad_office: true
+  domain: opentext.com
+  source:
+    type: phenom
+    host: careers.opentext.com
+    refnum: OPJOPEUS
+    locale: en_us
+    india_value: IND
+    manual: true
+  status: ok
+  researched: true
+  checked: '2026-12-06'
+- name: Razorpay
+  hyderabad_office: false
+  domain: razorpay.com
+  source:
+    type: greenhouse
+    token: razorpaysoftwareprivatelimited
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: Wayfair
+  hyderabad_office: false
+  domain: wayfair.com
+  try:
+  - type: greenhouse
+    token: wayfair
+  - type: workday
+    host: wayfair.wd1.myworkdayjobs.com
+    tenant: wayfair
+    site: Wayfair_Careers
+- name: Gap Inc.
+  hyderabad_office: true
+  domain: gapinc.com
+  source:
+    type: smartrecruiters
+    id: gapinc
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: Amazon
+  hyderabad_office: true
+  also_known_as:
+  - Amazon Web Services (AWS)
+  domain: amazon.jobs
+  source:
+    type: amazon
+    manual: true
+  careers_url: https://www.amazon.jobs/en/search?country=IND
+  careers_url_manual: true
+- name: CoinDCX
+  hyderabad_office: false
+  domain: coindcx.com
+- name: Nike
+  hyderabad_office: false
+  domain: nike.com
+  source:
+    type: workday
+    host: nike.wd1.myworkdayjobs.com
+    tenant: nike
+    site: nke
+- name: EPAM Systems
+  hyderabad_office: true
+  domain: epam.com
+  source:
+    type: dom
+    url: https://www.epam.com/careers/job-listings?country=India
+    assume_india: true
+    manual: true
+  status: found
+  researched: blocks plain fetch
+  note: epam.com shows a Cloudflare bot check; check manually.
+- name: Zepto
+  hyderabad_office: false
+  domain: zeptonow.com
+  careers_url: https://zepto.darwinbox.in/ms/candidatev2/main/careers/allJobs
+  researched: true
+  source:
+    type: darwinbox
+    host: zepto.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+- name: Apple
+  hyderabad_office: true
+  domain: apple.com
+  source:
+    type: apple
+    manual: true
+  careers_url: https://jobs.apple.com/en-in/search?location=india-INDC
+  careers_url_manual: true
+- name: ValueLabs
+  hyderabad_office: true
+  domain: valuelabs.com
+  source:
+    type: smartrecruiters
+    id: valuelabs
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: EY
+  hyderabad_office: true
+  domain: ey.com
+  source:
+    type: sf_rmk
+    base: https://careers.ey.com
+- name: NCR Voyix
+  hyderabad_office: true
+  domain: ncrvoyix.com
+  source:
+    type: workday
+    host: ncr.wd1.myworkdayjobs.com
+    tenant: ncr
+    site: ext_apac
+    manual: true
+  status: found
+  researched: ncr.wd1…/ext_apac/job/HYDERABAD-IND/SW-Engineer-III_R0152605
+- name: Visa
+  hyderabad_office: false
+  domain: visa.com
+  source:
+    type: workday
+    host: visa.wd5.myworkdayjobs.com
+    tenant: visa
+    site: Visa
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Dream11
+  hyderabad_office: false
+  domain: dream11.com
+  careers_url: https://www.dreamsports.group/careers
+  researched: true
+- name: CoinSwitch
+  hyderabad_office: false
+  domain: coinswitch.co
+- name: Capgemini
+  hyderabad_office: true
+  domain: capgemini.com
+  source:
+    type: sf_rmk
+    base: https://careers.capgemini.com
+    manual: true
+  status: found
+  researched: careers.capgemini.com/job/Hyderabad-Software-Engineer/1451260733/
+- name: Optum
+  hyderabad_office: true
+  domain: optum.com
+  source:
+    type: talentbrew
+    base: https://careers.unitedhealthgroup.com
+    facet:
+      id: '1269750'
+      type: 2
+      name: India
+    manual: true
+  status: ok
+  researched: true
+  checked: '2026-12-06'
+- name: Fractal
+  hyderabad_office: true
+  domain: fractal.ai
+  source:
+    type: workday
+    host: fractal.wd1.myworkdayjobs.com
+    tenant: fractal
+    site: Careers
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: null
+- name: Expedia Group
+  hyderabad_office: false
+  domain: expediagroup.com
+  source:
+    type: workday
+    host: expedia.wd108.myworkdayjobs.com
+    tenant: expedia
+    site: search
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Agoda
+  hyderabad_office: false
+  domain: agoda.com
+  source:
+    type: greenhouse
+    token: agoda
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Upstox
+  hyderabad_office: false
+  domain: upstox.com
+  careers_url: https://upstox.darwinbox.in/ms/candidatev2/main/careers/allJobs
+  researched: true
+  source:
+    type: darwinbox
+    host: upstox.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+- name: Micron Technology
+  hyderabad_office: true
+  domain: micron.com
+  source:
+    type: workday
+    host: micron.wd1.myworkdayjobs.com
+    tenant: micron
+    site: External
+- name: Confluent
+  hyderabad_office: false
+  domain: confluent.io
+  careers_url: https://www.ibm.com/careers/search?q=confluent
+  researched: true
+- name: Adobe
+  hyderabad_office: false
+  domain: adobe.com
+  source:
+    type: workday
+    host: adobe.wd5.myworkdayjobs.com
+    tenant: adobe
+    site: external_experienced
+- name: Namma Yatri
+  hyderabad_office: false
+  domain: nammayatri.in
+- name: Autodesk
+  hyderabad_office: false
+  domain: autodesk.com
+  source:
+    type: workday
+    host: autodesk.wd1.myworkdayjobs.com
+    tenant: autodesk
+    site: Ext
+- name: Infosys
+  hyderabad_office: true
+  domain: infosys.com
+  careers_url: https://career.infosys.com/joblist
+  source:
+    type: infosys
+    manual: true
+  careers_url_manual: true
+- name: Meesho
+  hyderabad_office: false
+  domain: meesho.com
+  source:
+    type: lever
+    slug: meesho
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Paytm
+  hyderabad_office: false
+  domain: paytm.com
+  source:
+    type: lever
+    slug: paytm
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Tata Consultancy Services
+  hyderabad_office: true
+  domain: tcs.com
+  careers_url: https://ibegin.tcs.com/iBegin/jobs/search
+  careers_url_manual: true
+  source:
+    type: dom
+    url: https://ibegin.tcsapps.com/candidate/?geography=IN&language=EN
+    assume_india: true
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Swiggy
+  hyderabad_office: false
+  domain: swiggy.com
+  source:
+    type: smartrecruiters
+    id: swiggy
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Freshworks
+  hyderabad_office: false
+  domain: freshworks.com
+  source:
+    type: smartrecruiters
+    id: freshworks
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: LinkedIn
+  hyderabad_office: false
+  domain: linkedin.com
+  source:
+    type: linkedin_company
+    company_id: '1337'
+- name: Walmart Global Tech India
+  hyderabad_office: true
+  domain: walmart.com
+  source:
+    type: workday
+    host: walmart.wd504.myworkdayjobs.com
+    tenant: walmart
+    site: WalmartExternal
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Coinbase
+  hyderabad_office: false
+  domain: coinbase.com
+  source:
+    type: greenhouse
+    token: coinbase
+- name: Cognizant
+  hyderabad_office: true
+  domain: cognizant.com
+  source:
+    type: html_list
+    url: https://careers.cognizant.com/india-en/jobs?page={page}
+    start: 1
+    max_pages: 180
+    link: /jobs/\d{8,}/
+    manual: true
+  status: ok
+  researched: true
+  checked: '2026-12-06'
+- name: Goldman Sachs
+  hyderabad_office: true
+  domain: goldmansachs.com
+  careers_url: https://higher.gs.com/results?LOCATION=Bengaluru|Hyderabad
+  source:
+    type: dom
+    url: https://higher.gs.com/results?LOCATION=Bengaluru|Hyderabad|Mumbai|New%20Delhi&page=1&sort=POSTED_DATE
+    page_param: page
+    max_pages: 15
+    assume_india: true
+    manual: true
+  careers_url_manual: true
+- name: Deloitte
+  hyderabad_office: true
+  domain: deloitte.com
+  source:
+    type: avature
+    base: https://usijobs.deloitte.com/en_US/careersUSI
+    manual: true
+  status: found
+  researched: usijobs.deloitte.com/en_US/careersUSI/JobDetail/…-Hyderabad/351733
+- name: Epiq
+  hyderabad_office: true
+  domain: epiqglobal.com
+  source:
+    type: workday
+    host: epiqsystems.wd503.myworkdayjobs.com
+    tenant: epiqsystems
+    site: Epiq_Careers
+    found_on: https://www.epiqglobal.com/en-us/careers
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://www.epiqglobal.com/en-us/careers
+- name: Qualcomm
+  hyderabad_office: true
+  domain: qualcomm.com
+  source:
+    type: eightfold
+    host: careers.qualcomm.com
+    domain: qualcomm.com
+- name: JUSPAY
+  hyderabad_office: false
+  domain: juspay.in
+  careers_url: https://juspay.io/careers
+- name: Intuit
+  hyderabad_office: false
+  domain: intuit.com
+  source:
+    type: talentbrew
+    base: https://jobs.intuit.com
+    found_on: https://jobs.intuit.com/
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://jobs.intuit.com/
+- name: Arcesium
+  hyderabad_office: true
+  domain: arcesium.com
+  source:
+    type: greenhouse
+    token: arcesiumllc
+    manual: true
+  status: found
+  researched: arcesium.com/careers links job-boards.greenhouse.io/arcesiumllc (43 jobs)
+- name: Hewlett Packard Enterprise
+  hyderabad_office: true
+  domain: hpe.com
+  source:
+    type: workday
+    host: hpe.wd5.myworkdayjobs.com
+    tenant: hpe
+    site: Jobsathpe
+- name: Times Internet
+  hyderabad_office: true
+  domain: timesinternet.in
+  careers_url: https://timesinternet.darwinbox.in/ms/candidatev2/main/careers/allJobs
+  source:
+    type: darwinbox
+    host: timesinternet.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Uber
+  hyderabad_office: true
+  domain: uber.com
+  source:
+    type: uber
+    manual: true
+  careers_url: https://jobs.uber.com/en/jobs/
+  careers_url_manual: true
+- name: Salesforce
+  hyderabad_office: true
+  domain: salesforce.com
+  source:
+    type: workday
+    host: salesforce.wd12.myworkdayjobs.com
+    tenant: salesforce
+    site: External_Career_Site
+- name: ServiceNow
+  hyderabad_office: true
+  domain: servicenow.com
+  source:
+    type: html_list
+    url: https://careers.servicenow.com/jobs/?page={page}
+    start: 1
+    max_pages: 60
+    link: /jobs/jbr\d+/
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+- name: Google
+  hyderabad_office: true
+  domain: google.com
+  source:
+    type: google
+    manual: true
+  careers_url: https://www.google.com/about/careers/applications/jobs/results?location=India
+  careers_url_manual: true
+- name: Atlassian
+  hyderabad_office: false
+  domain: atlassian.com
+  source:
+    type: atlassian
+  careers_url: https://www.atlassian.com/company/careers/all-jobs
+- name: Zeta
+  hyderabad_office: true
+  domain: zeta.tech
+  source:
+    type: lever
+    slug: zeta
+    found_on: name guess
+  status: ok
+  checked: '2026-12-06'
+- name: Microsoft
+  hyderabad_office: true
+  domain: microsoft.com
+  source:
+    type: eightfold
+    host: apply.careers.microsoft.com
+    domain: microsoft.com
+    browser: true
+    manual: true
+  careers_url: https://apply.careers.microsoft.com/careers?location=India
+  careers_url_manual: true
+- name: Glance
+  hyderabad_office: false
+  domain: glance.com
+  source:
+    type: greenhouse
+    token: glance
+    found_on: https://glance.com:443/careers
+  status: ok
+  checked: '2026-12-06'
+  careers_url: https://glance.com:443/careers
+- name: ShareChat
+  hyderabad_office: false
+  domain: sharechat.com
+- name: MoEngage
+  hyderabad_office: false
+  domain: moengage.com
+  source:
+    type: darwinbox
+    host: moengage.darwinbox.in
+    manual: true
+  status: ok
+  checked: '2026-12-06'
+  researched: true
+  careers_url: https://moengage.darwinbox.in/ms/candidatev2/main/careers/allJobs
+- name: CleverTap
+  hyderabad_office: false
+  domain: clevertap.com

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Radar</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%230f766e'/><circle cx='50' cy='50' r='26' fill='none' stroke='white' stroke-width='7'/><circle cx='50' cy='50' r='8' fill='white'/></svg>">
+<style>
+  :root{
+    --bg:#f5f6f8; --panel:#fff; --ink:#131820; --muted:#5b6474; --faint:#8a93a3; --line:#e2e5ea; --soft:#eef1f4;
+    --accent:#0f766e; --accent-ink:#fff; --accent-soft:#e2f3f0; --new:#c2410c; --new-soft:#fff0e6; --hyd:#6d28d9; --hyd-soft:#f1eaff;
+    --warn:#a35a00; --warn-soft:#fff5dc; --bad:#b91c1c; --bad-soft:#fdecec; --ok:#15803d; --ok-soft:#e7f6ec; --star:#d97706;
+    --radius:10px; --shadow:0 1px 2px rgba(16,24,40,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0e1115; --panel:#161a20; --ink:#e7eaf0; --muted:#9aa3b2; --faint:#6f7888; --line:#252b34; --soft:#1d222a;
+      --accent:#2dd4bf; --accent-ink:#06201d; --accent-soft:#11302c; --new:#fb923c; --new-soft:#3a2213; --hyd:#b19cfb; --hyd-soft:#2a2140;
+      --warn:#fbbf24; --warn-soft:#352a10; --bad:#f87171; --bad-soft:#3b1717; --ok:#4ade80; --ok-soft:#12301d; --star:#fbbf24; --shadow:none; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:inherit}
+  button{font:inherit;color:inherit}
+  header{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 18px}
+  .top{display:flex;align-items:center;gap:12px;padding:12px 0 8px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:17px;letter-spacing:-.01em}
+  .brand svg{width:22px;height:22px}
+  .meta{color:var(--muted);font-size:12.5px}
+  .meta.stale{color:var(--bad)}
+  .stats{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+  .stat{background:var(--soft);border-radius:999px;padding:4px 10px;font-size:12.5px;color:var(--muted);border:0;cursor:pointer}
+  .stat b{color:var(--ink);font-variant-numeric:tabular-nums}
+  .stat.new b{color:var(--new)}
+  .tabs{display:flex;gap:2px;overflow-x:auto}
+  .tab{border:0;background:none;padding:8px 12px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
+  .tab.on{color:var(--ink);border-color:var(--accent);font-weight:600}
+  .tab small{font-weight:500;color:var(--faint);margin-left:3px}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 0 8px}
+  input[type=search],select{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 10px;min-height:36px}
+  input[type=search]{min-width:220px;flex:1;max-width:320px}
+  select{cursor:pointer}
+  label.sel{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:12.5px}
+  .tog{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;padding:0 10px;min-height:36px;background:var(--panel);cursor:pointer;user-select:none;color:var(--muted)}
+  .tog input{accent-color:var(--accent);margin:0}
+  .tog.on{color:var(--ink);border-color:var(--accent)}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;padding-bottom:12px;align-items:center}
+  .chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:4px 11px;font-size:12.5px;cursor:pointer;color:var(--muted)}
+  .chip.on{background:var(--accent-soft);border-color:var(--accent);color:var(--ink)}
+  .chip small{opacity:.7;margin-left:3px}
+  .chiplabel{font-size:12px;color:var(--muted);margin-right:2px}
+  .chiplabel em{font-style:normal;opacity:.8}
+  .ver{opacity:.55;font-size:11px;margin-left:6px}
+  .linkbtn{border:0;background:none;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:12.5px;padding:2px 4px}
+  main{padding:8px 0 70px}
+  .group{margin:16px 0 8px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);display:flex;gap:8px;align-items:center}
+  .group span{font-weight:500}
+  .list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+  .job{display:grid;grid-template-columns:44px 1fr auto;gap:4px 14px;padding:12px 16px 12px 12px;border-top:1px solid var(--line)}
+  .job:first-child{border-top:0}
+  .job.applied{opacity:.6}
+  .job.closed .title{text-decoration:line-through}
+  .score{grid-row:1 / span 2;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-weight:700;font-size:14px;font-variant-numeric:tabular-nums;align-self:center}
+  .s-hi{background:var(--ok-soft);color:var(--ok)} .s-mid{background:var(--accent-soft);color:var(--accent)} .s-lo{background:var(--soft);color:var(--muted)}
+  .row1{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;min-width:0}
+  .company{font-weight:600}
+  .title{color:var(--ink);text-decoration:none;font-size:15px}
+  .title:hover{text-decoration:underline;color:var(--accent)}
+  .row2{display:flex;gap:6px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:12.5px;grid-column:2}
+  .tag{border-radius:6px;padding:1px 7px;font-size:12px;background:var(--soft);color:var(--muted);white-space:nowrap}
+  .tag.new{background:var(--new-soft);color:var(--new);font-weight:600}
+  .tag.hyd{background:var(--hyd-soft);color:var(--hyd);font-weight:600}
+  .tag.exp{background:var(--accent-soft);color:var(--accent)}
+  .tag.unk{background:var(--warn-soft);color:var(--warn)}
+  .tag.fresh{background:rgba(168,85,247,.14);color:#b583f5;font-weight:600}
+  .tog.entry.on{border-color:#b583f5;color:#b583f5}
+  .tag.sen{background:var(--bad-soft);color:var(--bad)}
+  .skill{font-size:11.5px;border:1px solid var(--line);border-radius:5px;padding:0 6px}
+  .loc{max-width:380px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .side{grid-row:1 / span 2;grid-column:3;display:flex;flex-direction:column;align-items:flex-end;gap:6px;justify-content:center}
+  .when{font-size:12px;color:var(--muted);white-space:nowrap;text-align:right}
+  .acts{display:flex;gap:6px;align-items:center}
+  .btn{border:1px solid var(--line);background:var(--panel);border-radius:7px;padding:5px 10px;font-size:12.5px;cursor:pointer;text-decoration:none;color:var(--ink);white-space:nowrap;min-height:30px;display:inline-flex;align-items:center;gap:4px}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+  .btn.done{border-color:var(--ok);color:var(--ok)}
+  .btn.icon{padding:5px 8px;color:var(--muted)}
+  .btn.icon.on{color:var(--star);border-color:var(--star)}
+  .exptext{grid-column:2;font-size:12px;color:var(--muted);font-style:italic;display:none}
+  .job:hover .exptext{display:block}
+  .empty{padding:44px 20px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius)}
+  .more{display:block;margin:14px auto}
+  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.2);display:none;gap:10px;align-items:center;z-index:9}
+  .toast button{background:var(--accent);color:var(--accent-ink);border:0;border-radius:7px;padding:5px 10px;cursor:pointer;font-weight:600}
+  table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  th,td{padding:8px 12px;border-top:1px solid var(--line);text-align:left;font-size:13px;vertical-align:top}
+  th{background:var(--soft);font-weight:600;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em;border-top:0}
+  td.num{text-align:right;font-variant-numeric:tabular-nums}
+  .st-ok{color:var(--ok);font-weight:600}.st-err{color:var(--bad);font-weight:600}.st-man{color:var(--warn);font-weight:600}
+  .hl{font-size:12px;font-weight:600;white-space:nowrap}.hl.healthy{color:var(--ok)}.hl.watch{color:var(--muted)}
+  .hl.failing{color:var(--bad)}.hl.never_listed,.hl.went_silent{color:#f08c3a}.hl.no_matches{color:var(--warn)}
+  .note{color:var(--muted);font-size:12.5px;margin:0 0 12px}
+  .kbd{font:11px ui-monospace,monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px;color:var(--faint)}
+  @media (max-width:760px){
+    .job{grid-template-columns:40px 1fr}.side{grid-row:auto;grid-column:1 / span 2;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;order:4}
+    .row2,.exptext{grid-column:2}.score{grid-row:1 / span 2}
+    .when{text-align:left;white-space:normal}.loc{max-width:200px} input[type=search]{max-width:none;min-width:100%}
+    .stats{margin-left:0}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="var(--accent)"/><circle cx="50" cy="50" r="26" fill="none" stroke="#fff" stroke-width="7"/><circle cx="50" cy="50" r="8" fill="#fff"/></svg>Job Radar</div>
+      <div class="meta" id="updated">Loading…</div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <nav class="tabs" id="tabs"></nav>
+  </div>
+</header>
+
+<div class="wrap" id="jobsView">
+  <div class="filters">
+    <input type="search" id="q" placeholder="Search title, company, skill…  ( / )" aria-label="Search jobs">
+    <select id="city" aria-label="Location">
+      <option value="">All India</option><option>Hyderabad</option><option>Bengaluru</option><option>Pune</option>
+      <option>Chennai</option><option>Delhi NCR</option><option>Mumbai</option><option>Remote</option>
+    </select>
+    <label class="sel">Experience asked
+      <select id="exp" aria-label="Maximum experience asked">
+        <option value="1">up to 1+ yrs</option><option value="2">up to 2+ yrs</option><option value="3">up to 3+ yrs</option>
+        <option value="4">up to 4+ yrs</option><option value="5">up to 5+ yrs</option><option value="99">any</option>
+      </select>
+    </label>
+    <label class="tog" id="t-unk"><input type="checkbox"> + not stated</label>
+    <label class="tog" id="t-sen"><input type="checkbox"> Hide senior titles</label>
+    <label class="tog entry" id="t-entry" title="Fresher roles: internships, graduate / trainee / junior / SDE I titles, or jobs asking for 0–1 years"><input type="checkbox"> 🎓 Entry level / fresher</label>
+    <select id="within" aria-label="Posted or found within" title="Uses the company's posting date when it has one, otherwise when the tracker first found the job">
+      <option value="0">Posted: any time</option><option value="3">last 3 hours</option><option value="24">last 24 hours</option>
+      <option value="72">last 3 days</option><option value="168">last 7 days</option><option value="720">last 30 days</option>
+    </select>
+    <select id="company" aria-label="Company"><option value="">All companies</option></select>
+    <select id="sort" aria-label="Sort">
+      <option value="match">Best match</option><option value="seen">Newest found</option><option value="posted">Newest posted</option><option value="company">Company A–Z</option>
+    </select>
+  </div>
+  <div class="chips" id="cats"></div>
+</div>
+<div class="wrap" id="cosView" hidden>
+  <div class="filters">
+    <input type="search" id="cq" placeholder="Search company…">
+    <select id="cfilter"><option value="all">All companies</option><option value="look">⚠ Needs a look (health)</option><option value="ok">Tracked</option><option value="err">Errors</option><option value="man">Check manually</option></select>
+    <label class="tog" id="t-hydco"><input type="checkbox"> Hyderabad office only</label>
+    <button class="btn" id="healthCopy" title="Copies a report of companies whose fetching looks broken, to paste to Claude">📋 Copy health report</button>
+  </div>
+</div>
+
+<main class="wrap"><div id="out"><div class="empty">Loading jobs…</div></div></main>
+<div class="toast" id="toast"><span id="toastText"></span><button id="toastBtn">Show</button></div>
+
+<script>
+// ---------- tiny storage wrapper (browser storage can be unavailable) ----------
+const S = {
+  get(k, d){ try{ const v = localStorage.getItem("jr:"+k); return v === null ? d : JSON.parse(v); }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem("jr:"+k, JSON.stringify(v)); }catch(e){} }
+};
+const st = Object.assign({ tab:"jobs", q:"", city:"", exp:"3", unk:true, sen:true, entry:false, within:"0", company:"", sort:"match",
+                           cats:[], limit:120, cq:"", cfilter:"all", hydco:false }, S.get("state", {}));
+st.limit = 120; st.q = ""; st.tab = st.tab === "cos" ? "cos" : st.tab;
+const saved = new Map(Object.entries(S.get("saved", {})));      // key -> job snapshot
+const applied = new Map(Object.entries(S.get("applied", {})));  // key -> {at, job}
+const hidden = new Set(S.get("hidden", []));
+const hiddenCos = new Set(S.get("hiddenCos", []));
+let prevVisit = S.get("lastVisit", null);
+let JOBS = [], STATUS = {companies:[]}, GEN = null, pending = null;
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const hoursSince = iso => (Date.now() - new Date(iso).getTime()) / 36e5;
+// How recent a job is, in hours: the newer of (a) when the tracker first found it (not counting the very first run,
+// when everything was already open) and (b) the company's posting date. Posting dates are whole days, so they're used
+// only for windows of a day or more, counting the whole day.
+function ageHours(j, win){
+  let best = (!j.baseline && j.first_seen) ? hoursSince(j.first_seen) : Infinity;
+  if(j.posted){
+    const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(j.posted);
+    if(!(dateOnly && win < 24)){
+      const h = hoursSince(dateOnly ? j.posted + "T23:59:59" : j.posted);
+      if(isFinite(h)) best = Math.min(best, Math.max(0, h));
+    }
+  }
+  return best;
+}
+function ago(iso){
+  if(!iso) return "";
+  const m = (Date.now() - new Date(iso).getTime())/60000;
+  if(m < 60) return Math.max(1, Math.round(m)) + " min ago";
+  if(m < 1440) return Math.round(m/60) + " h ago";
+  const d = Math.round(m/1440); return d === 1 ? "yesterday" : d + " days ago";
+}
+const fmtDate = d => d ? new Date(d + (d.length === 10 ? "T00:00:00" : "")).toLocaleDateString("en-IN",{day:"numeric",month:"short"}) : "";
+const isNew = j => !j.baseline && prevVisit && j.first_seen > prevVisit;
+function saveState(){ const {tab,city,exp,unk,sen,entry,within,company,sort,cats,cfilter,hydco} = st; S.set("state", {tab,city,exp,unk,sen,entry,within,company,sort,cats,cfilter,hydco}); }
+function persist(){ S.set("saved", Object.fromEntries(saved)); S.set("applied", Object.fromEntries(applied)); S.set("hidden", [...hidden]); S.set("hiddenCos", [...hiddenCos]); }
+
+function expLabel(j){
+  if(j.exp_min == null) return '<span class="tag unk">Exp not stated</span>';
+  const lo = +j.exp_min, hi = j.exp_max;
+  return `<span class="tag ${lo > +st.exp ? "sen":"exp"}">${hi != null && hi !== lo ? `${lo}–${hi}` : `${lo}+`} yrs</span>`;
+}
+const scoreCls = s => s >= 70 ? "s-hi" : s >= 50 ? "s-mid" : "s-lo";
+
+// ---------- filtering ----------
+const ENTRY_RX = /\bintern(ship)?s?\b|\bgraduate\b|\bgrad\b|\bfreshers?\b|\btrainee\b|entry[\s-]level|\bjunior\b|\bjr\.?\s|campus|early[\s-]career|university|new[\s-]grad|\bassociate (software|engineer|developer|data|ml|ai)|\b(sde|swe|engineer|developer|programmer)\s*[-–]?\s*(i|1)\b|\blevel\s*1\b|\bl1\b/i;
+const INTERN_RX = /\bintern(ship)?s?\b|\bco-?op\b/i;
+const isIntern = j => j.intern ?? INTERN_RX.test(j.title||"");
+const isEntry = j => j.entry ?? (!j.senior && (ENTRY_RX.test(j.title||"") || (j.exp_min != null && j.exp_min <= 1)));
+function baseFilter(j, ignoreCats){
+  if(j.closed || hidden.has(j.key) || hiddenCos.has(j.company)) return false;
+  if(st.city === "Hyderabad" ? !j.hyderabad : st.city && !(j.cities||[]).includes(st.city)) return false;
+  if(st.entry){
+    if(!isEntry(j)) return false;               // fresher view: internships + entry roles, any experience filter aside
+  } else {
+    if(isIntern(j)) return false;               // internships appear only in the Entry-level view
+    const maxY = +st.exp;
+    if(j.exp_min == null ? !st.unk : j.exp_min > maxY) return false;
+    if(st.sen && j.senior) return false;
+  }
+  if(+st.within && !(ageHours(j, +st.within) <= +st.within)) return false;
+  if(st.company && j.company !== st.company) return false;
+  if(!ignoreCats && st.cats.length && !st.cats.includes(j.category)) return false;
+  if(st.q){ const q = st.q.toLowerCase();
+    if(!(j.title+" "+j.company+" "+(j.skills||[]).join(" ")+" "+(j.locations||[]).join(" ")+" "+j.category).toLowerCase().includes(q)) return false; }
+  return true;
+}
+function sortJobs(list){
+  const by = {
+    match: (a,b) => (b.score||0)-(a.score||0) || (b.first_seen||"").localeCompare(a.first_seen||""),
+    seen: (a,b) => (b.first_seen||"").localeCompare(a.first_seen||"") || (b.score||0)-(a.score||0),
+    posted: (a,b) => (b.posted||"").localeCompare(a.posted||"") || (b.first_seen||"").localeCompare(a.first_seen||""),
+    company: (a,b) => a.company.localeCompare(b.company) || (b.score||0)-(a.score||0),
+  }[st.sort];
+  return list.sort(by);
+}
+
+// ---------- rendering ----------
+function jobRow(j){
+  const locs = (j.locations||[]).filter(l => l !== "India");
+  const done = applied.has(j.key), star = saved.has(j.key);
+  const when = j.baseline ? (j.posted ? "posted " + fmtDate(j.posted) : "already open")
+             : "found " + ago(j.first_seen) + (j.posted ? " · posted " + fmtDate(j.posted) : "");
+  return `<div class="job ${done?"applied":""} ${j.closed?"closed":""}" data-key="${esc(j.key)}">
+    <div class="score ${scoreCls(j.score||0)}" title="Fit with your resume (role, skills, experience asked)">${j.score ?? "–"}</div>
+    <div class="row1">
+      ${isNew(j) ? '<span class="tag new">NEW</span>' : ""}
+      <span class="company">${esc(j.company)}</span>
+      <a class="title" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
+    </div>
+    <div class="side">
+      <div class="when" title="First seen ${esc(j.first_seen)}">${when}</div>
+      <div class="acts">
+        <button class="btn icon ${star?"on":""}" data-act="save" title="${star?"Unsave":"Save for later"}" aria-label="Save">${star?"★":"☆"}</button>
+        <button class="btn icon" data-act="hide" title="Hide this job" aria-label="Hide">✕</button>
+        <button class="btn ${done?"done":""}" data-act="applied">${done ? "✓ Applied" : "Mark applied"}</button>
+        <a class="btn primary" href="${esc(j.url)}" target="_blank" rel="noopener">Apply ↗</a>
+      </div>
+    </div>
+    <div class="row2">
+      ${j.hyderabad ? '<span class="tag hyd">Hyderabad</span>' : ""}
+      <span class="loc" title="${esc(locs.join(" · "))}">${esc(locs.slice(0,3).join(" · ") || "India")}${locs.length>3?` +${locs.length-3}`:""}</span>
+      ${expLabel(j)}
+      ${j.senior ? '<span class="tag sen">Senior title</span>' : ""}
+      ${isIntern(j) ? '<span class="tag fresh">Internship</span>' : isEntry(j) ? '<span class="tag fresh">Entry level</span>' : ""}
+      <span class="tag">${esc(j.category)}</span>
+      ${(j.skills||[]).map(s => `<span class="skill">${esc(s)}</span>`).join("")}
+      ${j.closed ? '<span class="tag sen">Closed</span>' : ""}
+    </div>
+    ${j.exp_text ? `<div class="exptext">“…${esc(j.exp_text)}…”</div>` : ""}
+  </div>`;
+}
+
+function renderJobs(){
+  const base = JOBS.filter(j => baseFilter(j, true));
+  const counts = {}; base.forEach(j => counts[j.category] = (counts[j.category]||0) + 1);
+  document.getElementById("cats").innerHTML =
+    `<span class="chiplabel">Roles <em>(pick any)</em></span>` +
+    `<button class="chip ${!st.cats.length?"on":""}" data-cat="" aria-pressed="${!st.cats.length}">All roles<small>${base.length}</small></button>` +
+    Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([c,n]) => { const on = st.cats.includes(c);
+      return `<button class="chip ${on?"on":""}" data-cat="${esc(c)}" aria-pressed="${on}" title="${on?"Click to remove":"Click to add to your selection"}">${on?"✓ ":""}${esc(c)}<small>${n}</small></button>`; }).join("") +
+    (st.cats.length > 1 ? `<span class="chiplabel">${st.cats.length} roles · ${base.filter(j => st.cats.includes(j.category)).length} jobs</span>` : "") +
+    (hiddenCos.size || hidden.size ? ` <button class="linkbtn" id="unhide">Show ${hidden.size} hidden jobs / ${hiddenCos.size} hidden companies</button>` : "") +
+    ` <button class="linkbtn" id="csv">Export CSV</button>`;
+  const list = sortJobs(base.filter(j => !st.cats.length || st.cats.includes(j.category)));
+  if(!JOBS.length){ out.innerHTML = '<div class="empty">No jobs yet. The first update runs on GitHub (or <code>python scripts/fetch_jobs.py</code>); refresh after it finishes.</div>'; return; }
+  if(!list.length){ out.innerHTML = '<div class="empty">No jobs match these filters. Try “Experience asked: any” or “All India”.</div>'; return; }
+  const shown = list.slice(0, st.limit);
+  let html = "";
+  if(st.sort === "seen"){
+    const groups = [["Found in the last 3 hours", j => !j.baseline && hoursSince(j.first_seen) < 3.2],
+                    ["Found in the last 24 hours", j => !j.baseline && hoursSince(j.first_seen) < 24],
+                    ["Found in the last 7 days", j => !j.baseline && hoursSince(j.first_seen) < 168],
+                    ["Earlier", j => true]];
+    const used = new Set();
+    for(const [name, fn] of groups){
+      const g = shown.filter(j => !used.has(j.key) && fn(j)); g.forEach(j => used.add(j.key));
+      if(g.length) html += `<div class="group">${name} <span>${g.length}</span></div><div class="list">${g.map(jobRow).join("")}</div>`;
+    }
+  } else {
+    html = `<div class="group">${list.length} jobs</div><div class="list">${shown.map(jobRow).join("")}</div>`;
+  }
+  if(list.length > st.limit) html += `<button class="btn more" id="more">Show more (${list.length - st.limit} left)</button>`;
+  out.innerHTML = html;
+}
+
+function renderSaved(kind){
+  const map = kind === "saved" ? saved : applied;
+  const live = new Map(JOBS.map(j => [j.key, j]));
+  const rows = [...map.entries()].map(([k, v]) => live.get(k) || Object.assign({}, v.job || v, {closed: (v.job||v).closed || "gone"}));
+  rows.sort((a,b) => kind === "applied" ? (applied.get(b.key)?.at||"").localeCompare(applied.get(a.key)?.at||"") : (b.score||0)-(a.score||0));
+  out.innerHTML = rows.length ? `<div class="group">${rows.length} ${kind}</div><div class="list">${rows.map(jobRow).join("")}</div>`
+    : `<div class="empty">${kind === "saved" ? "Nothing saved yet. Use ☆ on a job to keep it here." : "Jobs you mark as applied show up here, with the date."}</div>`;
+}
+
+// ---------- source health (is each company's fetching working over time?) ----------
+const HEALTH = {failing:"✖ Failing", never_listed:"⚠ Never any job", went_silent:"⚠ Went silent", no_matches:"• Lists, never matches", watch:"… Watching", healthy:"✓ Healthy"};
+const HEALTH_TIP = {failing:"Errors on the last 3+ runs in a row", never_listed:"Every run worked, but this source has never returned a single job (3+ days)",
+  went_silent:"Used to list jobs, 0 for 3+ days", no_matches:"Lists jobs, but none matched your filters in 7+ days (maybe a location / role problem)",
+  watch:"0 jobs so far, tracked for less than 3 days", healthy:"Listing jobs normally"};
+const LOOK = ["failing","never_listed","went_silent","no_matches"];
+function healthReport(){
+  const cs = STATUS.companies.filter(c => LOOK.includes(c.health));
+  const L = [`# Job Radar health report (${new Date().toISOString().slice(0,16).replace("T"," ")} UTC)`, "",
+    `${STATUS.companies.filter(c => c.health).length} companies tracked, ${STATUS.companies.filter(c => c.health === "healthy").length} healthy, ${cs.length} need a look.`, ""];
+  for(const k of LOOK){
+    const g = cs.filter(c => c.health === k); if(!g.length) continue;
+    L.push(`## ${HEALTH[k].replace(/^\S+\s/,"")}: ${g.length}`, "");
+    g.forEach(c => L.push(`- **${c.name}**${c.hyderabad_office ? " (Hyderabad)" : ""}: listed ${c.listed ?? "?"}, matches ${c.matched ?? "?"}` +
+      `${c.last_listed_at ? `, last listed a job ${c.last_listed_at.slice(0,10)}` : ", never listed a job"}${c.error ? `; error: ${String(c.error).slice(0,160)}` : ""}` +
+      `\n  - source: \`${c.src || c.type || "?"}\`\n  - careers page: ${c.careers_url || "-"}`));
+    L.push("");
+  }
+  L.push(cs.length ? "Claude: please re-check the sources above." : "Nothing needs a look right now.");
+  return L.join("\n");
+}
+document.getElementById("healthCopy").onclick = async () => {
+  const text = healthReport();
+  try { await navigator.clipboard.writeText(text); showToast("Health report copied: paste it to Claude", "OK"); }
+  catch(e){ const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], {type:"text/markdown"}));
+            a.download = "health_report.md"; a.click(); showToast("Health report downloaded", "OK"); }
+};
+
+function renderCos(){
+  const q = st.cq.toLowerCase();
+  const sOf = c => c.ok === true ? "ok" : c.ok === false ? "err" : "man";
+  const fOk = c => st.cfilter === "all" || (st.cfilter === "look" ? LOOK.includes(c.health) : sOf(c) === st.cfilter);
+  const rows = STATUS.companies.filter(c => fOk(c) && (!st.hydco || c.hyderabad_office) && (!q || c.name.toLowerCase().includes(q)))
+    .sort((a,b) => (LOOK.indexOf(a.health) < 0) - (LOOK.indexOf(b.health) < 0) || (b.matched||0)-(a.matched||0) || a.name.localeCompare(b.name));
+  const n = k => STATUS.companies.filter(c => sOf(c) === k).length;
+  const nl = STATUS.companies.filter(c => LOOK.includes(c.health)).length;
+  out.innerHTML = `<p class="note"><b>${n("ok")}</b> companies are read automatically every 3 hours · <b>${n("err")}</b> had an error this run · <b>${n("man")}</b> need a manual check (open their careers page from here)${nl ? ` · <b>${nl}</b> <a href="#" id="lookLink">need a look</a> (their fetching may be broken)` : ""}.</p>
+   <table><thead><tr><th>Company</th><th>Status</th><th>Health</th><th>Source</th><th class="num">Listed</th><th class="num">Matches</th><th>Careers page</th></tr></thead><tbody>
+   ${rows.map(c => {
+      const s = sOf(c) === "ok" ? `<span class="st-ok">Tracked</span>` : sOf(c) === "err"
+        ? `<span class="st-err" title="${esc(c.error)}">Error</span>${c.last_ok ? ` <span class="meta">last OK ${ago(c.last_ok)}</span>` : ""}` : '<span class="st-man">Check manually</span>';
+      const t = (c.type||"—").replace("unsupported:","") + (c.via === "browser" ? " · browser" : "");
+      const h = c.health ? `<span class="hl ${c.health}" title="${HEALTH_TIP[c.health]}${c.last_listed_at ? " · last listed a job " + ago(c.last_listed_at) : ""}">${HEALTH[c.health]}</span>` : "";
+      return `<tr><td>${esc(c.name)}${c.hyderabad_office ? ' <span class="tag hyd">Hyd</span>' : ""}${c.note ? `<div class="meta">${esc(c.note)}</div>` : ""}</td><td>${s}</td><td>${h}</td><td>${esc(t)}</td>
+        <td class="num">${c.listed ?? ""}</td><td class="num">${c.matched ? `<a href="#" data-co="${esc(c.name)}">${c.matched}</a>` : (c.matched ?? "")}</td>
+        <td>${c.careers_url ? `<a href="${esc(c.careers_url)}" target="_blank" rel="noopener">open ↗</a>` : ""}</td></tr>`;}).join("")}
+   </tbody></table>`;
+}
+
+document.addEventListener("click", e => { if(e.target.id === "lookLink"){ e.preventDefault(); st.cfilter = "look"; document.getElementById("cfilter").value = "look"; saveState(); render(); } });
+function renderTabs(){
+  const t = [["jobs","Jobs",""],["saved","Saved",saved.size],["applied","Applied",applied.size],["cos","Companies",""]];
+  document.getElementById("tabs").innerHTML = t.map(([k,l,n]) => `<button class="tab ${st.tab===k?"on":""}" data-tab="${k}">${l}${n!==""?`<small>${n}</small>`:""}</button>`).join("");
+}
+function render(){
+  renderTabs();
+  document.getElementById("jobsView").hidden = st.tab !== "jobs";
+  document.getElementById("cosView").hidden = st.tab !== "cos";
+  if(st.tab === "jobs") renderJobs(); else if(st.tab === "cos") renderCos(); else renderSaved(st.tab);
+  saveState();
+}
+function header(){
+  const live = JOBS.filter(j => !j.closed);
+  const fresh = live.filter(isNew).length;
+  const day = live.filter(j => !j.baseline && hoursSince(j.first_seen) < 24).length;
+  const u = document.getElementById("updated");
+  u.textContent = GEN ? `Updated ${ago(GEN)} · checks every 3 hours` : "";
+  u.classList.toggle("stale", GEN && hoursSince(GEN) > 7);
+  if(GEN && hoursSince(GEN) > 7) u.textContent += " — looks stuck, check GitHub Actions";
+  u.insertAdjacentHTML("beforeend", ` <span class="ver" title="Dashboard version">v2.4</span>`);
+  document.getElementById("stats").innerHTML =
+    (prevVisit ? `<button class="stat new" data-stat="new"><b>${fresh}</b> new since last visit</button>` : "") +
+    `<button class="stat" data-stat="24"><b>${day}</b> found in 24 h</button>` +
+    `<button class="stat" data-stat="hyd"><b>${live.filter(j=>j.hyderabad).length}</b> in Hyderabad</button>` +
+    `<span class="stat"><b>${live.length}</b> open roles · ${new Set(live.map(j=>j.company)).size} companies</span>` +
+    ("Notification" in window && Notification.permission === "default" ? `<button class="stat" data-stat="notify" title="Get a desktop notification when new jobs arrive while this tab is open">🔔 Notify me</button>` : "");
+  const cos = [...new Set(live.map(j => j.company))].sort();
+  const sel = document.getElementById("company");
+  sel.innerHTML = '<option value="">All companies</option>' + cos.map(c => `<option ${c===st.company?"selected":""}>${esc(c)}</option>`).join("");
+}
+
+// ---------- events ----------
+const out = document.getElementById("out");
+document.getElementById("tabs").addEventListener("click", e => { const b = e.target.closest("[data-tab]"); if(b){ st.tab = b.dataset.tab; st.limit = 120; render(); window.scrollTo(0,0);} });
+function bindSelect(id, key){ const el = document.getElementById(id); el.value = st[key]; el.onchange = () => { st[key] = el.value; st.limit = 120; render(); }; }
+["city","exp","within","sort","company","cfilter"].forEach(id => bindSelect(id, {cfilter:"cfilter"}[id] || id));
+function tog(id, key){ const el = document.getElementById(id), cb = el.querySelector("input");
+  cb.checked = !!st[key]; el.classList.toggle("on", cb.checked);
+  cb.onchange = () => { st[key] = cb.checked; el.classList.toggle("on", cb.checked); st.limit = 120; render(); }; }
+tog("t-unk","unk"); tog("t-sen","sen"); tog("t-entry","entry"); tog("t-hydco","hydco");
+let qt; document.getElementById("q").oninput = e => { clearTimeout(qt); qt = setTimeout(() => { st.q = e.target.value.trim(); st.limit = 120; render(); }, 120); };
+document.getElementById("cq").oninput = e => { st.cq = e.target.value.trim(); render(); };
+document.addEventListener("keydown", e => { if(e.key === "/" && document.activeElement.tagName !== "INPUT"){ e.preventDefault(); document.getElementById(st.tab==="cos"?"cq":"q").focus(); } });
+document.getElementById("stats").addEventListener("click", e => {
+  const b = e.target.closest("[data-stat]"); if(!b) return;
+  if(b.dataset.stat === "notify"){ Notification.requestPermission().then(header).catch(()=>{}); return; }
+  st.tab = "jobs"; st.sort = "seen"; document.getElementById("sort").value = "seen";
+  if(b.dataset.stat === "hyd"){ st.city = "Hyderabad"; document.getElementById("city").value = "Hyderabad"; }
+  if(b.dataset.stat === "24"){ st.within = "24"; document.getElementById("within").value = "24"; }
+  render();
+});
+document.getElementById("cats").addEventListener("click", e => {
+  const c = e.target.closest("[data-cat]");
+  if(c){ const v = c.dataset.cat; st.cats = !v ? [] : st.cats.includes(v) ? st.cats.filter(x => x !== v) : [...st.cats, v]; st.limit = 120; render(); }
+  if(e.target.id === "unhide"){ hidden.clear(); hiddenCos.clear(); persist(); render(); }
+  if(e.target.id === "csv") exportCsv();
+});
+out.addEventListener("click", e => {
+  if(e.target.closest("#more")){ st.limit += 150; render(); return; }
+  const co = e.target.closest("[data-co]");
+  if(co){ e.preventDefault(); st.company = co.dataset.co; st.tab = "jobs"; render(); document.getElementById("company").value = st.company; return; }
+  const act = e.target.closest("[data-act]"); if(!act) return;
+  const key = act.closest(".job").dataset.key;
+  const j = JOBS.find(x => x.key === key) || (saved.get(key)) || (applied.get(key)||{}).job;
+  const snap = j ? {key:j.key, company:j.company, title:j.title, url:j.url, locations:j.locations, score:j.score, category:j.category,
+                    exp_min:j.exp_min, exp_max:j.exp_max, hyderabad:j.hyderabad, skills:j.skills, first_seen:j.first_seen, posted:j.posted, baseline:true} : null;
+  if(act.dataset.act === "applied"){ applied.has(key) ? applied.delete(key) : applied.set(key, {at:new Date().toISOString(), job:snap}); }
+  if(act.dataset.act === "save"){ saved.has(key) ? saved.delete(key) : saved.set(key, snap); }
+  if(act.dataset.act === "hide"){
+    if(e.shiftKey && j){ hiddenCos.add(j.company); } else { hidden.add(key); }
+    showToast(e.shiftKey ? `Hid all jobs from ${j && j.company}` : "Job hidden (Shift+click ✕ hides the whole company)", "Undo", () => { e.shiftKey ? hiddenCos.delete(j.company) : hidden.delete(key); persist(); render(); });
+  }
+  persist(); render();
+});
+
+function exportCsv(){
+  const list = sortJobs(JOBS.filter(j => baseFilter(j)));
+  const cols = ["score","company","title","locations","exp_min","exp_max","category","skills","first_seen","posted","url","entry"];
+  const q = v => `"${String(Array.isArray(v) ? v.join("; ") : v ?? "").replace(/"/g,'""')}"`;
+  const csv = [cols.join(",")].concat(list.map(j => cols.map(c => q(j[c])).join(","))).join("\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], {type:"text/csv"}));
+  a.download = `jobs-${new Date().toISOString().slice(0,10)}.csv`; a.click();
+}
+
+let toastTimer;
+function showToast(text, btn, fn){
+  const t = document.getElementById("toast"); document.getElementById("toastText").textContent = text;
+  const b = document.getElementById("toastBtn"); b.textContent = btn; b.onclick = () => { t.style.display = "none"; fn && fn(); };
+  t.style.display = "flex"; clearTimeout(toastTimer); toastTimer = setTimeout(() => t.style.display = "none", 8000);
+}
+
+// ---------- data ----------
+async function loadData(){
+  const bust = "?t=" + Date.now();
+  const jd = await fetch("data/jobs.json" + bust).then(r => { if(!r.ok) throw new Error(r.status); return r.json(); });
+  let sd = {companies:[]}; try{ sd = await fetch("data/status.json" + bust).then(r => r.json()); }catch(e){}
+  return {jd, sd};
+}
+(async () => {
+  try{
+    const {jd, sd} = await loadData();
+    JOBS = jd.jobs || []; GEN = jd.generated_at; STATUS = sd;
+  }catch(e){ JOBS = []; }
+  header(); render();
+  setTimeout(() => S.set("lastVisit", GEN || new Date().toISOString()), 5000);   // keep NEW badges while you look
+  // check for a fresh update every 10 minutes while the page is open
+  setInterval(async () => {
+    try{
+      const {jd, sd} = await loadData();
+      if(jd.generated_at && jd.generated_at !== GEN){
+        const before = new Set(JOBS.map(j => j.key));
+        const fresh = (jd.jobs||[]).filter(j => !before.has(j.key) && !j.closed);
+        pending = {jd, sd};
+        showToast(`${fresh.length} new job${fresh.length===1?"":"s"} found`, "Show", () => {
+          prevVisit = GEN; JOBS = pending.jd.jobs; GEN = pending.jd.generated_at; STATUS = pending.sd; pending = null;
+          st.sort = "seen"; document.getElementById("sort").value = "seen"; header(); render(); window.scrollTo(0,0); });
+        if(fresh.length && "Notification" in window && Notification.permission === "granted")
+          new Notification("Job Radar", {body: `${fresh.length} new jobs: ${fresh.slice(0,3).map(j=>j.company).join(", ")}…`});
+      }
+    }catch(e){}
+  }, 600000);
+})();
+</script>
+</body>
+</html>

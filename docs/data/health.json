@@ -1,0 +1,139 @@
+{
+"generated_at": "2026-12-06T17:01:38+00:00",
+"days": 3,
+"companies": {
+"Acme": {
+"sig": "5312068cdd",
+"since": "2026-12-06T17:01:38+00:00",
+"runs": 2,
+"ok_runs": 2,
+"err_runs": 0,
+"consec_err": 0,
+"last_listed_at": "2026-12-06T17:01:38+00:00",
+"last_matched_at": "2026-12-06T17:01:38+00:00",
+"zero_since": null,
+"max_listed": 7,
+"last_run": "2026-12-06T17:01:38+00:00",
+"last_listed": 7,
+"last_matched": 5,
+"verdict": "healthy"
+},
+"Broken": {
+"sig": "9c02c38eb2",
+"since": "2026-12-06T16:39:27+00:00",
+"runs": 12,
+"ok_runs": 0,
+"err_runs": 12,
+"consec_err": 12,
+"last_listed_at": null,
+"last_matched_at": null,
+"zero_since": null,
+"max_listed": 0,
+"last_run": "2026-12-06T17:01:38+00:00",
+"last_error": "HTTPError: HTTP 404 from https://api.lever.co/v0/postings/broken?mode=json&skip=0&limit=250",
+"verdict": "failing"
+},
+"Walled": {
+"sig": "78977b3ef6",
+"since": "2026-12-06T16:39:27+00:00",
+"runs": 12,
+"ok_runs": 12,
+"err_runs": 0,
+"consec_err": 0,
+"last_listed_at": "2026-12-06T17:01:38+00:00",
+"last_matched_at": "2026-12-06T17:01:38+00:00",
+"zero_since": null,
+"max_listed": 1,
+"last_run": "2026-12-06T17:01:38+00:00",
+"last_listed": 1,
+"last_matched": 1,
+"verdict": "healthy"
+}
+},
+"runs": [
+{
+"at": "2026-12-06T16:39:27+00:00",
+"companies": 3,
+"ok": 2,
+"listed": 6,
+"matched": 4
+},
+{
+"at": "2026-12-06T16:39:27+00:00",
+"companies": 3,
+"ok": 2,
+"listed": 6,
+"matched": 4
+},
+{
+"at": "2026-12-06T16:39:27+00:00",
+"companies": 3,
+"ok": 2,
+"listed": 7,
+"matched": 5
+},
+{
+"at": "2026-12-06T16:39:27+00:00",
+"companies": 3,
+"ok": 2,
+"listed": 8,
+"matched": 6
+},
+{
+"at": "2026-12-06T16:40:44+00:00",
+"companies": 3,
+"ok": 2,
+"listed": 6,
+"matched": 4
+},
+{
+"at": "2026-12-06T16:40:44+00:00",
+"companies": 3,
+"ok": 2,
+"listed": 6,
+"matched": 4
+},
+{
+"at": "2026-12-06T16:40:44+00:00",
+"companies": 3,
+"ok": 2,
+"listed": 7,
+"matched": 5
+},
+{
+"at": "2026-12-06T16:40:44+00:00",
+"companies": 3,
+"ok": 2,
+"listed": 8,
+"matched": 6
+},
+{
+"at": "2026-12-06T17:01:38+00:00",
+"companies": 3,
+"ok": 2,
+"listed": 6,
+"matched": 4
+},
+{
+"at": "2026-12-06T17:01:38+00:00",
+"companies": 3,
+"ok": 2,
+"listed": 6,
+"matched": 4
+},
+{
+"at": "2026-12-06T17:01:38+00:00",
+"companies": 3,
+"ok": 2,
+"listed": 7,
+"matched": 5
+},
+{
+"at": "2026-12-06T17:01:38+00:00",
+"companies": 3,
+"ok": 2,
+"listed": 8,
+"matched": 6
+}
+]
+}
