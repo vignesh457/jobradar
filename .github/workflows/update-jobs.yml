@@ -1,9 +1,23 @@
 name: Update jobs
 
+# Two automatic timers start this workflow:
+#   1. an outside timer (cron-job.org) every hour from 6:23 AM to 10:23 PM IST - the main one, because GitHub's own timer
+#      often skips runs on new repos. It sends inputs: {"timer": "true"}.
+#   2. GitHub's own schedule below - a backup for when the outside timer misses.
+# Automatic runs are skipped when the jobs were updated less than MIN_GAP minutes ago, so the two
+# timers can never hit the careers sites twice in a short time. Clicking "Run workflow" by hand
+# (with the box left unticked) always runs.
+
 on:
   schedule:
-    - cron: "23 * * * *"   # every 1 hours (UTC); GitHub may start it a few minutes late
-  workflow_dispatch: {}
+    - cron: "23 1-17 * * *"  # backup, in UTC: 6:53 AM to 10:53 PM IST, hourly (outside timer runs at :23 IST)
+                             # nothing runs at night; the 6 AM run picks up everything posted overnight
+  workflow_dispatch:
+    inputs:
+      timer:
+        description: "Leave unticked. Only the outside timer sets this (it skips the run if jobs were updated in the last 45 min)."
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -13,7 +27,44 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.gap.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Skip if the jobs were updated less than 45 minutes ago
+        id: gap
+        env:
+          EVENT: ${{ github.event_name }}
+          TIMER: ${{ github.event.inputs.timer }}
+          MIN_GAP: "45"
+        run: |
+          python3 - <<'EOF'
+          import json, os, datetime as dt
+          auto = os.environ.get("EVENT") == "schedule" or os.environ.get("TIMER") == "true"
+          run, why = True, "started by hand, so it always runs"
+          if auto:
+              try:
+                  last = json.load(open("docs/data/status.json", encoding="utf-8"))["generated_at"]
+                  age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(last)).total_seconds() / 60
+                  gap = float(os.environ.get("MIN_GAP", "45"))
+                  run = age >= gap
+                  why = f"last update started {age:.0f} min ago (minimum gap {gap:.0f} min)"
+              except Exception as e:
+                  why = f"could not read the last update time ({e}), so running to be safe"
+          msg = ("Running: " if run else "Skipped, jobs are already fresh: ") + why
+          print(msg)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("run=" + ("true" if run else "false") + "\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              f.write(msg + "\n")
+          EOF
+
   update:
+    needs: check
+    if: needs.check.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 75
     steps:
