@@ -2,7 +2,7 @@ name: Update jobs
 
 on:
   schedule:
-    - cron: "17 */3 * * *"   # every 3 hours (UTC); GitHub may start it a few minutes late
+    - cron: "23 * * * *"   # every 1 hours (UTC); GitHub may start it a few minutes late
   workflow_dispatch: {}
 
 permissions:
