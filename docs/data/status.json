@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-08T08:53:39+00:00",
+"generated_at": "2026-12-08T09:53:49+00:00",
 "companies": [
 {
 "name": "HighRadius",
@@ -12,12 +12,12 @@
 "matched": 16,
 "secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "bdd0be6b11",
 "src": "{\"type\": \"greenhouse\", \"token\": \"highradius\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Tekion Corp",
@@ -28,14 +28,14 @@
 "ok": true,
 "listed": 81,
 "matched": 34,
-"secs": 0.2,
+"secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "b8b401ec6a",
 "src": "{\"type\": \"ashby\", \"name\": \"tekion\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Deepen AI",
@@ -46,14 +46,14 @@
 "ok": true,
 "listed": 1,
 "matched": 0,
-"secs": 5.2,
+"secs": 3.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "6b8639d3e8",
 "src": "{\"type\": \"api\", \"url\": \"https://www.deepen.ai/api/careers\", \"method\": \"GET\", \"items_path\": [\"items\"], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"location\": \"location\", \"posted\": \"publishedAt\", \"desc\": \"description\"}, \"page_url\": \"https://www.deepen.ai/careers#roles\", \"url_template\": \"https://www.deepen.ai/careers/{id}\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Rupeek",
@@ -78,14 +78,14 @@
 "ok": true,
 "listed": 16,
 "matched": 3,
-"secs": 0.6,
+"secs": 0.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8bae481164",
 "src": "{\"type\": \"lever\", \"slug\": \"mindtickle\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Electronic Arts (EA)",
@@ -96,14 +96,14 @@
 "ok": true,
 "listed": 120,
 "matched": 0,
-"secs": 11.5,
+"secs": 12.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "18dfa9ae60",
 "src": "{\"type\": \"avature\", \"base\": \"https://jobs.ea.com/en_US/careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "smallcase",
@@ -133,16 +133,16 @@
 "careers_url": "https://mindbodyonline.com/careers",
 "note": null,
 "ok": true,
-"listed": 18,
+"listed": 17,
 "matched": 1,
-"secs": 0.1,
+"secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4d56094902",
 "src": "{\"type\": \"ashby\", \"name\": \"mindbody\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Goldcast",
@@ -160,14 +160,14 @@
 "ok": true,
 "listed": 5,
 "matched": 0,
-"secs": 5.5,
+"secs": 6.4,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "0fb41c2155",
 "src": "{\"type\": \"dom\", \"url\": \"https://careers.inkle.ai/#jobs\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Emergent",
@@ -180,12 +180,12 @@
 "matched": 9,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d13df8fdd3",
 "src": "{\"type\": \"greenhouse\", \"token\": \"emergentlabsinc\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Bosch",
@@ -194,16 +194,16 @@
 "careers_url": "https://bosch.com/careers",
 "note": null,
 "ok": true,
-"listed": 678,
+"listed": 677,
 "matched": 156,
-"secs": 1.9,
+"secs": 2.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "7dce6ab008",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"BoschGroup\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Mobile Premier League (MPL)",
@@ -228,14 +228,14 @@
 "ok": true,
 "listed": 37,
 "matched": 16,
-"secs": 0.3,
+"secs": 0.9,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8300a436c9",
 "src": "{\"type\": \"api\", \"url\": \"https://careers.kula.ai/api/internal/ats_job_posts?accountName=cashfree&page=1&type=ats_job_post.index&items=99\", \"method\": \"GET\", \"items_path\": [\"data\"], \"fields\": {\"title\": \"title\", \"id\": \"id\"}, \"page_url\": \"https://www.cashfree.com/careers/#open-positions\", \"assume_india\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Quickads",
@@ -267,14 +267,14 @@
 "ok": true,
 "listed": 21,
 "matched": 0,
-"secs": 0.3,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "7ffc8975ae",
 "src": "{\"type\": \"greenhouse\", \"token\": \"tripadvisor\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Fynd",
@@ -285,14 +285,14 @@
 "ok": true,
 "listed": 62,
 "matched": 19,
-"secs": 0.9,
+"secs": 0.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "a8ddc775c9",
 "src": "{\"type\": \"api\", \"url\": \"https://hiring.fynd.com/api/public/careers/gofynd/jobs\", \"method\": \"GET\", \"items_path\": [\"jobs\"], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"location\": \"location\", \"posted\": \"publishedAt\"}, \"headers\": {}, \"page_url\": \"https://www.fynd.com/careers#open-positions\", \"url_template\": \"https://hiring.fynd.com/careers/gofynd/jobs/{id}\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Teradata",
@@ -303,9 +303,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 0.2,
+"secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "fb285ad39d",
 "src": "{\"type\": \"api\", \"url\": \"https://careers.teradata.com/graphql\", \"method\": \"POST\", \"items_path\": [\"data\", \"searchJobs\", \"results\", \"nodes\"], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"posted\": \"postedOn\", \"desc\": \"descriptionHTML\"}, \"headers\": {\"accept\": \"*/*\", \"content-type\": \"application/json\"}, \"page_url\": \"https://careers.teradata.com/jobs\", \"body\": \"{\\\"operationName\\\": \\\"searchJobs\\\", \\\"variable",
 "health": "watch",
@@ -321,14 +321,14 @@
 "ok": true,
 "listed": 8,
 "matched": 0,
-"secs": 6.4,
+"secs": 11.1,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "a83b87ec6f",
 "src": "{\"type\": \"darwinbox\", \"host\": \"delhivery.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Zapier",
@@ -339,14 +339,14 @@
 "ok": true,
 "listed": 6,
 "matched": 1,
-"secs": 0.1,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8f6e297943",
 "src": "{\"type\": \"ashby\", \"name\": \"zapier\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "LeadSquared",
@@ -357,14 +357,14 @@
 "ok": true,
 "listed": 20,
 "matched": 4,
-"secs": 26.0,
+"secs": 27.5,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "c1299ec948",
 "src": "{\"type\": \"darwinbox\", \"host\": \"leadsquaredhrms.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "StockX",
@@ -375,14 +375,14 @@
 "ok": true,
 "listed": 18,
 "matched": 2,
-"secs": 0.4,
+"secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d7865395c9",
 "src": "{\"type\": \"greenhouse\", \"token\": \"stockx\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "TrueFoundry",
@@ -393,14 +393,14 @@
 "ok": true,
 "listed": 22,
 "matched": 5,
-"secs": 0.4,
+"secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "529d5a5b07",
 "src": "{\"type\": \"greenhouse\", \"token\": \"truefoundry\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "District",
@@ -423,16 +423,16 @@
 "careers_url": "https://commerceiq.ai/careers",
 "note": null,
 "ok": true,
-"listed": 15,
+"listed": 16,
 "matched": 4,
-"secs": 0.4,
+"secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d604aa6684",
 "src": "{\"type\": \"greenhouse\", \"token\": \"commerceiq\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Observe.AI",
@@ -445,12 +445,12 @@
 "matched": 1,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "cbfdba16db",
 "src": "{\"type\": \"greenhouse\", \"token\": \"observeai\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "DAZN India",
@@ -461,14 +461,14 @@
 "ok": true,
 "listed": 53,
 "matched": 2,
-"secs": 1.1,
+"secs": 1.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "378ef6f227",
 "src": "{\"type\": \"api\", \"url\": \"https://careers.dazn.com/postings.json\", \"method\": \"GET\", \"items_path\": [\"data\"], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"url\": \"url\", \"location\": \"location\", \"desc\": \"description\"}, \"headers\": {\"accept\": \"application/json, text/javascript, */*; q=0.01\", \"x-requested-with\": \"XMLHttpRequest\"}, \"page_url\": \"https://careers.dazn.com/all-jobs\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Unisys",
@@ -479,14 +479,14 @@
 "ok": true,
 "listed": 76,
 "matched": 21,
-"secs": 67.8,
+"secs": 72.4,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4fd6a2f8f8",
 "src": "{\"type\": \"workday\", \"host\": \"unisys.wd5.myworkdayjobs.com\", \"tenant\": \"unisys\", \"site\": \"External\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Fanatics",
@@ -499,12 +499,12 @@
 "matched": 4,
 "secs": 0.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "dde2885b75",
 "src": "{\"type\": \"greenhouse\", \"token\": \"fanaticscommerce\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Delta Air Lines",
@@ -515,14 +515,14 @@
 "ok": true,
 "listed": 30,
 "matched": 0,
-"secs": 14.6,
+"secs": 14.2,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "5a955fe6a0",
 "src": "{\"type\": \"dom\", \"url\": \"https://delta.avature.net/en_US/careers/SearchJobs\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Octave",
@@ -538,16 +538,16 @@
 "careers_url": "https://zelis.com/careers",
 "note": null,
 "ok": true,
-"listed": 19,
-"matched": 8,
-"secs": 0.4,
+"listed": 20,
+"matched": 9,
+"secs": 0.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "c5e57c91cf",
 "src": "{\"type\": \"phenom\", \"host\": \"careers.zelis.com\", \"refnum\": \"ZOBZDHUS\", \"locale\": \"en_in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "ShopDeck",
@@ -567,7 +567,7 @@
 "matched": 0,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "99d2f05b23",
 "src": "{\"type\": \"ashby\", \"name\": \"nanonets\"}",
 "health": "watch",
@@ -590,14 +590,14 @@
 "ok": true,
 "listed": 53,
 "matched": 27,
-"secs": 14.8,
+"secs": 17.2,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "840e5ca17d",
 "src": "{\"type\": \"dom\", \"url\": \"https://careers.wissen.com/jobs/Careers\", \"assume_india\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Kulu",
@@ -617,12 +617,12 @@
 "matched": 4,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "e9da7a299f",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"ixigo\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "PW (PhysicsWallah)",
@@ -654,9 +654,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 28.0,
+"secs": 28.8,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "286f214e45",
 "src": "{\"type\": \"dom\", \"url\": \"https://flipkart.turbohire.co/careerpage/4d757ba0-3d57-448a-b82c-238ed87ac90f\", \"assume_india\": true}",
 "health": "watch",
@@ -672,14 +672,14 @@
 "ok": true,
 "listed": 9,
 "matched": 2,
-"secs": 0.8,
+"secs": 0.9,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "614b8d9c5c",
 "src": "{\"type\": \"workday\", \"host\": \"alteryx.wd108.myworkdayjobs.com\", \"tenant\": \"alteryx\", \"site\": \"AlteryxCareers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "GE Vernova",
@@ -688,7 +688,7 @@
 "careers_url": "https://gevernova.com/careers",
 "note": null,
 "ok": false,
-"error": "Blocked: HTTP 429 from https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs",
+"error": "TaskTimeout: took longer than 300s",
 "last_ok": "2026-12-07T00:12:56+00:00",
 "src": "{\"type\": \"workday\", \"host\": \"gevernova.wd5.myworkdayjobs.com\", \"tenant\": \"gevernova\", \"site\": \"Vernova_ExternalSite\"}",
 "health": "failing",
@@ -706,12 +706,12 @@
 "matched": 3,
 "secs": 0.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "0df9cb48b2",
 "src": "{\"type\": \"ashby\", \"name\": \"parspec\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Ciena",
@@ -722,14 +722,14 @@
 "ok": true,
 "listed": 11,
 "matched": 3,
-"secs": 29.2,
+"secs": 30.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "5d524b33f6",
 "src": "{\"type\": \"workday\", \"host\": \"ciena.wd5.myworkdayjobs.com\", \"tenant\": \"ciena\", \"site\": \"Careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Indeed",
@@ -745,16 +745,16 @@
 "careers_url": "https://oracle.com/careers",
 "note": null,
 "ok": true,
-"listed": 499,
-"matched": 282,
-"secs": 17.6,
+"listed": 495,
+"matched": 281,
+"secs": 15.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "78daa5ace8",
 "src": "{\"type\": \"oracle_hcm\", \"host\": \"eeho.fa.us2.oraclecloud.com\", \"site\": \"CX_45001\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "JobTwine",
@@ -779,14 +779,14 @@
 "ok": true,
 "listed": 25,
 "matched": 13,
-"secs": 0.7,
+"secs": 0.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "33b93249f6",
 "src": "{\"type\": \"eightfold\", \"host\": \"paypal.eightfold.ai\", \"domain\": \"paypal.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Turvo",
@@ -797,14 +797,14 @@
 "ok": true,
 "listed": 6,
 "matched": 4,
-"secs": 0.4,
+"secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "ce694f51f8",
 "src": "{\"type\": \"lever\", \"slug\": \"turvo\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Birla Pivot",
@@ -829,9 +829,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 14.6,
+"secs": 15.4,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "2d873e79cb",
 "src": "{\"type\": \"dom\", \"url\": \"https://www.omnissa.com/careers/jobs/?location=india\", \"assume_india\": true}",
 "health": "watch",
@@ -870,7 +870,7 @@
 "matched": 0,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "aec0fc4a08",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"finmo\"}",
 "health": "watch",
@@ -909,12 +909,12 @@
 "matched": 0,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "ebc721e883",
 "src": "{\"type\": \"greenhouse\", \"token\": \"narvar\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Kissht",
@@ -932,14 +932,14 @@
 "ok": true,
 "listed": 10,
 "matched": 0,
-"secs": 14.4,
+"secs": 14.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "7a46916ad9",
 "src": "{\"type\": \"workday\", \"host\": \"goto.wd5.myworkdayjobs.com\", \"tenant\": \"goto\", \"site\": \"gotocareers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Cloudera",
@@ -950,14 +950,14 @@
 "ok": true,
 "listed": 3,
 "matched": 1,
-"secs": 33.0,
+"secs": 29.7,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "224f547ccb",
 "src": "{\"type\": \"workday\", \"host\": \"cloudera.wd5.myworkdayjobs.com\", \"tenant\": \"cloudera\", \"site\": \"External_Career\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Traya",
@@ -975,14 +975,14 @@
 "ok": true,
 "listed": 6,
 "matched": 1,
-"secs": 33.8,
+"secs": 31.6,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "38f3efebd7",
 "src": "{\"type\": \"workday\", \"host\": \"warnerbros.wd5.myworkdayjobs.com\", \"tenant\": \"warnerbros\", \"site\": \"global\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Notion",
@@ -995,12 +995,12 @@
 "matched": 1,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "aa363ada84",
 "src": "{\"type\": \"ashby\", \"name\": \"notion\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Teachmint",
@@ -1011,14 +1011,14 @@
 "ok": true,
 "listed": 40,
 "matched": 0,
-"secs": 1.3,
+"secs": 1.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "3de9350f27",
 "src": "{\"type\": \"api\", \"url\": \"https://teachmint.keka.com/careers/api/embedjobs/default/active/a2d014c9-834b-4fa1-a3e5-d2a66769d64d\", \"method\": \"GET\", \"items_path\": [], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"desc\": \"description\"}, \"page_url\": \"https://teachmint.keka.com/careers\", \"url_template\": \"https://teachmint.keka.com/careers/jobdetails/{id}\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "JioHotstar",
@@ -1027,16 +1027,16 @@
 "careers_url": "https://www.jiostar.com/careers",
 "note": null,
 "ok": true,
-"listed": 198,
+"listed": 200,
 "matched": 89,
-"secs": 6.4,
+"secs": 5.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "42c2ae7dc2",
 "src": "{\"type\": \"workday\", \"host\": \"jiostar.wd102.myworkdayjobs.com\", \"tenant\": \"jiostar\", \"site\": \"JioStar\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Sapiens",
@@ -1047,14 +1047,14 @@
 "ok": true,
 "listed": 122,
 "matched": 13,
-"secs": 15.8,
+"secs": 20.2,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "24793368d3",
 "src": "{\"type\": \"hibob\", \"slug\": \"sapiens\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Altimetrik",
@@ -1065,14 +1065,14 @@
 "ok": true,
 "listed": 174,
 "matched": 143,
-"secs": 36.4,
+"secs": 37.6,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "ca352c0753",
 "src": "{\"type\": \"dom\", \"url\": \"https://altimetrik.ripplehire.com/candidate/?token=SWCslMw2ct8eSm7LyqVb&source=CAREERSITE#list\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Druva",
@@ -1085,12 +1085,12 @@
 "matched": 1,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "be93dfa124",
 "src": "{\"type\": \"greenhouse\", \"token\": \"druva\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Okta",
@@ -1099,16 +1099,16 @@
 "careers_url": "https://okta.com/careers",
 "note": null,
 "ok": true,
-"listed": 348,
-"matched": 61,
-"secs": 0.4,
+"listed": 349,
+"matched": 62,
+"secs": 0.5,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "20d631ceae",
 "src": "{\"type\": \"greenhouse\", \"token\": \"okta\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Fluxon",
@@ -1119,14 +1119,14 @@
 "ok": true,
 "listed": 11,
 "matched": 0,
-"secs": 0.0,
+"secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "6b3ede4353",
 "src": "{\"type\": \"greenhouse\", \"token\": \"fluxon\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Wint Wealth",
@@ -1142,16 +1142,16 @@
 "careers_url": "https://careers.nttdata.com/global/en",
 "note": null,
 "ok": true,
-"listed": 770,
-"matched": 130,
-"secs": 6.7,
+"listed": 775,
+"matched": 129,
+"secs": 7.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "14649ef399",
 "src": "{\"type\": \"phenom\", \"host\": \"careers.nttdata.com\", \"locale\": \"en_global\", \"url_prefix\": \"/global/en\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Pixis",
@@ -1167,16 +1167,16 @@
 "careers_url": "https://jazzx.ai/careers",
 "note": null,
 "ok": true,
-"listed": 20,
+"listed": 21,
 "matched": 5,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4e09d9e7a8",
 "src": "{\"type\": \"greenhouse\", \"token\": \"jazzx-ai\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Porter",
@@ -1184,13 +1184,9 @@
 "hyderabad_office": false,
 "careers_url": "https://porter.darwinbox.in/ms/candidatev2/main/careers/allJobs",
 "note": null,
-"ok": true,
-"listed": 71,
-"matched": 1,
-"secs": 145.9,
-"via": "browser",
+"ok": false,
+"error": "Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:",
 "last_ok": "2026-12-08T08:53:39+00:00",
-"sig": "6bffb6e453",
 "src": "{\"type\": \"darwinbox\", \"host\": \"porter.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
@@ -1203,16 +1199,16 @@
 "careers_url": "https://ibm.com/careers",
 "note": null,
 "ok": true,
-"listed": 3010,
-"matched": 1139,
-"secs": 23.6,
+"listed": 2833,
+"matched": 1074,
+"secs": 24.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "b34c3e0c48",
 "src": "{\"type\": \"ibm\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Locus",
@@ -1223,14 +1219,14 @@
 "ok": true,
 "listed": 14,
 "matched": 5,
-"secs": 33.2,
+"secs": 49.3,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "7bbc6b43f0",
 "src": "{\"type\": \"darwinbox\", \"host\": \"locus.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Trimble Inc.",
@@ -1241,14 +1237,14 @@
 "ok": true,
 "listed": 7,
 "matched": 4,
-"secs": 34.3,
+"secs": 30.3,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "fe666298d5",
 "src": "{\"type\": \"workday\", \"host\": \"trimble.wd1.myworkdayjobs.com\", \"tenant\": \"trimble\", \"site\": \"TrimbleCareers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Snabbit",
@@ -1280,14 +1276,14 @@
 "ok": true,
 "listed": 79,
 "matched": 34,
-"secs": 11.5,
+"secs": 14.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "f8a3fed91c",
 "src": "{\"type\": \"api\", \"url\": \"https://www.greyorange.com/wp-admin/admin-ajax.php\", \"method\": \"POST\", \"items_path\": [\"data\", \"jobs\"], \"fields\": {\"title\": \"jobTitle\", \"id\": \"id\", \"url\": \"jobUrl\", \"location\": \"location\"}, \"headers\": {\"x-newrelic-id\": \"VwEDVFNVARABUVZaBQAFVVYG\", \"x-requested-with\": \"XMLHttpRequest\", \"accept\": \"*/*\", \"content-type\": \"application/x-www-form-urlencoded; charset=UTF-8\"}, \"page_",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "ShyftLabs",
@@ -1298,14 +1294,14 @@
 "ok": true,
 "listed": 23,
 "matched": 6,
-"secs": 1.0,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "e97e349a4f",
 "src": "{\"type\": \"lever\", \"slug\": \"shyftlabs\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Zenduty",
@@ -1323,14 +1319,14 @@
 "ok": true,
 "listed": 23,
 "matched": 8,
-"secs": 51.0,
+"secs": 44.9,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "2b23fe51c3",
 "src": "{\"type\": \"workday\", \"host\": \"modmed.wd501.myworkdayjobs.com\", \"tenant\": \"modmed\", \"site\": \"ModMed12\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Hitachi Solutions India Pvt Ltd",
@@ -1343,12 +1339,12 @@
 "matched": 8,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "c527e72968",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"hitachisolutions\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Flipkart",
@@ -1359,9 +1355,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 32.7,
+"secs": 31.3,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "286f214e45",
 "src": "{\"type\": \"dom\", \"url\": \"https://flipkart.turbohire.co/careerpage/4d757ba0-3d57-448a-b82c-238ed87ac90f\", \"assume_india\": true}",
 "health": "watch",
@@ -1377,14 +1373,14 @@
 "ok": true,
 "listed": 14,
 "matched": 2,
-"secs": 32.9,
+"secs": 35.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "b4db5d7b7f",
 "src": "{\"type\": \"workday\", \"host\": \"sprinklr.wd1.myworkdayjobs.com\", \"tenant\": \"sprinklr\", \"site\": \"careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Recykal.com",
@@ -1402,14 +1398,14 @@
 "ok": true,
 "listed": 18,
 "matched": 3,
-"secs": 0.9,
+"secs": 1.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "33bc53c197",
 "src": "{\"type\": \"api\", \"url\": \"https://signzy.keka.com/careers/api/embedjobs/default/active/54e30b3d-e138-4862-8055-8b2ce8c31009\", \"method\": \"GET\", \"items_path\": [], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"location\": \"jobLocations\", \"desc\": \"description\", \"exp_text\": \"experience\"}, \"headers\": {\"accept\": \"*/*\"}, \"page_url\": \"https://signzy.keka.com/careers\", \"url_template\": \"https://signzy.keka.com/care",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Invesco Ltd.",
@@ -1418,16 +1414,16 @@
 "careers_url": "https://invesco.com/careers",
 "note": null,
 "ok": true,
-"listed": 42,
+"listed": 43,
 "matched": 4,
-"secs": 69.5,
+"secs": 57.9,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "6e0823d18c",
 "src": "{\"type\": \"workday\", \"host\": \"invesco.wd1.myworkdayjobs.com\", \"tenant\": \"invesco\", \"site\": \"IVZ\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "NxtWave",
@@ -1438,9 +1434,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 0.2,
+"secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4c6d4fa7cf",
 "src": "{\"type\": \"html_list\", \"url\": \"https://nxtwave.freshteam.com/jobs\", \"link\": \"freshteam\\\\.com/jobs/[^/?#]+/[^/?#]+\", \"max_pages\": 1, \"assume_india\": true}",
 "health": "watch",
@@ -1454,16 +1450,16 @@
 "careers_url": "name guess",
 "note": null,
 "ok": true,
-"listed": 10,
+"listed": 9,
 "matched": 1,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4448369c31",
 "src": "{\"type\": \"greenhouse\", \"token\": \"sureify\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Blue Yonder",
@@ -1474,14 +1470,14 @@
 "ok": true,
 "listed": 91,
 "matched": 49,
-"secs": 126.7,
+"secs": 114.9,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "678b15ad95",
 "src": "{\"type\": \"workday\", \"host\": \"jda.wd5.myworkdayjobs.com\", \"tenant\": \"jda\", \"site\": \"JDA_Careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Zuddl",
@@ -1492,14 +1488,14 @@
 "ok": true,
 "listed": 12,
 "matched": 2,
-"secs": 33.2,
+"secs": 28.6,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "28a8302e38",
 "src": "{\"type\": \"dom\", \"url\": \"https://www.zuddl.com/culture#job-listing\", \"assume_india\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Obvitree",
@@ -1517,14 +1513,14 @@
 "ok": true,
 "listed": 87,
 "matched": 4,
-"secs": 0.2,
+"secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "74c48c87ee",
 "src": "{\"type\": \"greenhouse\", \"token\": \"tide\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Wise",
@@ -1533,16 +1529,16 @@
 "careers_url": "https://wise.com/careers",
 "note": null,
 "ok": true,
-"listed": 32,
+"listed": 31,
 "matched": 3,
-"secs": 0.2,
+"secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d5abb3c444",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"Wise\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Moody's Corporation",
@@ -1551,16 +1547,16 @@
 "careers_url": "https://moodys.com/careers",
 "note": null,
 "ok": true,
-"listed": 327,
+"listed": 326,
 "matched": 17,
-"secs": 84.2,
+"secs": 108.2,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "b207b5b35a",
 "src": "{\"type\": \"talentbrew\", \"base\": \"https://careers.moodys.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Uniphore",
@@ -1568,13 +1564,17 @@
 "hyderabad_office": false,
 "careers_url": "https://www.uniphore.com/careers/",
 "note": null,
-"ok": false,
-"error": "Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:",
-"last_ok": "2026-12-08T07:53:41+00:00",
+"ok": true,
+"listed": 7,
+"matched": 6,
+"secs": 0.8,
+"via": "http",
+"last_ok": "2026-12-08T09:53:49+00:00",
+"sig": "6f07336245",
 "src": "{\"type\": \"workday\", \"host\": \"uniphore.wd503.myworkdayjobs.com\", \"tenant\": \"uniphore\", \"site\": \"Uniphore\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T07:53:41+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "HashedIn by Deloitte",
@@ -1585,9 +1585,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 18.1,
+"secs": 21.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "191ebc85ed",
 "src": "{\"type\": \"dom\", \"url\": \"https://hashedin.com/careers\"}",
 "health": "watch",
@@ -1608,16 +1608,16 @@
 "careers_url": "https://innovaccer.com/careers/jobs",
 "note": null,
 "ok": true,
-"listed": 93,
+"listed": 95,
 "matched": 0,
-"secs": 46.6,
+"secs": 42.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d8bb4aac86",
 "src": "{\"type\": \"dom\", \"url\": \"https://innovaccer.com/careers/jobs\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Synopsys Inc",
@@ -1628,14 +1628,14 @@
 "ok": true,
 "listed": 795,
 "matched": 47,
-"secs": 5.0,
+"secs": 8.8,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d8db78faee",
 "src": "{\"type\": \"talentbrew\", \"base\": \"https://careers.synopsys.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "ShipBob",
@@ -1648,12 +1648,12 @@
 "matched": 0,
 "secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "b4731977c6",
 "src": "{\"type\": \"greenhouse\", \"token\": \"shipbobinc\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Draup",
@@ -1671,14 +1671,14 @@
 "ok": true,
 "listed": 6,
 "matched": 2,
-"secs": 1.2,
+"secs": 1.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "3e01431377",
 "src": "{\"type\": \"api\", \"url\": \"https://cms.pragmatyc.com/api/job-post-forms?filters[reqclosed][$eq]=false&sort=publishedAt:desc&populate=*\", \"method\": \"GET\", \"items_path\": [\"data\"], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"location\": \"location\", \"posted\": \"publishedAt\"}, \"headers\": {\"accept\": \"*/*\"}, \"page_url\": \"https://pragmatyc.com/careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "ZoomInfo",
@@ -1689,14 +1689,14 @@
 "ok": true,
 "listed": 90,
 "matched": 4,
-"secs": 0.1,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "bf9209b03e",
 "src": "{\"type\": \"greenhouse\", \"token\": \"zoominfo\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Ericsson",
@@ -1705,16 +1705,16 @@
 "careers_url": "https://ericsson.com/careers",
 "note": null,
 "ok": true,
-"listed": 95,
-"matched": 35,
-"secs": 170.4,
+"listed": 96,
+"matched": 36,
+"secs": 214.2,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "09d2b1b209",
 "src": "{\"type\": \"eightfold\", \"host\": \"jobs.ericsson.com\", \"domain\": \"ericsson.com\", \"browser\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "InMobi Advertising",
@@ -1727,12 +1727,12 @@
 "matched": 10,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "9e1c13ed5f",
 "src": "{\"type\": \"greenhouse\", \"token\": \"inmobi\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Saviynt",
@@ -1743,14 +1743,14 @@
 "ok": true,
 "listed": 64,
 "matched": 4,
-"secs": 0.7,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "5d5a483f3d",
 "src": "{\"type\": \"lever\", \"slug\": \"saviynt\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Liberis",
@@ -1763,12 +1763,12 @@
 "matched": 0,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "120b28e5ac",
 "src": "{\"type\": \"greenhouse\", \"token\": \"liberis\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "RECRIVIO",
@@ -1779,14 +1779,14 @@
 "ok": true,
 "listed": 10,
 "matched": 0,
-"secs": 2.3,
+"secs": 2.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "5ea8ec94f2",
 "src": "{\"type\": \"api\", \"url\": \"https://app.recrihire.com/api/careers/jobs\", \"method\": \"GET\", \"items_path\": [\"jobs\"], \"fields\": {\"title\": \"title\", \"id\": \"slug\", \"url\": \"url\", \"location\": \"location\", \"desc\": \"description\", \"exp_text\": \"experience\"}, \"headers\": {}, \"page_url\": \"https://www.recrivio.com/careers/open-roles\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "PriceLabs",
@@ -1799,12 +1799,12 @@
 "matched": 2,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d43f104365",
 "src": "{\"type\": \"workable\", \"slug\": \"pricelabs\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "udaan.com",
@@ -1812,13 +1812,9 @@
 "hyderabad_office": false,
 "careers_url": "https://udaan.darwinbox.in/ms/candidatev2/main/careers/allJobs",
 "note": null,
-"ok": true,
-"listed": 21,
-"matched": 2,
-"secs": 77.4,
-"via": "browser",
+"ok": false,
+"error": "Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:",
 "last_ok": "2026-12-08T08:53:39+00:00",
-"sig": "3bcad6d27e",
 "src": "{\"type\": \"darwinbox\", \"host\": \"udaan.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
@@ -1838,16 +1834,16 @@
 "careers_url": "https://progress.com/careers",
 "note": null,
 "ok": true,
-"listed": 23,
+"listed": 22,
 "matched": 3,
-"secs": 0.3,
+"secs": 0.7,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "9357c0b3c8",
 "src": "{\"type\": \"html_list\", \"url\": \"https://jobs.jobvite.com/progress/search?p={page}\", \"start\": 0, \"link\": \"/progress/job/\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Gameberry Labs",
@@ -1860,12 +1856,12 @@
 "matched": 0,
 "secs": 1.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "63e9320c3e",
 "src": "{\"type\": \"api\", \"url\": \"https://gameberry.keka.com/careers/api/embedjobs/default/active/c69cfb2f-b876-4b10-bba3-a2f6411cd7f5\", \"method\": \"GET\", \"items_path\": [], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"location\": \"jobLocations\", \"desc\": \"description\", \"exp_text\": \"experience\"}, \"headers\": {\"accept\": \"*/*\"}, \"page_url\": \"https://gameberry.keka.com/careers\", \"url_template\": \"https://gameberry.keka",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Delta Exchange",
@@ -1876,14 +1872,14 @@
 "ok": true,
 "listed": 6,
 "matched": 1,
-"secs": 16.8,
+"secs": 17.5,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "299bf8550d",
 "src": "{\"type\": \"dom\", \"url\": \"https://careers.delta.exchange/\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Sumo Logic",
@@ -1896,12 +1892,12 @@
 "matched": 4,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "1a9b582b27",
 "src": "{\"type\": \"greenhouse\", \"token\": \"sumologic\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Rapido",
@@ -1912,9 +1908,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 22.6,
+"secs": 19.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "3845ab0ebd",
 "src": "{\"type\": \"darwinbox\", \"host\": \"rapido.darwinbox.in\"}",
 "health": "watch",
@@ -1930,14 +1926,14 @@
 "ok": true,
 "listed": 47,
 "matched": 18,
-"secs": 1.9,
+"secs": 2.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "82d70fa35f",
 "src": "{\"type\": \"oracle_hcm\", \"host\": \"hccz.fa.em3.oraclecloud.com\", \"site\": \"CX_2\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Sutherland",
@@ -1950,12 +1946,12 @@
 "matched": 7,
 "secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "3fac1fd998",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"sutherland\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Clario",
@@ -1977,13 +1973,9 @@
 "hyderabad_office": false,
 "careers_url": "https://shell.wd3.myworkdayjobs.com/shellcareers",
 "note": null,
-"ok": true,
-"listed": 13,
-"matched": 2,
-"secs": 42.9,
-"via": "browser",
+"ok": false,
+"error": "Blocked: HTTP 429 from https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/shellcareers/jobs",
 "last_ok": "2026-12-08T08:53:39+00:00",
-"sig": "4a9a2f66a0",
 "src": "{\"type\": \"workday\", \"host\": \"shell.wd3.myworkdayjobs.com\", \"tenant\": \"shell\", \"site\": \"shellcareers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
@@ -2000,12 +1992,12 @@
 "matched": 9,
 "secs": 1.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "2166874188",
 "src": "{\"type\": \"api\", \"url\": \"https://impactanalytics.keka.com/careers/api/embedjobs/default/active/e4db400e-3d3b-41de-9f1e-647fc202838b\", \"method\": \"GET\", \"items_path\": [], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"location\": \"jobLocations\", \"desc\": \"description\", \"exp_text\": \"experience\"}, \"headers\": {}, \"page_url\": \"https://impactanalytics.keka.com/careers\", \"url_template\": \"https://impactanalytics.k",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Pixxel",
@@ -2016,14 +2008,14 @@
 "ok": true,
 "listed": 25,
 "matched": 1,
-"secs": 71.4,
+"secs": 69.1,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "6a470359ff",
 "src": "{\"type\": \"darwinbox\", \"host\": \"pixxel.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Clazar",
@@ -2039,16 +2031,16 @@
 "careers_url": "https://www.phonepe.com/careers/job-openings/",
 "note": null,
 "ok": true,
-"listed": 176,
-"matched": 44,
-"secs": 1.8,
+"listed": 177,
+"matched": 46,
+"secs": 3.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "656220c12c",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"PHONEPELIMITED\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "DigiCert",
@@ -2061,12 +2053,12 @@
 "matched": 6,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "7627ceb5b2",
 "src": "{\"type\": \"greenhouse\", \"token\": \"digicert\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Abacus.AI",
@@ -2079,12 +2071,12 @@
 "matched": 1,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "cae6a9d349",
 "src": "{\"type\": \"greenhouse\", \"token\": \"abacus\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Mitti Labs",
@@ -2102,14 +2094,14 @@
 "ok": true,
 "listed": 10,
 "matched": 0,
-"secs": 15.9,
+"secs": 20.1,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "1282c96cde",
 "src": "{\"type\": \"dom\", \"url\": \"https://jobs.goodfit.so/jobs/springworks\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Graviton Research Capital LLP",
@@ -2122,12 +2114,12 @@
 "matched": 5,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "58211331fb",
 "src": "{\"type\": \"greenhouse\", \"token\": \"gravitonresearchcapital\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Groupon",
@@ -2140,12 +2132,12 @@
 "matched": 0,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "092d8e39cb",
 "src": "{\"type\": \"greenhouse\", \"token\": \"groupon\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Crunchyroll",
@@ -2156,14 +2148,14 @@
 "ok": true,
 "listed": 77,
 "matched": 3,
-"secs": 0.3,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "08b20141fa",
 "src": "{\"type\": \"greenhouse\", \"token\": \"crunchyroll\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "apna",
@@ -2174,14 +2166,14 @@
 "ok": true,
 "listed": 10,
 "matched": 2,
-"secs": 0.1,
+"secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "b8e10284fc",
 "src": "{\"type\": \"api\", \"url\": \"https://careers.apna.co/api/v3/accounts/apna/jobs\", \"method\": \"POST\", \"items_path\": [\"results\"], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"location\": \"locations\"}, \"headers\": {\"accept\": \"application/json, text/plain, */*\", \"content-type\": \"application/json\"}, \"page_url\": \"https://careers.apna.co/#jobs\", \"body\": \"{\\\"query\\\":\\\"\\\",\\\"department\\\":[],\\\"location\\\":[],\\\"workplace\\",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "LSEG",
@@ -2215,12 +2207,12 @@
 "matched": 0,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "cf9a92f726",
 "src": "{\"type\": \"greenhouse\", \"token\": \"komodohealth\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Beacon.li",
@@ -2252,14 +2244,14 @@
 "ok": true,
 "listed": 3,
 "matched": 0,
-"secs": 22.3,
+"secs": 24.1,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "f8b222c71e",
 "src": "{\"type\": \"darwinbox\", \"host\": \"pinelabs.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Licious",
@@ -2270,14 +2262,14 @@
 "ok": true,
 "listed": 3,
 "matched": 0,
-"secs": 22.9,
+"secs": 31.5,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "cf3a9ab5c1",
 "src": "{\"type\": \"darwinbox\", \"host\": \"licious.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "IndiQube",
@@ -2295,14 +2287,14 @@
 "ok": true,
 "listed": 108,
 "matched": 11,
-"secs": 186.3,
+"secs": 209.6,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "62f819476f",
 "src": "{\"type\": \"darwinbox\", \"host\": \"treebo.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Tanla Platforms Limited",
@@ -2313,9 +2305,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 50.3,
+"secs": 48.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "0facd38c56",
 "src": "{\"type\": \"dom\", \"url\": \"https://www.tanla.com/careers/jobs-listing\", \"assume_india\": true}",
 "health": "watch",
@@ -2331,9 +2323,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 19.1,
+"secs": 20.8,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "33735a084f",
 "src": "{\"type\": \"dom\", \"url\": \"https://www.hilabs.com/careers/all-open-positions?location=india\", \"assume_india\": true}",
 "health": "watch",
@@ -2365,12 +2357,12 @@
 "matched": 3,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "9518754e21",
 "src": "{\"type\": \"greenhouse\", \"token\": \"meltplan\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "The Walt Disney Company",
@@ -2381,14 +2373,14 @@
 "ok": true,
 "listed": 1,
 "matched": 0,
-"secs": 36.0,
+"secs": 38.5,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8dc5697979",
 "src": "{\"type\": \"workday\", \"host\": \"disney.wd5.myworkdayjobs.com\", \"tenant\": \"disney\", \"site\": \"disneycareer\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "T-Mobile",
@@ -2399,14 +2391,14 @@
 "ok": true,
 "listed": 2,
 "matched": 0,
-"secs": 22.6,
+"secs": 19.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "eea83ea480",
 "src": "{\"type\": \"api\", \"url\": \"https://api.paradox.ai/api/v3/widget/slciskbvcazgzobolbpd/w/rules?referrer=https:%2F%2Fcareers.t-mobile.com%2F&widget_page_url=https:%2F%2Fcareers.t-mobile.com%2Fjobs\", \"method\": \"GET\", \"items_path\": [\"widget_targets\"], \"fields\": {\"title\": \"name\"}, \"headers\": {\"accept\": \"application/json, text/plain, */*\"}, \"page_url\": \"https://careers.t-mobile.com/jobs\", \"browser\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Barclays",
@@ -2431,14 +2423,14 @@
 "ok": true,
 "listed": 74,
 "matched": 34,
-"secs": 1.8,
+"secs": 1.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4392f293e7",
 "src": "{\"type\": \"eightfold\", \"host\": \"apply.ukg.com\", \"domain\": \"ukg.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "DoorDash",
@@ -2449,14 +2441,14 @@
 "ok": true,
 "listed": 400,
 "matched": 0,
-"secs": 0.8,
+"secs": 0.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "2f3e52e962",
 "src": "{\"type\": \"greenhouse\", \"token\": \"doordashusa\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Algoquant",
@@ -2476,12 +2468,12 @@
 "matched": 1,
 "secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "955a64622e",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"converzai\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "FinBox",
@@ -2492,14 +2484,14 @@
 "ok": true,
 "listed": 2,
 "matched": 1,
-"secs": 0.8,
+"secs": 0.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "868a028639",
 "src": "{\"type\": \"api\", \"url\": \"https://app.reczee.com/api/v1/requisitions/get-open-requisitions?company_slug=finbox\", \"method\": \"GET\", \"items_path\": [\"data\", \"requisitions\"], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"location\": \"locations\", \"posted\": \"posted_on\", \"desc\": \"job_description\"}, \"headers\": {\"accept\": \"application/json, text/plain, */*\"}, \"page_url\": \"https://www.finbox.in/careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Toast",
@@ -2510,14 +2502,14 @@
 "ok": true,
 "listed": 275,
 "matched": 6,
-"secs": 0.3,
+"secs": 0.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "a01d5c2e76",
 "src": "{\"type\": \"greenhouse\", \"token\": \"toast\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Adyen",
@@ -2526,16 +2518,16 @@
 "careers_url": "https://adyen.com/careers",
 "note": null,
 "ok": true,
-"listed": 246,
+"listed": 245,
 "matched": 0,
-"secs": 0.3,
+"secs": 0.5,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "7fcd43afa1",
 "src": "{\"type\": \"greenhouse\", \"token\": \"adyen\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Runo",
@@ -2560,14 +2552,14 @@
 "ok": true,
 "listed": 25,
 "matched": 7,
-"secs": 1.3,
+"secs": 1.7,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d9442f05ab",
 "src": "{\"type\": \"api\", \"url\": \"https://gokwik.keka.com/careers/api/embedjobs/default/active/19d678f6-8b79-4532-a5f0-d57b593a822e\", \"method\": \"GET\", \"items_path\": [], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"location\": \"jobLocations\", \"desc\": \"description\", \"exp_text\": \"experience\"}, \"headers\": {\"accept\": \"*/*\"}, \"page_url\": \"https://gokwik.keka.com/careers\", \"url_template\": \"https://gokwik.keka.com/care",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Quadeye",
@@ -2610,13 +2602,17 @@
 "hyderabad_office": true,
 "careers_url": "https://lloydsbankinggroup.com/careers",
 "note": null,
-"ok": false,
-"error": "Blocked: HTTP 429 from https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/Lloyds_Technology_Centre/jobs",
-"last_ok": "2026-12-08T06:53:50+00:00",
+"ok": true,
+"listed": 53,
+"matched": 26,
+"secs": 58.9,
+"via": "browser",
+"last_ok": "2026-12-08T09:53:49+00:00",
+"sig": "808e119dd2",
 "src": "{\"type\": \"workday\", \"host\": \"lbg.wd3.myworkdayjobs.com\", \"tenant\": \"lbg\", \"site\": \"Lloyds_Technology_Centre\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T06:53:50+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "National Payments Corporation Of India (NPCI)",
@@ -2627,14 +2623,14 @@
 "ok": true,
 "listed": 140,
 "matched": 31,
-"secs": 23.7,
+"secs": 23.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "ea8af808fd",
 "src": "{\"type\": \"dom\", \"url\": \"https://careers.npci.org.in/jobs/Careers\", \"assume_india\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Curefit",
@@ -2645,14 +2641,14 @@
 "ok": true,
 "listed": 1,
 "matched": 1,
-"secs": 18.6,
+"secs": 19.4,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "fcb8f2a814",
 "src": "{\"type\": \"darwinbox\", \"host\": \"curefit.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Moneyview",
@@ -2663,9 +2659,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 21.1,
+"secs": 23.7,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "190afd5dcb",
 "src": "{\"type\": \"dom\", \"url\": \"https://moneyview.darwinbox.in/ms/candidate/careers\", \"assume_india\": true}",
 "health": "watch",
@@ -2681,14 +2677,14 @@
 "ok": true,
 "listed": 2,
 "matched": 0,
-"secs": 20.6,
+"secs": 23.4,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "202677973e",
 "src": "{\"type\": \"darwinbox\", \"host\": \"honasa.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Samsara",
@@ -2697,16 +2693,16 @@
 "careers_url": "https://samsara.com/careers",
 "note": null,
 "ok": true,
-"listed": 310,
+"listed": 307,
 "matched": 3,
 "secs": 0.5,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8b6cb181db",
 "src": "{\"type\": \"greenhouse\", \"token\": \"samsara\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "VIRGIO",
@@ -2729,7 +2725,7 @@
 "careers_url": "https://cisco.com/careers",
 "note": null,
 "ok": false,
-"error": "TaskTimeout: took longer than 300s",
+"error": "Blocked: HTTP 429 from https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs",
 "last_ok": "2026-12-08T05:53:44+00:00",
 "src": "{\"type\": \"workday\", \"host\": \"cisco.wd5.myworkdayjobs.com\", \"tenant\": \"cisco\", \"site\": \"Cisco_Careers\"}",
 "health": "failing",
@@ -2752,14 +2748,14 @@
 "ok": true,
 "listed": 162,
 "matched": 0,
-"secs": 0.2,
+"secs": 0.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d52ae8ba86",
 "src": "{\"type\": \"greenhouse\", \"token\": \"urbancompass\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Arista Networks",
@@ -2772,12 +2768,12 @@
 "matched": 13,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "37dcd75215",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"aristanetworks\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Weave",
@@ -2788,14 +2784,14 @@
 "ok": true,
 "listed": 21,
 "matched": 1,
-"secs": 0.1,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "9cf2994059",
 "src": "{\"type\": \"ashby\", \"name\": \"weave\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Sense",
@@ -2811,16 +2807,16 @@
 "careers_url": "https://www.gohighlevel.com/careers",
 "note": null,
 "ok": true,
-"listed": 89,
+"listed": 88,
 "matched": 40,
-"secs": 1.0,
+"secs": 1.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "fc459a40ab",
 "src": "{\"type\": \"lever\", \"slug\": \"gohighlevel\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Sauce Labs",
@@ -2833,12 +2829,12 @@
 "matched": 6,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "5e89976e1a",
 "src": "{\"type\": \"greenhouse\", \"token\": \"saucelabs\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Whatfix",
@@ -2856,14 +2852,14 @@
 "ok": true,
 "listed": 17,
 "matched": 4,
-"secs": 0.4,
+"secs": 0.5,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "2720d3fdb1",
 "src": "{\"type\": \"lever\", \"slug\": \"matillion\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Flexmoney Technologies Pvt Ltd",
@@ -2883,12 +2879,12 @@
 "matched": 0,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "a8ccc944f7",
 "src": "{\"type\": \"greenhouse\", \"token\": \"storable\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "LightMetrics",
@@ -2906,14 +2902,14 @@
 "ok": true,
 "listed": 35,
 "matched": 7,
-"secs": 41.7,
+"secs": 44.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "1695c4e155",
 "src": "{\"type\": \"workday\", \"host\": \"broadridge.wd5.myworkdayjobs.com\", \"tenant\": \"broadridge\", \"site\": \"Careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Coschool",
@@ -2931,14 +2927,14 @@
 "ok": true,
 "listed": 54,
 "matched": 0,
-"secs": 0.1,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "6bcf4457d4",
 "src": "{\"type\": \"greenhouse\", \"token\": \"accordion\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "FedEx",
@@ -2949,9 +2945,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 22.0,
+"secs": 18.7,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "13958f0279",
 "src": "{\"type\": \"dom\", \"url\": \"https://careers.fedex.com/fedex/jobs?location=India\"}",
 "health": "watch",
@@ -2967,14 +2963,14 @@
 "ok": true,
 "listed": 15,
 "matched": 0,
-"secs": 1.4,
+"secs": 2.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "6efc287a81",
 "src": "{\"type\": \"sf_rmk\", \"base\": \"https://job.schindler.com/Schindler\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Zemoso Technologies",
@@ -2987,12 +2983,12 @@
 "matched": 5,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "aaefb964f5",
 "src": "{\"type\": \"html_list\", \"url\": \"https://www.zemosolabs.com/careers?effc570f_page={page}\", \"start\": 1, \"max_pages\": 6, \"link\": \"/careers/[a-z0-9-]{4,}/?$\", \"assume_india\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Palo Alto Networks",
@@ -3016,15 +3012,15 @@
 "note": null,
 "ok": true,
 "listed": 115,
-"matched": 19,
-"secs": 3.2,
+"matched": 18,
+"secs": 3.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "a4feaa2731",
 "src": "{\"type\": \"oracle_hcm\", \"host\": \"edbz.fa.us2.oraclecloud.com\", \"site\": \"CX\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Coursera",
@@ -3037,12 +3033,12 @@
 "matched": 1,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "02f6d6b767",
 "src": "{\"type\": \"greenhouse\", \"token\": \"coursera\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Amdocs",
@@ -3055,12 +3051,12 @@
 "matched": 0,
 "secs": 0.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "929d3b008a",
 "src": "{\"type\": \"eightfold\", \"host\": \"app-eu.eightfold.ai\", \"domain\": \"amdocs.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Ford Motor Company",
@@ -3071,14 +3067,14 @@
 "ok": true,
 "listed": 872,
 "matched": 2,
-"secs": 4.3,
+"secs": 0.9,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "ddcbcbef21",
 "src": "{\"type\": \"talentbrew\", \"base\": \"https://www.careers.ford.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Chargebee Technologies Pvt. Ltd.",
@@ -3096,14 +3092,14 @@
 "ok": true,
 "listed": 1,
 "matched": 0,
-"secs": 0.2,
+"secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "de4f63f2ad",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"loophealth\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Emiza Inc.",
@@ -3121,14 +3117,14 @@
 "ok": true,
 "listed": 92,
 "matched": 12,
-"secs": 179.2,
+"secs": 186.8,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "059689ed35",
 "src": "{\"type\": \"darwinbox\", \"host\": \"atherenergy.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "IndiGo (InterGlobe Aviation Ltd)",
@@ -3146,14 +3142,14 @@
 "ok": true,
 "listed": 1,
 "matched": 0,
-"secs": 0.2,
+"secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "96604ce0e1",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"nobroker\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Mastercard",
@@ -3162,16 +3158,16 @@
 "careers_url": "https://mastercard.com/careers",
 "note": null,
 "ok": true,
-"listed": 112,
+"listed": 111,
 "matched": 64,
-"secs": 135.2,
+"secs": 100.7,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d6488a58d2",
 "src": "{\"type\": \"workday\", \"host\": \"mastercard.wd1.myworkdayjobs.com\", \"tenant\": \"mastercard\", \"site\": \"CorporateCareers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "American Express",
@@ -3198,12 +3194,12 @@
 "matched": 22,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "e7bd1c96e4",
 "src": "{\"type\": \"greenhouse\", \"token\": \"pubmatic\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "O.C. Tanner",
@@ -3211,13 +3207,17 @@
 "hyderabad_office": true,
 "careers_url": "https://www.octanner.com/company/careers",
 "note": "careers page returns 404; check manually.",
-"ok": false,
-"error": "Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:",
-"last_ok": "2026-12-08T05:53:44+00:00",
+"ok": true,
+"listed": 1,
+"matched": 0,
+"secs": 0.4,
+"via": "http",
+"last_ok": "2026-12-08T09:53:49+00:00",
+"sig": "7deb4e1b5c",
 "src": "{\"type\": \"workday\", \"host\": \"octanner.wd501.myworkdayjobs.com\", \"tenant\": \"octanner\", \"site\": \"O_C_Tanner\"}",
-"health": "failing",
+"health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T05:53:44+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "F5",
@@ -3228,14 +3228,14 @@
 "ok": true,
 "listed": 48,
 "matched": 25,
-"secs": 57.7,
+"secs": 53.3,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "c6a08bc5f5",
 "src": "{\"type\": \"workday\", \"host\": \"ffive.wd5.myworkdayjobs.com\", \"tenant\": \"ffive\", \"site\": \"f5jobs\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "NetApp",
@@ -3246,14 +3246,14 @@
 "ok": true,
 "listed": 70,
 "matched": 37,
-"secs": 3.6,
+"secs": 2.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "258eadf1cf",
 "src": "{\"type\": \"eightfold\", \"host\": \"netapp.eightfold.ai\", \"domain\": \"netapp.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Zaggle",
@@ -3271,14 +3271,14 @@
 "ok": true,
 "listed": 337,
 "matched": 116,
-"secs": 0.6,
+"secs": 0.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "78d423d1c4",
 "src": "{\"type\": \"html_list\", \"url\": \"https://careers.publicissapient.com/job-details-sitemap\", \"link\": \"/job-details/\\\\d{4}-\", \"title_from_slug\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Airbnb",
@@ -3289,14 +3289,14 @@
 "ok": true,
 "listed": 192,
 "matched": 2,
-"secs": 0.4,
+"secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "b832d4e64b",
 "src": "{\"type\": \"greenhouse\", \"token\": \"airbnb\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "IDFC FIRST Bank",
@@ -3305,16 +3305,16 @@
 "careers_url": "https://idfcfirst.manipalbfsi.com/emerging-bankers/?utm_source=IDFCFIRST_Careers&utm_medium=CareersPage&utm_campaign=Career_Home",
 "note": null,
 "ok": true,
-"listed": 1372,
+"listed": 1368,
 "matched": 28,
-"secs": 12.2,
+"secs": 13.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "0c2ffb94eb",
 "src": "{\"type\": \"phenom\", \"host\": \"careers.idfcfirst.bank.in\", \"refnum\": \"IFBAIN\", \"locale\": \"en_global\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Mojro",
@@ -3332,14 +3332,14 @@
 "ok": true,
 "listed": 21,
 "matched": 0,
-"secs": 0.1,
+"secs": 0.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "ceff24b1e1",
 "src": "{\"type\": \"ashby\", \"name\": \"interface-ai\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "MAQ Software",
@@ -3350,14 +3350,14 @@
 "ok": true,
 "listed": 7,
 "matched": 0,
-"secs": 0.2,
+"secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "c25ce8bac1",
 "src": "{\"type\": \"html_list\", \"url\": \"https://careers.jobscore.com/careers/maqsoftware\", \"link\": \"/careers/maqsoftware/jobs/\", \"max_pages\": 1}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "UBS",
@@ -3368,14 +3368,14 @@
 "ok": true,
 "listed": 10,
 "matched": 0,
-"secs": 42.9,
+"secs": 45.7,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "ffb7664435",
 "src": "{\"type\": \"dom\", \"url\": \"https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5012\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Ivanti",
@@ -3388,12 +3388,12 @@
 "matched": 2,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "933ca38946",
 "src": "{\"type\": \"greenhouse\", \"token\": \"a3c41b8b71eff8c4\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Thomson Reuters",
@@ -3404,14 +3404,14 @@
 "ok": true,
 "listed": 40,
 "matched": 17,
-"secs": 45.4,
+"secs": 47.8,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "9f4acb458e",
 "src": "{\"type\": \"workday\", \"host\": \"thomsonreuters.wd5.myworkdayjobs.com\", \"tenant\": \"thomsonreuters\", \"site\": \"External_Career_Site\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Stable Money",
@@ -3434,16 +3434,16 @@
 "careers_url": "https://chubb.com/careers",
 "note": null,
 "ok": true,
-"listed": 754,
-"matched": 20,
-"secs": 19.9,
+"listed": 753,
+"matched": 19,
+"secs": 22.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "f234ffdd43",
 "src": "{\"type\": \"oracle_hcm\", \"host\": \"fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com\", \"site\": \"CX_2001\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "NVIDIA",
@@ -3454,14 +3454,14 @@
 "ok": true,
 "listed": 228,
 "matched": 86,
-"secs": 213.1,
+"secs": 228.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "27443b8ab6",
 "src": "{\"type\": \"workday\", \"host\": \"nvidia.wd5.myworkdayjobs.com\", \"tenant\": \"nvidia\", \"site\": \"NVIDIAExternalCareerSite\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "TEKsystems",
@@ -3472,9 +3472,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 0.3,
+"secs": 0.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "1904f77705",
 "src": "{\"type\": \"phenom\", \"host\": \"careers.teksystems.com\", \"refnum\": \"TESYUS\", \"locale\": \"en_us\"}",
 "health": "watch",
@@ -3490,14 +3490,14 @@
 "ok": true,
 "listed": 14,
 "matched": 1,
-"secs": 30.9,
+"secs": 31.4,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "95757d5994",
 "src": "{\"type\": \"workday\", \"host\": \"workday.wd5.myworkdayjobs.com\", \"tenant\": \"workday\", \"site\": \"Workday\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "PowerSchool",
@@ -3527,16 +3527,16 @@
 "careers_url": "https://commvault.com/careers",
 "note": null,
 "ok": true,
-"listed": 56,
+"listed": 57,
 "matched": 4,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "761929900b",
 "src": "{\"type\": \"greenhouse\", \"token\": \"commvault\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Rippling",
@@ -3547,14 +3547,14 @@
 "ok": true,
 "listed": 18,
 "matched": 1,
-"secs": 0.3,
+"secs": 0.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "70cbb4c6ab",
 "src": "{\"type\": \"api\", \"url\": \"https://6fnax3tbef-3.algolianet.com/1/indexes/*/queries?x-algolia-agent=Algolia%20for%20JavaScript%20(5.23.4)%3B%20Lite%20(5.23.4)%3B%20Browser%3B%20instantsearch.js%20(4.78.1)%3B%20react%20(18.3.1)%3B%20react-instantsearch%20(7.15.5)%3B%20react-instantsearch-core%20(7.15.5)%3B%20next.js%20(14.2.35)%3B%20JS%20Helper%20(3.24.3)&x-algolia-api-key=416caa4690f002ff6fe4a20976236",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Toddle",
@@ -3565,14 +3565,14 @@
 "ok": true,
 "listed": 19,
 "matched": 1,
-"secs": 1.3,
+"secs": 1.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "a0646b6740",
 "src": "{\"type\": \"api\", \"url\": \"https://toddle.keka.com/careers/api/embedjobs/default/active/033c739a-87b3-4ce8-98f5-e3e4bfb943f7\", \"method\": \"GET\", \"items_path\": [], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"location\": \"jobLocations\", \"desc\": \"description\", \"exp_text\": \"experience\"}, \"headers\": {\"accept\": \"*/*\"}, \"page_url\": \"https://toddle.keka.com/careers\", \"url_template\": \"https://toddle.keka.com/care",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Bristol Myers Squibb",
@@ -3583,14 +3583,14 @@
 "ok": true,
 "listed": 48,
 "matched": 20,
-"secs": 70.1,
+"secs": 67.3,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "42b57cd630",
 "src": "{\"type\": \"workday\", \"host\": \"bristolmyerssquibb.wd5.myworkdayjobs.com\", \"tenant\": \"bristolmyerssquibb\", \"site\": \"BMS\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Lenskart.com",
@@ -3601,14 +3601,14 @@
 "ok": true,
 "listed": 99,
 "matched": 7,
-"secs": 0.2,
+"secs": 0.9,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "add71d2bbc",
 "src": "{\"type\": \"api\", \"url\": \"https://ainterviews.com/api/job_board/lenskart_ho/jobs/\", \"method\": \"GET\", \"items_path\": [\"jobs\"], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"url\": \"apply_url\", \"location\": \"location\", \"posted\": \"posted_date\", \"desc\": \"description\", \"exp_text\": \"experience_level\"}, \"headers\": {\"accept\": \"*/*\"}, \"page_url\": \"https://ainterviews.com/job_board/lenskart_ho/#open-positions\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "bigbasket",
@@ -3619,14 +3619,14 @@
 "ok": true,
 "listed": 6,
 "matched": 0,
-"secs": 15.2,
+"secs": 14.6,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "9e1217f2cc",
 "src": "{\"type\": \"darwinbox\", \"host\": \"bigbasket.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "MakeMyTrip",
@@ -3637,14 +3637,14 @@
 "ok": true,
 "listed": 51,
 "matched": 1,
-"secs": 2.7,
+"secs": 2.8,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "5a070a981a",
 "src": "{\"type\": \"api\", \"url\": \"https://careers.makemytrip.com/api/jobs\", \"method\": \"GET\", \"items_path\": [\"allJobs\"], \"fields\": {\"title\": \"job_title\", \"id\": \"job_id\", \"location\": \"location\", \"exp_min\": \"experience_from\", \"exp_max\": \"experience_to\"}, \"headers\": {\"accept\": \"application/json\"}, \"page_url\": \"https://careers.makemytrip.com/prod/jobs\", \"url_template\": \"https://careers.makemytrip.com/prod/jobs?j",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Highspot",
@@ -3655,9 +3655,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 0.4,
+"secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "04ebdbad53",
 "src": "{\"type\": \"lever\", \"slug\": \"highspot\"}",
 "health": "watch",
@@ -3671,16 +3671,16 @@
 "careers_url": "https://verizon.com/careers",
 "note": null,
 "ok": true,
-"listed": 31,
-"matched": 10,
-"secs": 44.0,
+"listed": 30,
+"matched": 9,
+"secs": 51.4,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "28c594f043",
 "src": "{\"type\": \"dom\", \"url\": \"https://mycareer.verizon.com/jobs/?country=India\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Infor",
@@ -3689,16 +3689,16 @@
 "careers_url": "https://infor.com/careers",
 "note": null,
 "ok": true,
-"listed": 234,
-"matched": 29,
-"secs": 1.5,
+"listed": 233,
+"matched": 28,
+"secs": 2.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "3dbe4bb5ca",
 "src": "{\"type\": \"pinpoint\", \"base\": \"https://careers.infor.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Cornerstone",
@@ -3709,14 +3709,14 @@
 "ok": true,
 "listed": 25,
 "matched": 0,
-"secs": 18.0,
+"secs": 22.2,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8263635621",
 "src": "{\"type\": \"dom\", \"url\": \"https://cornerstone.csod.com/ux/ats/careersite/2/home?c=cornerstone\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "DigitalOcean",
@@ -3727,14 +3727,14 @@
 "ok": true,
 "listed": 114,
 "matched": 13,
-"secs": 0.3,
+"secs": 0.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "19af58caca",
 "src": "{\"type\": \"greenhouse\", \"token\": \"digitalocean98\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Netcracker Technology",
@@ -3747,12 +3747,12 @@
 "matched": 0,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "c411988452",
 "src": "{\"type\": \"greenhouse\", \"token\": \"netcracker\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Amadeus",
@@ -3763,14 +3763,14 @@
 "ok": true,
 "listed": 13,
 "matched": 3,
-"secs": 41.6,
+"secs": 50.1,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "3898017f5b",
 "src": "{\"type\": \"workday\", \"host\": \"amadeus.wd502.myworkdayjobs.com\", \"tenant\": \"amadeus\", \"site\": \"jobs\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Providence India",
@@ -3779,16 +3779,16 @@
 "careers_url": "https://providence.jobs/",
 "note": null,
 "ok": true,
-"listed": 2074,
+"listed": 2073,
 "matched": 0,
-"secs": 37.6,
+"secs": 35.8,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "1464a17aad",
 "src": "{\"type\": \"oracle_hcm\", \"host\": \"evac.fa.us2.oraclecloud.com\", \"site\": \"CX_1\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Intel Corporation",
@@ -3799,14 +3799,14 @@
 "ok": true,
 "listed": 111,
 "matched": 30,
-"secs": 92.2,
+"secs": 114.6,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "3bb2e51196",
 "src": "{\"type\": \"workday\", \"host\": \"intel.wd1.myworkdayjobs.com\", \"tenant\": \"intel\", \"site\": \"External\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Rakuten",
@@ -3829,16 +3829,16 @@
 "careers_url": "https://target.com/careers",
 "note": null,
 "ok": true,
-"listed": 71,
+"listed": 72,
 "matched": 25,
-"secs": 64.7,
+"secs": 85.3,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "388f352e13",
 "src": "{\"type\": \"workday\", \"host\": \"target.wd5.myworkdayjobs.com\", \"tenant\": \"target\", \"site\": \"targetcareers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Nielsen",
@@ -3847,16 +3847,16 @@
 "careers_url": "https://www.nielsen.com/careers/",
 "note": null,
 "ok": true,
-"listed": 54,
-"matched": 29,
-"secs": 0.1,
+"listed": 53,
+"matched": 28,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "965e4432ed",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"TheNielsenCompany\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "ALLEN Digital",
@@ -3895,14 +3895,14 @@
 "ok": true,
 "listed": 14,
 "matched": 0,
-"secs": 0.4,
+"secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "6805afce74",
 "src": "{\"type\": \"lever\", \"slug\": \"pocketfm\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "D. E. Shaw India Private Limited",
@@ -3913,14 +3913,14 @@
 "ok": true,
 "listed": 4,
 "matched": 0,
-"secs": 21.1,
+"secs": 20.4,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "e918eb25cc",
 "src": "{\"type\": \"dom\", \"url\": \"https://www.deshawindia.com/careers\", \"assume_india\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Tesco",
@@ -3940,12 +3940,12 @@
 "matched": 50,
 "secs": 0.5,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "b5b8f3e8a0",
 "src": "{\"type\": \"greenhouse\", \"token\": \"zscaler\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Wishlink",
@@ -3963,14 +3963,14 @@
 "ok": true,
 "listed": 41,
 "matched": 11,
-"secs": 0.3,
+"secs": 0.9,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "36736e44a6",
 "src": "{\"type\": \"api\", \"url\": \"https://careers.kula.ai/api/internal/ats_job_posts?accountName=slice&page=1&type=ats_job_post.index&items=99\", \"method\": \"GET\", \"items_path\": [\"data\"], \"fields\": {\"title\": \"title\", \"id\": \"id\"}, \"headers\": {\"accept\": \"*/*\", \"x-request-id\": \"312c32be-70f2-446d-8668-68192f84cbc9\"}, \"page_url\": \"https://slice.bank.in/careers/open-positions\", \"paging\": {\"where\": \"query\", \"path\":",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Vegapay",
@@ -3981,14 +3981,14 @@
 "ok": true,
 "listed": 10,
 "matched": 5,
-"secs": 0.9,
+"secs": 1.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "1365b0e591",
 "src": "{\"type\": \"api\", \"url\": \"https://vegapay.keka.com/careers/api/embedjobs/default/active/367fa333-7734-4f0e-a727-5019b1d2acb3\", \"method\": \"GET\", \"items_path\": [], \"fields\": {\"title\": \"title\", \"id\": \"id\", \"location\": \"jobLocations\", \"desc\": \"description\"}, \"headers\": {\"accept\": \"*/*\"}, \"page_url\": \"https://vegapay.keka.com/careers\", \"url_template\": \"https://vegapay.keka.com/careers/jobdetails/{id}\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "eBay",
@@ -4013,14 +4013,14 @@
 "ok": true,
 "listed": 115,
 "matched": 5,
-"secs": 0.1,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "719afee2be",
 "src": "{\"type\": \"ashby\", \"name\": \"uipath\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Coforge",
@@ -4029,16 +4029,16 @@
 "careers_url": "https://www.coforge.com/careers",
 "note": null,
 "ok": true,
-"listed": 149,
-"matched": 26,
-"secs": 7.8,
+"listed": 148,
+"matched": 25,
+"secs": 7.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "16404fd7aa",
 "src": "{\"type\": \"zwayam\", \"domain\": \"careers.coforge.com\", \"company_id\": \"15173\", \"path\": \"/coforge\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Ninjacart",
@@ -4049,14 +4049,14 @@
 "ok": true,
 "listed": 5,
 "matched": 0,
-"secs": 22.8,
+"secs": 22.9,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "2266b721d9",
 "src": "{\"type\": \"darwinbox\", \"host\": \"ninjacart.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Livspace",
@@ -4067,9 +4067,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 17.4,
+"secs": 17.6,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "111fac0e96",
 "src": "{\"type\": \"dom\", \"url\": \"https://careers.livspace.com/livspace/\"}",
 "health": "watch",
@@ -4093,7 +4093,7 @@
 "error": "Blocked: HTTP 429 from https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs",
 "last_ok": "2026-12-08T06:53:50+00:00",
 "src": "{\"type\": \"workday\", \"host\": \"sec.wd3.myworkdayjobs.com\", \"tenant\": \"sec\", \"site\": \"Samsung_Careers\"}",
-"health": "healthy",
+"health": "failing",
 "health_since": "2026-12-06T17:24:41+00:00",
 "last_listed_at": "2026-12-08T06:53:50+00:00"
 },
@@ -4106,14 +4106,14 @@
 "ok": true,
 "listed": 17,
 "matched": 5,
-"secs": 19.5,
+"secs": 22.7,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "cbe12f5326",
 "src": "{\"type\": \"workday\", \"host\": \"centific.wd1.myworkdayjobs.com\", \"tenant\": \"centific\", \"site\": \"Centific_Global\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "MSD",
@@ -4122,16 +4122,16 @@
 "careers_url": "https://msd.com/careers",
 "note": null,
 "ok": true,
-"listed": 57,
+"listed": 61,
 "matched": 19,
-"secs": 50.3,
+"secs": 74.6,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8025072134",
 "src": "{\"type\": \"workday\", \"host\": \"msd.wd5.myworkdayjobs.com\", \"tenant\": \"msd\", \"site\": \"SearchJobs\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "AMD",
@@ -4142,14 +4142,14 @@
 "ok": true,
 "listed": 224,
 "matched": 39,
-"secs": 1.3,
+"secs": 2.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "f55bc9f81c",
 "src": "{\"type\": \"jibe\", \"base\": \"https://careers.amd.com\", \"location\": \"India\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Databricks",
@@ -4160,14 +4160,14 @@
 "ok": true,
 "listed": 837,
 "matched": 34,
-"secs": 1.3,
+"secs": 1.9,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "a7c822e030",
 "src": "{\"type\": \"greenhouse\", \"token\": \"databricks\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Groww",
@@ -4178,14 +4178,14 @@
 "ok": true,
 "listed": 10,
 "matched": 0,
-"secs": 0.1,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "7716d5d86c",
 "src": "{\"type\": \"greenhouse\", \"token\": \"groww\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Zebra Technologies",
@@ -4196,14 +4196,14 @@
 "ok": true,
 "listed": 36,
 "matched": 18,
-"secs": 51.6,
+"secs": 41.4,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "3778acd4da",
 "src": "{\"type\": \"workday\", \"host\": \"zebra.wd501.myworkdayjobs.com\", \"tenant\": \"zebra\", \"site\": \"Zebra_careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "SAP",
@@ -4214,14 +4214,14 @@
 "ok": true,
 "listed": 61,
 "matched": 41,
-"secs": 2.4,
+"secs": 2.5,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "ae64fd820e",
 "src": "{\"type\": \"html_list\", \"url\": \"https://jobs.sap.com/en/jobs/?country=India&page={page}\", \"start\": 1, \"max_pages\": 20, \"link\": \"/en/jobs/\\\\d{9,}/\", \"assume_india\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "NatWest Group",
@@ -4239,14 +4239,14 @@
 "ok": true,
 "listed": 18,
 "matched": 8,
-"secs": 1.4,
+"secs": 1.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "b9d3f2f6ab",
 "src": "{\"type\": \"eightfold\", \"host\": \"app.eightfold.ai\", \"domain\": \"volkscience.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Zuora",
@@ -4257,14 +4257,14 @@
 "ok": true,
 "listed": 42,
 "matched": 0,
-"secs": 0.1,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "59c72bf8db",
 "src": "{\"type\": \"greenhouse\", \"token\": \"zuora\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Blinkit",
@@ -4284,12 +4284,12 @@
 "matched": 3,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "9e34bd1af0",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"grab\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Headout",
@@ -4300,14 +4300,14 @@
 "ok": true,
 "listed": 15,
 "matched": 2,
-"secs": 0.1,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "e1d1e657ee",
 "src": "{\"type\": \"ashby\", \"name\": \"headout\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Greenlight",
@@ -4318,14 +4318,14 @@
 "ok": true,
 "listed": 11,
 "matched": 2,
-"secs": 0.5,
+"secs": 1.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "1be10fed38",
 "src": "{\"type\": \"lever\", \"slug\": \"greenlight\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Redpin",
@@ -4340,13 +4340,9 @@
 "hyderabad_office": true,
 "careers_url": "https://capillarytech.darwinbox.in/ms/candidatev2/main/careers/allJobs",
 "note": null,
-"ok": true,
-"listed": 3,
-"matched": 0,
-"secs": 13.5,
-"via": "browser",
+"ok": false,
+"error": "Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:",
 "last_ok": "2026-12-08T08:53:39+00:00",
-"sig": "4ffd9739ab",
 "src": "{\"type\": \"darwinbox\", \"host\": \"capillarytech.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
@@ -4359,16 +4355,16 @@
 "careers_url": "https://careers.nutanix.com/en/jobs/",
 "note": null,
 "ok": true,
-"listed": 258,
-"matched": 19,
-"secs": 1.8,
+"listed": 257,
+"matched": 18,
+"secs": 2.5,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "931ae108e8",
 "src": "{\"type\": \"html_list\", \"url\": \"https://careers.nutanix.com/en/jobs/?page={page}\", \"start\": 1, \"max_pages\": 60, \"link\": \"/en/jobs/\\\\d+/\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Skillz",
@@ -4381,12 +4377,12 @@
 "matched": 5,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "1bf585ca10",
 "src": "{\"type\": \"greenhouse\", \"token\": \"skillzinc\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Cohesity",
@@ -4404,14 +4400,14 @@
 "ok": true,
 "listed": 91,
 "matched": 19,
-"secs": 2.9,
+"secs": 1.9,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8f7c9905e3",
 "src": "{\"type\": \"eightfold\", \"host\": \"morganstanley.eightfold.ai\", \"domain\": \"morganstanley.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Honeywell",
@@ -4420,16 +4416,16 @@
 "careers_url": "https://honeywell.com/careers",
 "note": null,
 "ok": true,
-"listed": 0,
-"matched": 0,
-"secs": 2.2,
+"listed": 241,
+"matched": 50,
+"secs": 6.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "ae784ff99e",
 "src": "{\"type\": \"oracle_hcm\", \"host\": \"ibqbjb.fa.ocs.oraclecloud.com\", \"site\": \"Honeywell\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T07:53:41+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Red Hat",
@@ -4440,14 +4436,14 @@
 "ok": true,
 "listed": 6,
 "matched": 0,
-"secs": 18.5,
+"secs": 19.9,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "fcf3eee5e2",
 "src": "{\"type\": \"workday\", \"host\": \"redhat.wd5.myworkdayjobs.com\", \"tenant\": \"redhat\", \"site\": \"jobs\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "super.money",
@@ -4465,14 +4461,14 @@
 "ok": true,
 "listed": 63,
 "matched": 8,
-"secs": 0.1,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4b81f0ba3c",
 "src": "{\"type\": \"greenhouse\", \"token\": \"harnessinc\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "TransUnion",
@@ -4483,14 +4479,14 @@
 "ok": true,
 "listed": 20,
 "matched": 5,
-"secs": 21.5,
+"secs": 22.1,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "cfc3fb9005",
 "src": "{\"type\": \"workday\", \"host\": \"transunion.wd5.myworkdayjobs.com\", \"tenant\": \"transunion\", \"site\": \"TransUnion\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Genpact",
@@ -4499,16 +4495,16 @@
 "careers_url": "https://genpact.com/careers",
 "note": null,
 "ok": true,
-"listed": 976,
+"listed": 978,
 "matched": 236,
-"secs": 25.4,
+"secs": 23.5,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "5ab561dd59",
 "src": "{\"type\": \"workday\", \"host\": \"genpact.wd108.myworkdayjobs.com\", \"tenant\": \"genpact\", \"site\": \"External_Careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Accolite",
@@ -4519,14 +4515,14 @@
 "ok": true,
 "listed": 46,
 "matched": 0,
-"secs": 0.8,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "447c1f45ff",
 "src": "{\"type\": \"lever\", \"slug\": \"bounteous\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Roku",
@@ -4539,12 +4535,12 @@
 "matched": 2,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "2356d8d399",
 "src": "{\"type\": \"greenhouse\", \"token\": \"roku\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Candescent",
@@ -4555,14 +4551,14 @@
 "ok": true,
 "listed": 31,
 "matched": 8,
-"secs": 49.8,
+"secs": 52.2,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "bee0b79c47",
 "src": "{\"type\": \"workday\", \"host\": \"candescent.wd501.myworkdayjobs.com\", \"tenant\": \"candescent\", \"site\": \"Hiring\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Kore.ai",
@@ -4575,12 +4571,12 @@
 "matched": 0,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "f8e3a85fd8",
 "src": "{\"type\": \"greenhouse\", \"token\": \"koreaiinc\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Experian",
@@ -4593,12 +4589,12 @@
 "matched": 14,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "3b469492de",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"Experian\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Rubrik",
@@ -4611,12 +4607,12 @@
 "matched": 16,
 "secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "191d7ba60e",
 "src": "{\"type\": \"greenhouse\", \"token\": \"rubrik\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "LTIMindtree",
@@ -4627,14 +4623,14 @@
 "ok": true,
 "listed": 360,
 "matched": 130,
-"secs": 45.1,
+"secs": 46.5,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "671418da3b",
 "src": "{\"type\": \"dom\", \"url\": \"https://ltm.ripplehire.com/candidate/?token=xviyQvbnyYZdGtozXoNm&lang=en&source=CAREERSITE#list/geo=India\", \"assume_india\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Keka HR",
@@ -4645,14 +4641,14 @@
 "ok": true,
 "listed": 41,
 "matched": 5,
-"secs": 13.2,
+"secs": 20.4,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4191491077",
 "src": "{\"type\": \"dom\", \"url\": \"https://hr.keka.com/careers\", \"assume_india\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Twilio",
@@ -4663,14 +4659,14 @@
 "ok": true,
 "listed": 103,
 "matched": 5,
-"secs": 0.2,
+"secs": 0.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d790fe0bce",
 "src": "{\"type\": \"greenhouse\", \"token\": \"twilio\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "TechMojo Solutions",
@@ -4685,13 +4681,17 @@
 "hyderabad_office": true,
 "careers_url": "https://statestreet.com/careers",
 "note": null,
-"ok": false,
-"error": "Blocked: HTTP 429 from https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
-"last_ok": "2026-12-08T07:53:41+00:00",
+"ok": true,
+"listed": 158,
+"matched": 22,
+"secs": 153.8,
+"via": "browser",
+"last_ok": "2026-12-08T09:53:49+00:00",
+"sig": "aefa0d2622",
 "src": "{\"type\": \"workday\", \"host\": \"statestreet.wd1.myworkdayjobs.com\", \"tenant\": \"statestreet\", \"site\": \"Global\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T07:53:41+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Persistent Systems",
@@ -4716,9 +4716,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 32.2,
+"secs": 28.6,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "a298971e50",
 "src": "{\"type\": \"dom\", \"url\": \"https://angelone.mynexthire.com/employer/jobs?src=careers\", \"assume_india\": true}",
 "health": "watch",
@@ -4734,9 +4734,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 19.0,
+"secs": 18.3,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "07d75e8b44",
 "src": "{\"type\": \"workday\", \"host\": \"thoughtspot.wd5.myworkdayjobs.com\", \"tenant\": \"thoughtspot\", \"site\": \"careers\"}",
 "health": "watch",
@@ -4752,14 +4752,14 @@
 "ok": true,
 "listed": 57,
 "matched": 22,
-"secs": 61.6,
+"secs": 61.7,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "9461355ee0",
 "src": "{\"type\": \"workday\", \"host\": \"spgi.wd5.myworkdayjobs.com\", \"tenant\": \"spgi\", \"site\": \"SPGI_Careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "HDFC securities",
@@ -4770,14 +4770,14 @@
 "ok": true,
 "listed": 4,
 "matched": 0,
-"secs": 21.7,
+"secs": 20.5,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "54c598d2f9",
 "src": "{\"type\": \"darwinbox\", \"host\": \"hdfcsecurities.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Myntra",
@@ -4788,9 +4788,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 23.7,
+"secs": 24.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "e1c853e918",
 "src": "{\"type\": \"dom\", \"url\": \"https://jobs.myntra.com/home\", \"assume_india\": true}",
 "health": "watch",
@@ -4806,14 +4806,14 @@
 "ok": true,
 "listed": 40,
 "matched": 2,
-"secs": 0.2,
+"secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "c8cbd34517",
 "src": "{\"type\": \"greenhouse\", \"token\": \"newrelic\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Evernorth Health Services",
@@ -4824,14 +4824,14 @@
 "ok": true,
 "listed": 105,
 "matched": 35,
-"secs": 93.0,
+"secs": 114.8,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "dbe2044378",
 "src": "{\"type\": \"workday\", \"host\": \"cigna.wd5.myworkdayjobs.com\", \"tenant\": \"cigna\", \"site\": \"cignacareers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "ADP",
@@ -4842,14 +4842,14 @@
 "ok": true,
 "listed": 4,
 "matched": 0,
-"secs": 0.1,
+"secs": 0.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4eb5d66de1",
 "src": "{\"type\": \"html_list\", \"url\": \"https://jobs.adp.com/en/locations/apac/india/\", \"max_pages\": 1, \"link\": \"/en/jobs/ind\\\\d+/\", \"assume_india\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Navi",
@@ -4888,9 +4888,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 22.3,
+"secs": 16.4,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "e5c398e4e8",
 "src": "{\"type\": \"dom\", \"url\": \"https://www.acko.com/careers/jobs/\", \"assume_india\": true}",
 "health": "watch",
@@ -4906,14 +4906,14 @@
 "ok": true,
 "listed": 115,
 "matched": 24,
-"secs": 0.9,
+"secs": 1.5,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "2b7609bb3e",
 "src": "{\"type\": \"jibe\", \"base\": \"https://careers.docusign.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Coupang",
@@ -4922,16 +4922,16 @@
 "careers_url": "https://coupang.com/careers",
 "note": null,
 "ok": true,
-"listed": 665,
+"listed": 666,
 "matched": 19,
-"secs": 1.1,
+"secs": 1.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4e0770ec93",
 "src": "{\"type\": \"greenhouse\", \"token\": \"coupang\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Apollo.io",
@@ -4942,14 +4942,14 @@
 "ok": true,
 "listed": 31,
 "matched": 3,
-"secs": 0.1,
+"secs": 0.5,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8b614deb7f",
 "src": "{\"type\": \"ashby\", \"name\": \"apollo\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "American Airlines",
@@ -4971,13 +4971,17 @@
 "hyderabad_office": true,
 "careers_url": "https://pwc.in/careers",
 "note": null,
-"ok": false,
-"error": "Blocked: HTTP 429 from https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs",
-"last_ok": "2026-12-08T05:53:44+00:00",
+"ok": true,
+"listed": 540,
+"matched": 49,
+"secs": 225.0,
+"via": "browser",
+"last_ok": "2026-12-08T09:53:49+00:00",
+"sig": "c2a5ace119",
 "src": "{\"type\": \"workday\", \"host\": \"pwc.wd3.myworkdayjobs.com\", \"tenant\": \"pwc\", \"site\": \"Global_Experienced_Careers\"}",
-"health": "failing",
+"health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T05:53:44+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Atomicwork",
@@ -4995,14 +4999,14 @@
 "ok": true,
 "listed": 18,
 "matched": 4,
-"secs": 0.9,
+"secs": 1.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8ac5f6a1fd",
 "src": "{\"type\": \"api\", \"url\": \"https://nexus.dezerv.in/app-server/v1/job-postings?limit=500&sourceId=1\", \"method\": \"GET\", \"items_path\": [\"data\"], \"fields\": {\"title\": \"designation\", \"id\": \"id\", \"url\": \"jobDetailUrl\"}, \"headers\": {\"x-device-id\": \"27f37224-a2fe-40d8-9ec8-85a4ca2827d3\", \"accept\": \"application/json\"}, \"page_url\": \"https://www.dezerv.in/careers/\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Quince",
@@ -5011,16 +5015,16 @@
 "careers_url": "https://onequince.com/careers",
 "note": null,
 "ok": true,
-"listed": 147,
+"listed": 149,
 "matched": 7,
 "secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4305719cd5",
 "src": "{\"type\": \"greenhouse\", \"token\": \"quince\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "DBS Bank",
@@ -5045,14 +5049,14 @@
 "ok": true,
 "listed": 43,
 "matched": 18,
-"secs": 48.0,
+"secs": 62.6,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "db23509e39",
 "src": "{\"type\": \"workday\", \"host\": \"cubic.wd1.myworkdayjobs.com\", \"tenant\": \"cubic\", \"site\": \"cubic_global_careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Info Edge India Ltd",
@@ -5070,14 +5074,14 @@
 "ok": true,
 "listed": 19,
 "matched": 10,
-"secs": 0.5,
+"secs": 0.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "e21fc2dbf6",
 "src": "{\"type\": \"workday\", \"host\": \"postman.wd108.myworkdayjobs.com\", \"tenant\": \"postman\", \"site\": \"careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Zoho",
@@ -5088,14 +5092,14 @@
 "ok": true,
 "listed": 4,
 "matched": 0,
-"secs": 17.3,
+"secs": 19.1,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8b07bed576",
 "src": "{\"type\": \"dom\", \"url\": \"https://careers.zohocorp.com/jobs/Careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "RealPage, Inc.",
@@ -5120,9 +5124,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 16.1,
+"secs": 18.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8cf61aa311",
 "src": "{\"type\": \"dom\", \"url\": \"https://www.mathworks.com/company/jobs/opportunities/search/\"}",
 "health": "watch",
@@ -5138,14 +5142,14 @@
 "ok": true,
 "listed": 28,
 "matched": 1,
-"secs": 66.4,
+"secs": 66.7,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "76e4d38ad7",
 "src": "{\"type\": \"darwinbox\", \"host\": \"dbx.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Deliveroo",
@@ -5158,12 +5162,12 @@
 "matched": 4,
 "secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "a1fc975f8c",
 "src": "{\"type\": \"greenhouse\", \"token\": \"deliveroo\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Bank of America",
@@ -5171,13 +5175,17 @@
 "hyderabad_office": true,
 "careers_url": "https://bankofamerica.com/careers",
 "note": null,
-"ok": false,
-"error": "Blocked: HTTP 429 from https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/lateral-ba_continuum/jobs",
-"last_ok": "2026-12-08T07:53:41+00:00",
+"ok": true,
+"listed": 130,
+"matched": 14,
+"secs": 105.6,
+"via": "browser",
+"last_ok": "2026-12-08T09:53:49+00:00",
+"sig": "b969848b4e",
 "src": "{\"type\": \"workday\", \"host\": \"ghr.wd1.myworkdayjobs.com\", \"tenant\": \"ghr\", \"site\": \"lateral-ba_continuum\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T07:53:41+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Wells Fargo",
@@ -5185,13 +5193,17 @@
 "hyderabad_office": true,
 "careers_url": "https://wellsfargo.com/careers",
 "note": null,
-"ok": false,
-"error": "Blocked: HTTP 429 from https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs",
-"last_ok": "2026-12-08T07:53:41+00:00",
+"ok": true,
+"listed": 100,
+"matched": 27,
+"secs": 94.3,
+"via": "browser",
+"last_ok": "2026-12-08T09:53:49+00:00",
+"sig": "a3e714bbac",
 "src": "{\"type\": \"workday\", \"host\": \"wf.wd1.myworkdayjobs.com\", \"tenant\": \"wf\", \"site\": \"WellsFargoJobs\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T07:53:41+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Zomato",
@@ -5207,16 +5219,16 @@
 "careers_url": "https://sw.siemens.com/careers",
 "note": null,
 "ok": true,
-"listed": 7,
-"matched": 2,
-"secs": 8.7,
+"listed": 6,
+"matched": 0,
+"secs": 5.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "f67954e335",
 "src": "{\"type\": \"html_list\", \"url\": \"https://jobs.siemens.com/en_US/externaljobs/SearchJobs/India?jobRecordsPerPage=50&jobOffset={offset}\", \"step\": 50, \"max_pages\": 20, \"link\": \"/JobDetail/\\\\d+\", \"assume_india\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "DP World",
@@ -5225,16 +5237,16 @@
 "careers_url": "https://www.dpworld.com/en/careers/vacancies",
 "note": null,
 "ok": true,
-"listed": 0,
+"listed": 108,
 "matched": 0,
-"secs": 13.0,
+"secs": 47.3,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8b315624a3",
 "src": "{\"type\": \"dom\", \"url\": \"https://www.dpworld.com/en/careers/vacancies\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T07:53:41+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Capital One",
@@ -5245,14 +5257,14 @@
 "ok": true,
 "listed": 9,
 "matched": 4,
-"secs": 0.7,
+"secs": 0.5,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8959a181dd",
 "src": "{\"type\": \"workday\", \"host\": \"capitalone.wd12.myworkdayjobs.com\", \"tenant\": \"capitalone\", \"site\": \"Capital_One\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Mygate",
@@ -5263,14 +5275,14 @@
 "ok": true,
 "listed": 2,
 "matched": 0,
-"secs": 22.0,
+"secs": 28.7,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d489c7d0ce",
 "src": "{\"type\": \"darwinbox\", \"host\": \"mygate.darwinbox.in\", \"browser\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Stripe",
@@ -5279,16 +5291,16 @@
 "careers_url": "https://stripe.com/careers",
 "note": null,
 "ok": true,
-"listed": 741,
+"listed": 739,
 "matched": 9,
-"secs": 0.8,
+"secs": 0.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "b2ed12e92f",
 "src": "{\"type\": \"greenhouse\", \"token\": \"stripe\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "JPMorganChase",
@@ -5297,16 +5309,16 @@
 "careers_url": "https://jpmorganchase.com/careers",
 "note": null,
 "ok": true,
-"listed": 257,
-"matched": 97,
-"secs": 5.5,
+"listed": 261,
+"matched": 99,
+"secs": 4.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "5028e6d82c",
 "src": "{\"type\": \"oracle_hcm\", \"host\": \"jpmc.fa.oraclecloud.com\", \"site\": \"CX_1001\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "FactSet",
@@ -5317,14 +5329,14 @@
 "ok": true,
 "listed": 24,
 "matched": 17,
-"secs": 0.7,
+"secs": 0.8,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "7fa4dd7a95",
 "src": "{\"type\": \"workday\", \"host\": \"factset.wd108.myworkdayjobs.com\", \"tenant\": \"factset\", \"site\": \"FactSetCareers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Alter Domus",
@@ -5335,14 +5347,14 @@
 "ok": true,
 "listed": 226,
 "matched": 0,
-"secs": 4.6,
+"secs": 0.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "5b8c1326cc",
 "src": "{\"type\": \"talentbrew\", \"base\": \"https://careers.alterdomus.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "HCLTech",
@@ -5351,16 +5363,16 @@
 "careers_url": "https://careers.hcltech.com",
 "note": null,
 "ok": true,
-"listed": 287,
-"matched": 63,
-"secs": 11.5,
+"listed": 288,
+"matched": 59,
+"secs": 16.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8a5cd0cd05",
 "src": "{\"type\": \"sf_jobs\", \"base\": \"https://careers.hcltech.com\", \"max_pages\": 30}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Booking.com",
@@ -5369,16 +5381,16 @@
 "careers_url": "https://jobs.booking.com/booking/jobs",
 "note": null,
 "ok": true,
-"listed": 31,
+"listed": 30,
 "matched": 7,
-"secs": 11.3,
+"secs": 20.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8cf4e6e17d",
 "src": "{\"type\": \"jibe\", \"base\": \"https://jobs.booking.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "CRED",
@@ -5389,14 +5401,14 @@
 "ok": true,
 "listed": 10,
 "matched": 0,
-"secs": 0.3,
+"secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "e5796c6c45",
 "src": "{\"type\": \"lever\", \"slug\": \"cred\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Xebia",
@@ -5409,12 +5421,12 @@
 "matched": 0,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "ee0c05ebe0",
 "src": "{\"type\": \"greenhouse\", \"token\": \"xebiaapac\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Planon",
@@ -5425,14 +5437,14 @@
 "ok": true,
 "listed": 13,
 "matched": 0,
-"secs": 14.1,
+"secs": 23.3,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "6dc21c54ec",
 "src": "{\"type\": \"dom\", \"url\": \"https://planonsoftware.com/uk/careers/vacancies/\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "BrowserStack",
@@ -5444,7 +5456,7 @@
 "error": "Blocked: HTTP 429 from https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs",
 "last_ok": "2026-12-08T06:53:50+00:00",
 "src": "{\"type\": \"workday\", \"host\": \"browserstack.wd3.myworkdayjobs.com\", \"tenant\": \"browserstack\", \"site\": \"External\"}",
-"health": "healthy",
+"health": "failing",
 "health_since": "2026-12-06T17:24:41+00:00",
 "last_listed_at": "2026-12-08T06:53:50+00:00"
 },
@@ -5454,13 +5466,17 @@
 "hyderabad_office": true,
 "careers_url": "https://elsevier.com/careers",
 "note": null,
-"ok": false,
-"error": "Blocked: HTTP 429 from https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/ElsevierJobs/jobs",
-"last_ok": "2026-12-08T05:53:44+00:00",
+"ok": true,
+"listed": 32,
+"matched": 10,
+"secs": 46.7,
+"via": "browser",
+"last_ok": "2026-12-08T09:53:49+00:00",
+"sig": "8d83878f2c",
 "src": "{\"type\": \"workday\", \"host\": \"relx.wd3.myworkdayjobs.com\", \"tenant\": \"relx\", \"site\": \"ElsevierJobs\"}",
-"health": "failing",
+"health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T05:53:44+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Meta",
@@ -5471,14 +5487,14 @@
 "ok": true,
 "listed": 10,
 "matched": 3,
-"secs": 20.1,
+"secs": 23.1,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "fb337c3959",
 "src": "{\"type\": \"dom\", \"url\": \"https://www.metacareers.com/jobsearch/?offices[0]=Hyderabad%2C%20India&offices[1]=Bangalore%2C%20India&offices[2]=Gurgaon%2C%20India&offices[3]=Mumbai%2C%20India&offices[4]=New%20Delhi%2C%20India\", \"assume_india\": true, \"max_more\": 10}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "OpenText",
@@ -5487,16 +5503,16 @@
 "careers_url": "https://opentext.com/careers",
 "note": null,
 "ok": true,
-"listed": 21,
+"listed": 20,
 "matched": 4,
-"secs": 0.2,
+"secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "fe1e6d27f4",
 "src": "{\"type\": \"phenom\", \"host\": \"careers.opentext.com\", \"refnum\": \"OPJOPEUS\", \"locale\": \"en_us\", \"india_value\": \"IND\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Razorpay",
@@ -5505,16 +5521,16 @@
 "careers_url": "https://razorpay.com/careers",
 "note": null,
 "ok": true,
-"listed": 16,
+"listed": 15,
 "matched": 1,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "e84e621aeb",
 "src": "{\"type\": \"greenhouse\", \"token\": \"razorpaysoftwareprivatelimited\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Wayfair",
@@ -5534,7 +5550,7 @@
 "matched": 0,
 "secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "00341f61e7",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"gapinc\"}",
 "health": "watch",
@@ -5548,16 +5564,16 @@
 "careers_url": "https://www.amazon.jobs/en/search?country=IND",
 "note": null,
 "ok": true,
-"listed": 2037,
-"matched": 500,
-"secs": 11.3,
+"listed": 2030,
+"matched": 502,
+"secs": 10.8,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "12d4eceedb",
 "src": "{\"type\": \"amazon\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "CoinDCX",
@@ -5572,13 +5588,17 @@
 "hyderabad_office": false,
 "careers_url": "https://nike.com/careers",
 "note": null,
-"ok": false,
-"error": "Blocked: HTTP 429 from https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/nke/jobs",
-"last_ok": "2026-12-08T07:53:41+00:00",
+"ok": true,
+"listed": 82,
+"matched": 57,
+"secs": 125.8,
+"via": "browser",
+"last_ok": "2026-12-08T09:53:49+00:00",
+"sig": "9a96f430fd",
 "src": "{\"type\": \"workday\", \"host\": \"nike.wd1.myworkdayjobs.com\", \"tenant\": \"nike\", \"site\": \"nke\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T07:53:41+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "EPAM Systems",
@@ -5589,9 +5609,9 @@
 "ok": true,
 "listed": 0,
 "matched": 0,
-"secs": 25.0,
+"secs": 25.5,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "a09f63fe05",
 "src": "{\"type\": \"dom\", \"url\": \"https://www.epam.com/careers/job-listings?country=India\", \"assume_india\": true}",
 "health": "watch",
@@ -5607,14 +5627,14 @@
 "ok": true,
 "listed": 1,
 "matched": 0,
-"secs": 16.0,
+"secs": 18.1,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "a6212bcdee",
 "src": "{\"type\": \"darwinbox\", \"host\": \"zepto.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Apple",
@@ -5623,16 +5643,16 @@
 "careers_url": "https://jobs.apple.com/en-in/search?location=india-INDC",
 "note": null,
 "ok": true,
-"listed": 180,
-"matched": 80,
-"secs": 3.3,
+"listed": 179,
+"matched": 79,
+"secs": 3.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "1eb035e0a4",
 "src": "{\"type\": \"apple\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "ValueLabs",
@@ -5643,14 +5663,14 @@
 "ok": true,
 "listed": 1,
 "matched": 0,
-"secs": 0.4,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "18dbe00c99",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"valuelabs\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "EY",
@@ -5660,15 +5680,15 @@
 "note": null,
 "ok": true,
 "listed": 1500,
-"matched": 95,
-"secs": 19.5,
+"matched": 96,
+"secs": 28.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "70cc532462",
 "src": "{\"type\": \"sf_rmk\", \"base\": \"https://careers.ey.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "NCR Voyix",
@@ -5676,13 +5696,17 @@
 "hyderabad_office": true,
 "careers_url": "https://ncrvoyix.com/careers",
 "note": null,
-"ok": false,
-"error": "Blocked: HTTP 429 from https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/jobs",
-"last_ok": "2026-12-08T07:53:41+00:00",
+"ok": true,
+"listed": 43,
+"matched": 34,
+"secs": 49.6,
+"via": "browser",
+"last_ok": "2026-12-08T09:53:49+00:00",
+"sig": "e358959813",
 "src": "{\"type\": \"workday\", \"host\": \"ncr.wd1.myworkdayjobs.com\", \"tenant\": \"ncr\", \"site\": \"ext_apac\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T07:53:41+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Visa",
@@ -5693,14 +5717,14 @@
 "ok": true,
 "listed": 94,
 "matched": 46,
-"secs": 78.1,
+"secs": 68.4,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "b6f0d6b674",
 "src": "{\"type\": \"workday\", \"host\": \"visa.wd5.myworkdayjobs.com\", \"tenant\": \"visa\", \"site\": \"Visa\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Dream11",
@@ -5725,14 +5749,14 @@
 "ok": true,
 "listed": 69,
 "matched": 16,
-"secs": 1.6,
+"secs": 2.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "27973aa0d6",
 "src": "{\"type\": \"sf_rmk\", \"base\": \"https://careers.capgemini.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Optum",
@@ -5743,14 +5767,14 @@
 "ok": true,
 "listed": 199,
 "matched": 115,
-"secs": 1.6,
+"secs": 1.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "e80a4f273b",
 "src": "{\"type\": \"talentbrew\", \"base\": \"https://careers.unitedhealthgroup.com\", \"facet\": {\"id\": \"1269750\", \"type\": 2, \"name\": \"India\"}}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Fractal",
@@ -5758,13 +5782,17 @@
 "hyderabad_office": true,
 "careers_url": "https://fractal.ai/careers",
 "note": null,
-"ok": false,
-"error": "Blocked: HTTP 429 from https://fractal.wd1.myworkdayjobs.com/wday/cxs/fractal/Careers/jobs",
-"last_ok": "2026-12-08T07:53:41+00:00",
+"ok": true,
+"listed": 68,
+"matched": 32,
+"secs": 56.5,
+"via": "browser",
+"last_ok": "2026-12-08T09:53:49+00:00",
+"sig": "83a588891d",
 "src": "{\"type\": \"workday\", \"host\": \"fractal.wd1.myworkdayjobs.com\", \"tenant\": \"fractal\", \"site\": \"Careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T07:53:41+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Expedia Group",
@@ -5777,12 +5805,12 @@
 "matched": 7,
 "secs": 0.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "ca05800acb",
 "src": "{\"type\": \"workday\", \"host\": \"expedia.wd108.myworkdayjobs.com\", \"tenant\": \"expedia\", \"site\": \"search\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Agoda",
@@ -5793,14 +5821,14 @@
 "ok": true,
 "listed": 302,
 "matched": 4,
-"secs": 0.7,
+"secs": 0.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4316689aed",
 "src": "{\"type\": \"greenhouse\", \"token\": \"agoda\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Upstox",
@@ -5811,14 +5839,14 @@
 "ok": true,
 "listed": 7,
 "matched": 1,
-"secs": 20.9,
+"secs": 14.9,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "a067fa1552",
 "src": "{\"type\": \"darwinbox\", \"host\": \"upstox.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Micron Technology",
@@ -5826,13 +5854,17 @@
 "hyderabad_office": true,
 "careers_url": "https://micron.com/careers",
 "note": null,
-"ok": false,
-"error": "Blocked: HTTP 429 from https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
-"last_ok": "2026-12-08T07:53:41+00:00",
+"ok": true,
+"listed": 319,
+"matched": 105,
+"secs": 117.3,
+"via": "browser",
+"last_ok": "2026-12-08T09:53:49+00:00",
+"sig": "05ba267e4e",
 "src": "{\"type\": \"workday\", \"host\": \"micron.wd1.myworkdayjobs.com\", \"tenant\": \"micron\", \"site\": \"External\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T07:53:41+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Confluent",
@@ -5850,14 +5882,14 @@
 "ok": true,
 "listed": 62,
 "matched": 14,
-"secs": 58.7,
+"secs": 59.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "dc6c3bee51",
 "src": "{\"type\": \"workday\", \"host\": \"adobe.wd5.myworkdayjobs.com\", \"tenant\": \"adobe\", \"site\": \"external_experienced\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Namma Yatri",
@@ -5875,14 +5907,14 @@
 "ok": true,
 "listed": 1,
 "matched": 0,
-"secs": 23.2,
+"secs": 19.8,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "45645f6cd5",
 "src": "{\"type\": \"workday\", \"host\": \"autodesk.wd1.myworkdayjobs.com\", \"tenant\": \"autodesk\", \"site\": \"Ext\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Infosys",
@@ -5895,12 +5927,12 @@
 "matched": 4,
 "secs": 0.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "07cf1643b8",
 "src": "{\"type\": \"infosys\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Meesho",
@@ -5911,14 +5943,14 @@
 "ok": true,
 "listed": 60,
 "matched": 6,
-"secs": 0.8,
+"secs": 2.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "555deb4703",
 "src": "{\"type\": \"lever\", \"slug\": \"meesho\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Paytm",
@@ -5927,16 +5959,16 @@
 "careers_url": "https://paytm.com/careers",
 "note": null,
 "ok": true,
-"listed": 188,
+"listed": 189,
 "matched": 11,
-"secs": 0.8,
+"secs": 6.5,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "c649ceca82",
 "src": "{\"type\": \"lever\", \"slug\": \"paytm\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Tata Consultancy Services",
@@ -5947,14 +5979,14 @@
 "ok": true,
 "listed": 2,
 "matched": 0,
-"secs": 20.1,
+"secs": 20.0,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "e787f30b80",
 "src": "{\"type\": \"dom\", \"url\": \"https://ibegin.tcsapps.com/candidate/?geography=IN&language=EN\", \"assume_india\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Swiggy",
@@ -5965,14 +5997,14 @@
 "ok": true,
 "listed": 134,
 "matched": 2,
-"secs": 0.5,
+"secs": 0.6,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4fade9fb5e",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"swiggy\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Freshworks",
@@ -5983,14 +6015,14 @@
 "ok": true,
 "listed": 24,
 "matched": 7,
-"secs": 0.2,
+"secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "6bd9f18913",
 "src": "{\"type\": \"smartrecruiters\", \"id\": \"freshworks\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "LinkedIn",
@@ -6003,7 +6035,7 @@
 "matched": 0,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "0e08ee08ef",
 "src": "{\"type\": \"linkedin_company\", \"company_id\": \"1337\"}",
 "health": "healthy",
@@ -6017,16 +6049,16 @@
 "careers_url": "https://walmart.com/careers",
 "note": null,
 "ok": true,
-"listed": 180,
-"matched": 135,
-"secs": 82.4,
+"listed": 186,
+"matched": 134,
+"secs": 89.1,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "242263f882",
 "src": "{\"type\": \"workday\", \"host\": \"walmart.wd504.myworkdayjobs.com\", \"tenant\": \"walmart\", \"site\": \"WalmartExternal\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Coinbase",
@@ -6039,12 +6071,12 @@
 "matched": 6,
 "secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4c547e7d2d",
 "src": "{\"type\": \"greenhouse\", \"token\": \"coinbase\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Cognizant",
@@ -6053,16 +6085,16 @@
 "careers_url": "https://cognizant.com/careers",
 "note": null,
 "ok": true,
-"listed": 1288,
-"matched": 30,
-"secs": 12.4,
+"listed": 608,
+"matched": 4,
+"secs": 7.4,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "8a71c09fde",
 "src": "{\"type\": \"html_list\", \"url\": \"https://careers.cognizant.com/india-en/jobs?page={page}\", \"start\": 1, \"max_pages\": 180, \"link\": \"/jobs/\\\\d{8,}/\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Goldman Sachs",
@@ -6071,16 +6103,16 @@
 "careers_url": "https://higher.gs.com/results?LOCATION=Bengaluru|Hyderabad",
 "note": null,
 "ok": true,
-"listed": 142,
+"listed": 143,
 "matched": 33,
-"secs": 95.4,
+"secs": 98.2,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "f19acd75ef",
 "src": "{\"type\": \"dom\", \"url\": \"https://higher.gs.com/results?LOCATION=Bengaluru|Hyderabad|Mumbai|New%20Delhi&page=1&sort=POSTED_DATE\", \"page_param\": \"page\", \"max_pages\": 15, \"assume_india\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Deloitte",
@@ -6091,14 +6123,14 @@
 "ok": true,
 "listed": 140,
 "matched": 8,
-"secs": 22.5,
+"secs": 19.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d746acebaa",
 "src": "{\"type\": \"avature\", \"base\": \"https://usijobs.deloitte.com/en_US/careersUSI\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Epiq",
@@ -6111,12 +6143,12 @@
 "matched": 4,
 "secs": 1.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "2ba9ca433c",
 "src": "{\"type\": \"workday\", \"host\": \"epiqsystems.wd503.myworkdayjobs.com\", \"tenant\": \"epiqsystems\", \"site\": \"Epiq_Careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Qualcomm",
@@ -6125,16 +6157,16 @@
 "careers_url": "https://qualcomm.com/careers",
 "note": null,
 "ok": true,
-"listed": 530,
-"matched": 166,
-"secs": 98.4,
+"listed": 537,
+"matched": 169,
+"secs": 96.3,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d7e4613db8",
 "src": "{\"type\": \"eightfold\", \"host\": \"careers.qualcomm.com\", \"domain\": \"qualcomm.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "JUSPAY",
@@ -6152,14 +6184,14 @@
 "ok": true,
 "listed": 611,
 "matched": 6,
-"secs": 8.0,
+"secs": 7.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "f947729af2",
 "src": "{\"type\": \"talentbrew\", \"base\": \"https://jobs.intuit.com\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Arcesium",
@@ -6172,12 +6204,12 @@
 "matched": 2,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d52cb75858",
 "src": "{\"type\": \"greenhouse\", \"token\": \"arcesiumllc\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Hewlett Packard Enterprise",
@@ -6185,13 +6217,9 @@
 "hyderabad_office": true,
 "careers_url": "https://hpe.com/careers",
 "note": null,
-"ok": true,
-"listed": 295,
-"matched": 147,
-"secs": 82.5,
-"via": "browser",
+"ok": false,
+"error": "Blocked: HTTP 429 from https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs",
 "last_ok": "2026-12-08T08:53:39+00:00",
-"sig": "87c6f29cce",
 "src": "{\"type\": \"workday\", \"host\": \"hpe.wd5.myworkdayjobs.com\", \"tenant\": \"hpe\", \"site\": \"Jobsathpe\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
@@ -6206,14 +6234,14 @@
 "ok": true,
 "listed": 10,
 "matched": 0,
-"secs": 16.9,
+"secs": 16.6,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "49bc8f2356",
 "src": "{\"type\": \"darwinbox\", \"host\": \"timesinternet.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Uber",
@@ -6221,13 +6249,17 @@
 "hyderabad_office": true,
 "careers_url": "https://jobs.uber.com/en/jobs/",
 "note": null,
-"ok": false,
-"error": "Blocked: HTTP 429 from https://jobs.uber.com/api/jobs/search/?page=1",
-"last_ok": "2026-12-08T07:53:41+00:00",
+"ok": true,
+"listed": 45,
+"matched": 11,
+"secs": 14.6,
+"via": "http",
+"last_ok": "2026-12-08T09:53:49+00:00",
+"sig": "be52c87b7b",
 "src": "{\"type\": \"uber\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T07:53:41+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Salesforce",
@@ -6240,12 +6272,12 @@
 "matched": 5,
 "secs": 3.5,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "31762e266f",
 "src": "{\"type\": \"workday\", \"host\": \"salesforce.wd12.myworkdayjobs.com\", \"tenant\": \"salesforce\", \"site\": \"External_Career_Site\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "ServiceNow",
@@ -6254,16 +6286,16 @@
 "careers_url": "https://servicenow.com/careers",
 "note": null,
 "ok": true,
-"listed": 927,
+"listed": 930,
 "matched": 32,
-"secs": 8.9,
+"secs": 21.0,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "f770b15b5b",
 "src": "{\"type\": \"html_list\", \"url\": \"https://careers.servicenow.com/jobs/?page={page}\", \"start\": 1, \"max_pages\": 60, \"link\": \"/jobs/jbr\\\\d+/\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Google",
@@ -6274,14 +6306,14 @@
 "ok": true,
 "listed": 236,
 "matched": 99,
-"secs": 2.7,
+"secs": 2.9,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "c7d5320f55",
 "src": "{\"type\": \"google\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Atlassian",
@@ -6294,12 +6326,12 @@
 "matched": 13,
 "secs": 0.3,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "29cb2bb3dd",
 "src": "{\"type\": \"atlassian\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Zeta",
@@ -6310,14 +6342,14 @@
 "ok": true,
 "listed": 37,
 "matched": 11,
-"secs": 0.7,
+"secs": 0.2,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "85c6f1c338",
 "src": "{\"type\": \"lever\", \"slug\": \"zeta\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Microsoft",
@@ -6326,16 +6358,16 @@
 "careers_url": "https://apply.careers.microsoft.com/careers?location=India",
 "note": null,
 "ok": true,
-"listed": 188,
-"matched": 92,
-"secs": 72.6,
+"listed": 189,
+"matched": 93,
+"secs": 67.2,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "b9cca70264",
 "src": "{\"type\": \"eightfold\", \"host\": \"apply.careers.microsoft.com\", \"domain\": \"microsoft.com\", \"browser\": true}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "Glance",
@@ -6348,12 +6380,12 @@
 "matched": 7,
 "secs": 0.1,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "d724999a6d",
 "src": "{\"type\": \"greenhouse\", \"token\": \"glance\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "ShareChat",
@@ -6364,14 +6396,14 @@
 "ok": true,
 "listed": 3,
 "matched": 3,
-"secs": 2.1,
+"secs": 1.8,
 "via": "http",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "4c8849d5f2",
 "src": "{\"type\": \"api\", \"url\": \"https://sharechat.com/api/careersList?limit=100\", \"method\": \"GET\", \"items_path\": [\"data\", \"careersList\", 0, \"data\"], \"fields\": {\"title\": \"designation\", \"id\": \"requisitionId\"}, \"headers\": {\"accept\": \"application/json\", \"content-type\": \"application/json\"}, \"page_url\": \"https://sharechat.com/careers\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "MoEngage",
@@ -6384,12 +6416,12 @@
 "matched": 8,
 "secs": 23.4,
 "via": "browser",
-"last_ok": "2026-12-08T08:53:39+00:00",
+"last_ok": "2026-12-08T09:53:49+00:00",
 "sig": "2ecd461e7c",
 "src": "{\"type\": \"darwinbox\", \"host\": \"moengage.darwinbox.in\"}",
 "health": "healthy",
 "health_since": "2026-12-06T17:24:41+00:00",
-"last_listed_at": "2026-12-08T08:53:39+00:00"
+"last_listed_at": "2026-12-08T09:53:49+00:00"
 },
 {
 "name": "CleverTap",
