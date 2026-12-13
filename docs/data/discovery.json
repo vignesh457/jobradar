@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T17:24:31+00:00",
- "tracked": 328,
+ "generated_at": "2026-12-13T16:54:11+00:00",
+ "tracked": 330,
  "total": 419,
  "results": [
   {
@@ -340,7 +340,7 @@
    "unsupported": null,
    "careers_url": "https://clevertap.com/careers/",
    "notes": [
-    "darwinbox found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at U"
+    "darwinbox found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at U"
    ],
    "name": "CleverTap"
   },
@@ -368,8 +368,44 @@
    "name": "Cloudera"
   },
   {
-   "source": null,
-   "unsupported": null,
+   "source": {
+    "type": "api",
+    "url": "https://codebasics.io/callback/data/home-portfolios",
+    "method": "POST",
+    "items_path": [
+     "data",
+     "portfolios"
+    ],
+    "fields": {
+     "title": "position",
+     "id": "id"
+    },
+    "headers": {
+     "x-requested-with": "XMLHttpRequest",
+     "accept": "application/json, text/javascript, */*; q=0.01"
+    },
+    "page_url": "https://codebasics.io/",
+    "sample_titles": [
+     "Data Scientist",
+     "Data Engineer",
+     "AI Engineer",
+     "Strategy & Operations"
+    ],
+    "found_count": 4,
+    "browser": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 4,
+    "india": 0,
+    "via": "browser",
+    "sample": [
+     "Data Scientist",
+     "Data Engineer",
+     "AI Engineer"
+    ]
+   },
+   "via": "browser",
    "careers_url": "https://codebasics.io/",
    "notes": [],
    "name": "Codebasics"
@@ -727,7 +763,7 @@
    "unsupported": null,
    "careers_url": "https://www.dreamsports.group/lifeatdreamsports",
    "notes": [
-    "lever found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at U"
+    "lever found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at U"
    ],
    "name": "Dream11"
   },
@@ -1175,9 +1211,43 @@
    "name": "Gupshup"
   },
   {
-   "source": null,
-   "unsupported": null,
-   "careers_url": "https://www.habuild.in/careers",
+   "source": {
+    "type": "api",
+    "url": "https://habuild.keka.com/careers/api/embedjobs/default/active/8fb09d9a-b5b3-4af5-982e-11f428ef164a",
+    "method": "GET",
+    "items_path": [],
+    "fields": {
+     "title": "title",
+     "id": "id",
+     "location": "jobLocations",
+     "desc": "description",
+     "exp_text": "experience"
+    },
+    "headers": {},
+    "page_url": "https://habuild.keka.com/careers",
+    "url_template": "https://habuild.keka.com/careers/jobdetails/{id}",
+    "sample_titles": [
+     "Technical Recruiter",
+     "Product Manager",
+     "Product Intern",
+     "Junior Accountant",
+     "Brand & Performance Copywriter - Meta-Ads"
+    ],
+    "found_count": 11
+   },
+   "verify": {
+    "ok": true,
+    "total": 11,
+    "india": 11,
+    "via": "http",
+    "sample": [
+     "Technical Recruiter",
+     "Product Manager",
+     "Product Intern"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://habuild.keka.com/careers",
    "notes": [],
    "name": "Habuild"
   },
@@ -1509,7 +1579,7 @@
   {
    "source": null,
    "unsupported": null,
-   "careers_url": "https://erikkulu.com",
+   "careers_url": "https://erikkulu.com/",
    "notes": [],
    "name": "Kulu"
   },
@@ -2032,7 +2102,7 @@
    "unsupported": null,
    "careers_url": "https://careers.procore.com/",
    "notes": [
-    "suggested workday didn't work: HTTPError: HTTP 422 from https://procore.wd1.myworkdayjobs.com/wday/cxs/procore/External/jobs"
+    "suggested workday didn't work: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at U"
    ],
    "name": "Procore Technologies"
   },
@@ -2304,7 +2374,7 @@
   {
    "source": null,
    "unsupported": null,
-   "careers_url": "https://shopdeck.com?utm_campaign=Invalid%20Web%20Prefix%20for%20Seller&utm_medium=weberror&utm_source=careers.shopdeck.com&utm_content=%7B%22headers%22:%7B%22connection%22:%22upgrade%22,%22host%22:%22careers.shopdeck.com%22,%22x-nginx-proxy%22:%22true%22,%22x-real-ip%22:%2220.246.55.5%22,%22x-forwarded-for%22:%2220.246.55.5%22,%22x-forwarded-proto%22:%22https%22,%22x-wm-forwarded-proto%22:%22https%22,%22user-agent%22:%22Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0.0.0%20Safari/537.36%22,%22accept-encoding%22:%22gzip,%20deflate%22,%22accept%22:%22text/html,application/json;q=0.9,*/*;q=0.8%22,%22accept-language%22:%22en-US,en;q=0.9%22%7D,%22additionalHeaders%22:%7B%22wm_visitor_id%22:%22e86ecaabf5db443d82977a6d842bab34%22,%22wm_lang%22:%22en%22,%22wm_platform%22:%22web%22,%22wm_device_type%22:%22desktop%22,%22wm_seller_website%22:%22careers.shopdeck.com%22,%22wm_viewport%22:%22desktop%22%7D%7D",
+   "careers_url": "https://shopdeck.com/?utm_campaign=Invalid%20Web%20Prefix%20for%20Seller&utm_medium=weberror&utm_source=careers.shopdeck.com&utm_content=%7B%22headers%22:%7B%22connection%22:%22upgrade%22,%22host%22:%22careers.shopdeck.com%22,%22x-nginx-proxy%22:%22true%22,%22x-real-ip%22:%2220.246.55.5%22,%22x-forwarded-for%22:%2220.246.55.5%22,%22x-forwarded-proto%22:%22https%22,%22x-wm-forwarded-proto%22:%22https%22,%22user-agent%22:%22Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0.0.0%20Safari/537.36%22,%22accept-encoding%22:%22gzip,%20deflate%22,%22accept%22:%22text/html,application/json;q=0.9,*/*;q=0.8%22,%22accept-language%22:%22en-US,en;q=0.9%22%7D,%22additionalHeaders%22:%7B%22wm_visitor_id%22:%22e86ecaabf5db443d82977a6d842bab34%22,%22wm_lang%22:%22en%22,%22wm_platform%22:%22web%22,%22wm_device_type%22:%22desktop%22,%22wm_seller_website%22:%22careers.shopdeck.com%22,%22wm_viewport%22:%22desktop%22%7D%7D",
    "notes": [],
    "name": "ShopDeck"
   },
@@ -2836,7 +2906,7 @@
    "unsupported": null,
    "careers_url": null,
    "notes": [
-    "suggested greenhouse didn't work: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:370:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at U",
+    "suggested greenhouse didn't work: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at U",
     "suggested workday didn't work: Blocked: HTTP 401 from https://wayfair.wd1.myworkdayjobs.com/wday/cxs/wayfair/Wayfair_Careers/jobs"
    ],
    "name": "Wayfair"
