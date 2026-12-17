@@ -233,6 +233,8 @@ def zwayam_list(src, company):
                 pass
             slug = s.get("jobUrl")
             url = f"{base}/jobview/{slug}" if slug else base
+            if slug and src.get("url_id"):          # e.g. Persistent: /jobview/<slug>?id=<id>
+                url += f"?id={jid}"
             locs = [s.get("locationSeparatedbySlash") or s.get("location") or s.get("city") or ""]
             out.append(job(jid, s.get("jobTitle"), url, locs, posted=s.get("createdDate"), exp=exp))
         if not new or not d.get("hasMoreData"):
@@ -266,4 +268,75 @@ def hibob_list(src, company):
         desc = " ".join(html_to_text(x.get(k)) for k in ("description", "responsibilities", "requirements") if x.get(k))
         out.append(job(x.get("id"), x.get("title"), f"{base.rstrip('/')}/jobs/{x.get('id')}", [l for l in locs if l],
                        posted=x.get("publishedAt"), desc=desc or None))
+    return out
+
+
+# ---------- TurboHire (Flipkart, Cleartrip, ...: <org>.turbohire.co/careerpage/<orgId>) ----------
+def turbohire_list(src, company):
+    """GET /api/token/noauth (anonymous token) -> POST /api/careerpagev2/jobids (all ids)
+    -> POST /api/careerpagev2/publicjobsbyids in batches. Verified live on Flipkart, Dec 2026."""
+    import json as _json
+    api = src.get("api", "https://thapi.azurewebsites.net")
+    org, page_type = src["org"], str(src.get("page_type", 0))
+    tok = get_json(f"{api}/api/token/noauth").get("access_token")
+    if not tok:
+        raise RuntimeError("TurboHire gave no access token")
+    h = {"Authorization": f"Bearer {tok}"}
+    ids = post_json(f"{api}/api/careerpagev2/jobids", {
+        "Filter": None, "ResumeId": "00000000-0000-0000-0000-000000000000", "OrgId": org, "PageType": page_type,
+        "Skip": 0, "Top": 1000, "SortByScore": False, "IsQnA": False, "UseCache": False}, headers=h).get("JobIds") or []
+    out, host = [], src.get("host") or "app.turbohire.co"
+    client = (src.get("client") or "").lower()
+    for i in range(0, len(ids), 50):
+        check_stop()
+        d = post_json(f"{api}/api/careerpagev2/publicjobsbyids?orgId={org}&pageType={page_type}",
+                      {"JobIds": ids[i:i + 50]}, headers=h)
+        for x in d.get("Result") or []:
+            if client and client not in str(x.get("ClientName") or "").lower():
+                continue
+            locs = []
+            try:
+                locs = [l.get("Address") or "" for l in _json.loads(x.get("Location") or "[]")]
+            except (ValueError, TypeError, AttributeError):
+                locs = [str(x.get("Location") or "")]
+            exp = None
+            e = x.get("Experience") or {}
+            if e.get("Min") is not None:
+                exp = (float(e["Min"]), float(e["Max"]) if e.get("Max") is not None else None)
+            from urllib.parse import quote
+            url = f"https://{host}/job/publicjobs/{quote(str(x.get('JobIdObfuscated') or x['JobId']), safe='')}"
+            out.append(job(x["JobId"], x.get("JobTitle"), url, locs, posted=x.get("PublishedDate"),
+                           desc=html_to_text(x.get("JobDescV2")) or None, exp=exp))
+    return out
+
+
+# ---------- spire2grow (Myntra: jobs.myntra.com is a Flutter app; its data comes from io.spire2grow.com) ----------
+def spire2grow_list(src, company):
+    """GET io.spire2grow.com/ies/v1/p/requisition/_search?page=N&size=100 with header workspaceId."""
+    api = src.get("api", "https://io.spire2grow.com/ies/v1/p")
+    h = {"workspaceId": src["workspace"]}
+    out, seen = [], set()
+    for page in range(1, 30):
+        check_stop()
+        d = get_json(f"{api}/requisition/_search?page={page}&size=100&selectedSortOrder=desc&selectedSortField=postedOn",
+                     headers=h)
+        items = d.get("entities") or []
+        new = 0
+        for x in items:
+            jid = x.get("displayId") or x.get("id")
+            if not jid or jid in seen:
+                continue
+            seen.add(jid)
+            new += 1
+            locs = [l.get("fqLocationName") or ", ".join(filter(None, [l.get("city"), l.get("country")]))
+                    for l in x.get("jobLocation") or []]
+            exp = None
+            m = x.get("requiredExperienceInMonths") or {}
+            if m.get("from") is not None:
+                exp = (round(float(m["from"]) / 12, 1), round(float(m["to"]) / 12, 1) if m.get("to") is not None else None)
+            posted = (x.get("jobPosting") or {}).get("startDate") or x.get("createdOn")
+            out.append(job(jid, x.get("jobTitle"), f"https://{src['domain']}/jobs/{jid}", locs, posted=posted,
+                           desc=html_to_text(x.get("jobDescription")) or None, exp=exp))
+        if not new or len(seen) >= (d.get("total") or 0):
+            break
     return out

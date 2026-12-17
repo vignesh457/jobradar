@@ -1,8 +1,53 @@
 # Job Radar
 
-Checks the careers sites of your ~420 target companies every 3 hours and shows new India software jobs on one
+Checks the careers sites of your ~510 target companies every hour and shows new India software jobs on one
 dashboard, ranked by how well they fit your resume. It reads the same job lists the companies' own careers pages
 load, so a job shows up here as soon as it's posted.
+
+## What's new in v2.6 (Dec 17): 91 more Hyderabad companies + hackathons and hiring challenges
+
+**More companies.** 91 Hyderabad companies that weren't on the list yet (65 GCCs, 9 product companies,
+9 startups, 8 IT services firms). Each has `group:` set (GCC / product company / startup / IT services).
+- 10 were checked by hand and already have a working source (`manual: true`): Zenoti, Cohere Health, Nasuni,
+  Astera Labs, Model N, Sonatype, Gainsight, Fidelity, Northern Trust, Vanguard.
+- 28 have a likely careers system under `try:` (mostly Workday). Discovery tests those first and keeps one only
+  if it lists India jobs.
+- The other 53 have a careers page and domain; discovery finds their source.
+Discovery runs on GitHub by itself when `config/companies.yaml` is pushed, so no extra step is needed.
+
+**Hackathons & challenges tab.** `scripts/fetch_events.py` collects open events every 3 hours into
+`docs/data/events.json`:
+- Unstop: hackathons and hiring challenges (non-tech case competitions are left out)
+- HackerEarth, Devfolio, Hack2skill, Devpost (online only, or in India)
+- CodeChef, Codeforces, LeetCode coding contests (good practice for online coding rounds)
+
+The dashboard tab can show hiring challenges, hackathons and contests. Filters: online / Hyderabad,
+"open to graduates / freshers" (on by default, so student-only events are hidden), and "companies you track".
+Hiring challenges and events that offer interviews (PPI / PPO) come first; events from companies on your list are
+starred and sorted to the top. Closed events drop off by themselves.
+To refresh by hand: `python scripts/fetch_events.py --force`.
+
+## What's new in v2.5 (Dec 17): fixes from the first health report
+
+The first week of health data (120 runs) flagged 96 of 330 companies. What was wrong, and what changed:
+
+- **Stuck in the slow browser.** One refused request used to send a company to the browser *for good*. 48 Workday
+  companies were stuck there; the big ones (Cisco, Barclays, GE Vernova, Hitachi) ran out of time every run. Now a
+  refusal means "browser for 24 hours", then a plain request is tried again. `429 Too Many Requests` is answered by
+  waiting a few seconds instead of switching to the browser.
+- **"Failed to fetch" in the browser** (DBS, eBay, Palo Alto, Arctic Wolf, Clario): the browser opened the company's
+  own site and then called the Workday API on another site, which refuses cross-site calls. It now opens the API's site.
+- **Moved careers sites**, fixed by hand after checking each one live: Flipkart (TurboHire, new connector), Myntra
+  (spire2grow, new connector), Persistent and Livspace (Zwayam), Verizon (its own API), ThoughtSpot (Rippling),
+  Autodesk (Eightfold), American Express (new Oracle site), Providence India (careers.providence.in), Acko (Kula),
+  Omnissa (Workday), Moneyview, Tanla, NxtWave, GlobalLogic (browser), Teachmint (locations).
+- **Clearer health report.** "Lists jobs but never a match" is now split into *no India jobs* (often a wrong job board)
+  and *India jobs, none for your roles* (usually fine), each with example titles. Companies checked by hand that simply
+  have nothing for you are marked `quiet: <reason>` in `companies.yaml` and no longer flagged (errors still are).
+- Highspot (merged into Seismic) and Cleartrip (posts on Flipkart's page) are no longer tracked; `skip_discovery: true`
+  stops the weekly discovery from guessing a source for them.
+- Bot-protected sites that can't be read automatically even in a normal browser are noted in `companies.yaml`:
+  EPAM (Cloudflare check), MathWorks (Access Denied), Teradata (its own search errors out).
 
 ## What's new in v2.4: source health (is the tool working?)
 
@@ -151,8 +196,34 @@ from the first run.
 3. **Settings → Actions → General → Workflow permissions → Read and write permissions** → Save.
 4. **Settings → Pages** → Deploy from a branch → `main` / `/docs` → Save.
 5. **Actions → Discover career sites → Run workflow** (mode `retry`). The first run takes 1–2 hours, because it
-   opens hundreds of careers sites. After that, **Update jobs** runs every 3 hours by itself.
+   opens hundreds of careers sites. After that, **Update jobs** runs every hour by itself (see the next section).
 6. Dashboard: `https://<your-username>.github.io/job-radar/`
+7. **Set up the hourly timer** (next section). GitHub's own timer often skips runs on new repos.
+
+## Hourly timer (cron-job.org)
+
+GitHub's built-in schedule is best effort: on new repos it often skips runs for hours. So an outside timer presses
+**Run workflow** every hour, and GitHub's own schedule stays as a backup.
+
+1. **GitHub key:** profile photo → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** →
+   Generate new token. Name `jobradar-timer`, longest expiry, *Only select repositories* → this repo,
+   Permissions → **Actions: Read and write**. Copy the token.
+2. **cron-job.org** → Create cronjob:
+   - URL: `https://api.github.com/repos/<your-username>/<repo>/actions/workflows/update-jobs.yml/dispatches`
+   - Schedule: Custom → minute **23**, hours **6 to 22**, every day, time zone Asia/Kolkata (6:23 AM to 10:23 PM)
+   - Advanced → Request method **POST**, headers
+     `Accept: application/vnd.github+json`, `Authorization: Bearer <token>`,
+     `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`
+   - Request body: `{"ref":"main","inputs":{"timer":"true"}}`
+   - **Test run** should return 204.
+
+**Nothing runs at night** (11 PM to 6 AM IST). Jobs posted overnight are picked up by the first morning run.
+
+**No double runs:** every automatic run (the outside timer, or GitHub's backup at :53 IST, 6:53 AM to 10:53 PM) first checks when the jobs
+were last updated, and skips itself in a few seconds if that was under 45 minutes ago. Skipped runs show the
+`update` job as skipped, with the reason in the run summary. So the careers sites get at most about one visit an
+hour, whichever timer fires. Clicking **Run workflow** yourself (box unticked) always runs. Two runs never overlap
+either: a run that starts while another is going waits for it to finish first.
 
 Already set up v1? Upload the new files over the old ones (keep your `config/companies.yaml` if you edited it,
 **but take the new one** if you didn't, since it has live-verified sources), then run **Discover career sites** with mode `retry`.
@@ -199,6 +270,7 @@ New matching jobs (not senior, ≤ 3 yrs or experience not stated) are sent in f
 | `config/profile.yaml` | which titles count, what's "senior", and your skills. Edit freely |
 | `scripts/discover.py` | finds each company's source (search, careers systems, browser network sniffing) |
 | `scripts/fetch_jobs.py` | fetches, filters, scores, and writes `docs/data/jobs.json` + `status.json` |
+| `scripts/fetch_events.py` | hackathons, hiring challenges and coding contests → `docs/data/events.json` |
 | `scripts/browser.py`, `scripts/sniff.py` | the headless browser and the network-traffic analysis |
 | `scripts/connectors/` | Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Eightfold, Oracle, SuccessFactors, Phenom, TalentBrew, Amazon, Google, Apple, Uber, Infosys, plus the learned `api` / `dom` sources |
 | `docs/index.html` | the dashboard |

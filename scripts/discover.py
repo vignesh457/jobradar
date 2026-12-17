@@ -425,6 +425,7 @@ def save_companies(companies):
     with open(tmp, "w", encoding="utf-8") as f:
         f.write("# Your target companies. 'source' = where jobs are read from (found by discover.py or set by hand).\n")
         f.write("# Add 'manual: true' inside a source you set by hand so discovery never changes it.\n")
+        f.write("# 'quiet: <reason>' = checked by hand, the company simply has nothing for you now (health won't flag it).\n")
         yaml.safe_dump(companies, f, sort_keys=False, allow_unicode=True, width=220)
     os.replace(tmp, COMPANIES)
 
@@ -453,6 +454,8 @@ def main():
                 todo.append(c)
             continue
         if src.get("manual") and not args.verify:
+            continue
+        if c.get("skip_discovery"):          # checked by hand: nothing to find (merged company, referral-only, ...)
             continue
         if src.get("type") in REGISTRY:
             if args.all or args.verify:

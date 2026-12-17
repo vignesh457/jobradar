@@ -1,6 +1,6 @@
 """Workday: the JSON API every *.myworkdayjobs.com careers site uses (verified live on NVIDIA, Dec 2026)."""
 import re
-from common import post_json, get_json, job, html_to_text, INDIA_PLACES, check_stop
+from common import post_json, get_json, job, html_to_text, INDIA_PLACES, check_stop, is_india
 
 PAGE = 20
 MAX_JOBS = 2000
@@ -34,7 +34,7 @@ def india_facets(facets):
             continue
         if d == "india":
             exact.setdefault(param, []).append(v["id"])
-        elif "location" in param.lower() and any(p in d for p in INDIA_PLACES):
+        elif "location" in param.lower() and is_india([d]):    # not "Indianapolis, Indiana"
             cities.setdefault(param, []).append(v["id"])
     if exact:
         # one country facet is enough (prefer a country/hierarchy one over a plain 'locations' one)
@@ -69,7 +69,7 @@ def workday_list(src, company):
         if not path:
             continue
         locs = [p.get("locationsText") or ""]
-        if applied and not any(x in locs[0].lower() for x in INDIA_PLACES):
+        if applied and not is_india(locs):
             locs.append("India")  # results were filtered to India ("2 Locations" etc.)
         rid = (p.get("bulletFields") or [path])[0]
         out.append(job(rid, p.get("title"), site_url + path, locs, posted=p.get("postedOn"), ref=path))

@@ -92,3 +92,17 @@ def test_sniff_learns_api_and_dom(site):
         assert {j["title"] for j in jobs} >= {"Software Engineer", "Backend Developer"} and common.is_india(jobs[0]["locations"])
     finally:
         b.close()
+
+
+def test_browser_fetch_moves_to_the_api_site_when_cross_site_calls_fail(site):
+    """Like DBS / eBay on Workday: the careers page is on one site, the job API on another without CORS.
+    The browser must read the API from a page on the API's own site instead of failing with 'Failed to fetch'."""
+    import common
+    common.STOP.clear()
+    other = site.replace("127.0.0.1", "localhost")          # a different origin, same server (no CORS headers)
+    b = browser.BrowserBridge(workers=1)
+    try:
+        r = b.fetch(other + "/api/careers/search?page=1&size=3&country=IN", origin=site + "/careers")
+        assert r["status"] == 200 and len(json.loads(r["text"])["payload"]["jobs"]) == 3
+    finally:
+        b.close()

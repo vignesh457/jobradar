@@ -215,11 +215,29 @@ class BrowserBridge:
             } finally { clearTimeout(t); }
         }"""
         last = None
-        for attempt in range(3):     # the page may still be redirecting (e.g. Microsoft adds ?pid=...): wait and retry
+        own = re.match(r"https?://[^/]+", url).group(0)
+        for attempt in range(4):     # the page may still be redirecting (e.g. Microsoft adds ?pid=...): wait and retry
             try:
-                return page.evaluate(js, [url, method, headers, body, MAX_BODY])
+                res = page.evaluate(js, [url, method, headers, body, MAX_BODY])
+                # AWS WAF / bot "challenge" pages answer 202/405 to a script but let a real page load through:
+                # open the address once like a person would (the challenge runs and sets a cookie), then ask again.
+                if (res.get("status") in (202, 405) and method == "GET" and attempt < 2
+                        and re.search(r"awswaf|challenge|captcha|<html", res.get("text") or "", re.I)):
+                    try:
+                        page.goto(url, wait_until="domcontentloaded", timeout=30000)
+                        self._settle(page, 8000)
+                    except Exception:
+                        pass
+                    continue
+                return res
             except Exception as e:
                 last = e
+                if re.search(r"Failed to fetch|NetworkError|CORS", str(e), re.I) and \
+                        re.match(r"https?://[^/]+", page.url or "") and not (page.url or "").startswith(own):
+                    # the careers page lives on another site than its job API, and that API refuses
+                    # cross-site calls: read the API from a page on its own site instead
+                    page = self._origin_page(browser, cache, own + "/")
+                    continue
                 if not re.search(r"context was destroyed|navigation|Target closed|frame was detached", str(e), re.I):
                     raise
                 try:
@@ -227,7 +245,9 @@ class BrowserBridge:
                 except Exception:
                     pass
                 page.wait_for_timeout(1500)
-        raise last
+        if last:
+            raise last
+        return res
 
     NOISE = re.compile(r"google-analytics|googletagmanager|doubleclick|facebook|hotjar|segment\.(io|com)|mixpanel|clarity\.ms|"
                        r"newrelic|nr-data|sentry|datadog|optimizely|cookielaw|onetrust|linkedin\.com/(px|collect)|bing\.com|"

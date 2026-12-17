@@ -42,8 +42,8 @@ def main():
     now = hl.get("generated_at")
     cos = yaml.safe_load(open(os.path.join(ROOT, "config", "companies.yaml"), encoding="utf-8")) or []
     by = {c["name"]: c for c in cos}
-    for rec in hl["companies"].values():
-        rec["verdict"] = health.classify(rec, now)         # re-judge with --days
+    for name, rec in hl["companies"].items():
+        rec["verdict"] = health.quiet_verdict(health.classify(rec, now), by.get(name))   # re-judge with --days
 
     groups = {k: [] for k in health.LABELS}
     for name, rec in sorted(hl["companies"].items()):
@@ -53,11 +53,15 @@ def main():
     span = health._days(runs[0]["at"], runs[-1]["at"]) if runs else 0
     total = sum(len(v) for v in groups.values())
     look = sum(len(groups[k]) for k in health.NEEDS_LOOK)
+    broken = sum(len(groups[k]) for k in health.BROKEN)
 
     L = [f"# Job Radar health report ({(now or '')[:16].replace('T', ' ')} UTC)", "",
          f"Data from {len(runs)} fetch runs over {span:.1f} days. Companies are flagged after {args.days:g} days.", "",
-         f"**{total} companies tracked: {len(groups['healthy'])} healthy, {look} need a look, "
-         f"{len(groups['watch'])} still being watched.**", ""]
+         f"**{total} companies tracked: {len(groups['healthy'])} healthy, {broken} look broken, "
+         f"{look - broken} list nothing for you (often fine), {len(groups['quiet'])} checked and quiet, "
+         f"{len(groups['watch'])} still being watched.**", "",
+         "Sections 1-3 are most likely fetching problems. Sections 4-5 list jobs, just none for you: "
+         "the example titles show whether that is real (sales/ops openings only) or a wrong job board.", ""]
     if runs:
         L += ["Recent runs (companies OK / read, jobs listed, matches):"]
         L += [f"- {r['at'][:16].replace('T', ' ')}: {r['ok']}/{r['companies']} OK, {r['listed']} listed, {r['matched']} matches"
@@ -84,10 +88,18 @@ def main():
             elif key == "went_silent":
                 extra = (f"listed up to {rec.get('max_listed')} jobs, 0 since "
                          f"{(rec.get('zero_since') or '')[:10]} ({health._days(rec.get('zero_since'), now):.1f} days)")
+            elif key == "no_india":
+                extra = f"lists {rec.get('last_listed')} jobs (max {rec.get('max_listed')}), none in India in {age:.1f} days"
             else:
-                extra = f"lists {rec.get('last_listed')} jobs (max {rec.get('max_listed')}), 0 matches in {age:.1f} days"
+                extra = (f"lists {rec.get('last_listed')} jobs, {rec.get('last_india', '?')} in India, "
+                         f"none for your roles in {age:.1f} days")
+            if rec.get("sample") and key in ("no_india", "no_matches"):
+                extra += f"; e.g. {' | '.join(rec['sample'][:4])}"
             L.append(line(name, rec, extra))
         L.append("")
+    if groups["quiet"]:
+        L += [f"## {health.LABELS['quiet']}: {len(groups['quiet'])}", "",
+              "; ".join(f"{n} ({(by.get(n) or {}).get('quiet')})" for n, _ in groups["quiet"]), ""]
     if look:
         L += ["---", "Claude: please re-check the sources above (the careers page may have moved to a new system)."]
     else:
@@ -97,7 +109,8 @@ def main():
     os.makedirs(DATA, exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
         f.write("\n".join(L) + "\n")
-    print(f"{total} companies tracked: {len(groups['healthy'])} healthy, {look} need a look, {len(groups['watch'])} watching.")
+    print(f"{total} companies tracked: {len(groups['healthy'])} healthy, {broken} look broken, "
+          f"{look - broken} list nothing for you, {len(groups['quiet'])} quiet, {len(groups['watch'])} watching.")
     for key in health.NEEDS_LOOK:
         if groups[key]:
             print(f"  {health.LABELS[key]}: {', '.join(n for n, _ in groups[key])}")

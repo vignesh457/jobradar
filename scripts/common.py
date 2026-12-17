@@ -126,6 +126,25 @@ def request(method, url, *, json=None, data=None, headers=None, timeout=None, ma
             h.setdefault("Content-Type", "application/json")
         r = bridge.fetch(url, method=method, headers=h, body=body, origin=origin)
         return Resp(r["status"], r.get("url") or url, r.get("headers"), r["text"].encode("utf-8"))
+    for attempt in range(3):
+        resp = _http(method, url, json, data, headers, timeout, max_bytes, allow_redirects)
+        # 429 = "slow down" (Workday & co. say this when many companies on the same host are read at once).
+        # Waiting a little works; jumping to the browser (the old behaviour) made those companies slow for good.
+        if resp.status_code != 429 or attempt == 2:
+            return resp
+        wait = 2 + attempt * 4
+        try:
+            wait = min(15, max(wait, float(resp.headers.get("Retry-After") or resp.headers.get("retry-after") or 0)))
+        except (TypeError, ValueError):
+            pass
+        for _ in range(int(wait * 4)):
+            if STOP.is_set():
+                raise KeyboardInterrupt("stopping")
+            time.sleep(0.25)
+    return resp
+
+
+def _http(method, url, json, data, headers, timeout, max_bytes, allow_redirects):
     deadline = time.monotonic() + (timeout or TOTAL_TIMEOUT)
     r = _session().request(method, url, json=json, data=data, headers=headers, stream=True,
                            timeout=(CONNECT_TIMEOUT, READ_TIMEOUT), allow_redirects=allow_redirects)

@@ -9,6 +9,8 @@ REGISTRY = {
     "workable": (s.workable_list, s.workable_detail),
     "darwinbox": (s.darwinbox_list, None),
     "zwayam": (s.zwayam_list, None),
+    "turbohire": (s.turbohire_list, None),
+    "spire2grow": (s.spire2grow_list, None),
     "jibe": (e.jibe_list, None),
     "ibm": (b.ibm_list, None),
     "sf_jobs": (e.sf_jobs_list, None),

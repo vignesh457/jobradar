@@ -298,7 +298,8 @@ def test_fetch_end_to_end(monkeypatch):
                 "- name: Broken\n  hyderabad_office: false\n  domain: broken.com\n  source: {type: lever, slug: broken}\n"
                 "- name: Walled\n  hyderabad_office: true\n  domain: walled.com\n  source: {type: eightfold, host: apply.walled.com, domain: walled.com}\n"
                 "- name: Manual Co\n  hyderabad_office: false\n  domain: manual.com\n")
-    for k, v in {"COMPANIES": cfg, "JOBS": os.path.join(tmp, "data", "jobs.json"), "STATUS": os.path.join(tmp, "data", "status.json")}.items():
+    for k, v in {"COMPANIES": cfg, "JOBS": os.path.join(tmp, "data", "jobs.json"), "STATUS": os.path.join(tmp, "data", "status.json"),
+                 "HEALTH": os.path.join(tmp, "data", "health.json")}.items():     # never touch the real docs/data
         monkeypatch.setattr(fj, k, v)
     monkeypatch.setattr(sys, "argv", ["fetch_jobs.py"])
     fb = FakeBridge()
@@ -633,3 +634,234 @@ def test_health_report_file(monkeypatch, tmp_path):
     health_report.main()
     rep = (data / "health_report.md").read_text()
     assert "Never returned any job: 1" in rep and "**Ghost** (Hyderabad)" in rep and '"token": "ghost"' in rep
+
+
+# ---------------- v2.5 (Dec 17): fixes from the first health report ----------------
+def test_turbohire_token_ids_then_details():
+    from connectors import REGISTRY
+    loc = json.dumps([{"Address": "Bangalore, Karnataka, India", "PlaceId": None}])
+    def details(u, b):
+        return Resp({"Total": len(b["JobIds"]), "Result": [
+            {"JobId": i, "JobIdObfuscated": f"ob/{i}", "JobTitle": f"SDE {i}", "Location": loc, "ClientName": "Flipkart",
+             "PublishedDate": "2026-12-14T04:44:12Z", "Experience": {"Min": 1, "Max": 3}, "JobDescV2": "<p>Java</p>"}
+            for i in b["JobIds"]]})
+    fs = use([(r"/api/token/noauth", lambda u, b: Resp({"access_token": "t", "expires_in": 3600})),
+              (r"/api/careerpagev2/jobids", lambda u, b: Resp({"JobIds": [f"id{i}" for i in range(60)], "TotalCount": 60})),
+              (r"/api/careerpagev2/publicjobsbyids", details)])
+    jobs = REGISTRY["turbohire"][0]({"type": "turbohire", "org": "org1", "host": "flipkart.turbohire.co"}, {"name": "Flipkart"})
+    assert len(jobs) == 60 and sum(1 for c in fs.calls if "publicjobsbyids" in c[1]) == 2      # batches of 50
+    j = jobs[0]
+    assert j["url"] == "https://flipkart.turbohire.co/job/publicjobs/ob%2Fid0" and common.is_india(j["locations"])
+    assert j["exp"] == (1.0, 3.0) and j["posted"] == "2026-12-14" and "Java" in j["desc"]
+    assert fs.calls[1][2]["OrgId"] == "org1"
+
+
+def test_spire2grow_myntra_shape():
+    from connectors import REGISTRY
+    def search(u, b):
+        page = int(re.search(r"page=(\d+)", u).group(1))
+        rows = [{"id": f"r{page}{i}", "displayId": f"{page}00{i}", "jobTitle": "Senior Software Engineer (Backend)",
+                 "requiredExperienceInMonths": {"from": 36, "to": 60},
+                 "jobLocation": [{"city": "Bangalore", "country": "India", "fqLocationName": "Bangalore, Karnataka, India"}],
+                 "jobPosting": {"startDate": 1797317359000}, "jobDescription": "<p>Go, Java</p>"} for i in range(3)]
+        return Resp({"entities": rows if page == 1 else [], "total": 3})
+    use([(r"io\.spire2grow\.com/ies/v1/p/requisition/_search", search)])
+    jobs = REGISTRY["spire2grow"][0]({"type": "spire2grow", "workspace": "MYNTRA-93as3", "domain": "jobs.myntra.com"}, {"name": "Myntra"})
+    assert len(jobs) == 3 and jobs[0]["url"] == "https://jobs.myntra.com/jobs/1000"
+    assert jobs[0]["exp"] == (3.0, 5.0) and common.is_india(jobs[0]["locations"]) and jobs[0]["posted"].startswith("2026")
+
+
+def test_429_waits_and_retries_instead_of_giving_up(monkeypatch):
+    n = {"c": 0}
+    def flaky(u, b):
+        n["c"] += 1
+        return Resp({"total": 1, "jobPostings": []}, status=429 if n["c"] == 1 else 200)
+    use([(r"/jobs$", flaky)])
+    monkeypatch.setattr(common.time, "sleep", lambda s: None)
+    assert common.post_json("https://x.wd1.myworkdayjobs.com/wday/cxs/x/y/jobs", {})["total"] == 1 and n["c"] == 2
+
+
+def test_workday_city_facets_skip_indiana():
+    from connectors.workday import india_facets
+    facets = [{"facetParameter": "locations", "values": [
+        {"descriptor": "Bangalore, India", "id": "b"}, {"descriptor": "Indianapolis, Indiana, US", "id": "x"},
+        {"descriptor": "Remote - Indiana, USA", "id": "y"}, {"descriptor": "Pune, India", "id": "p"}]}]
+    assert india_facets(facets) == {"locations": ["b", "p"]}
+
+
+def test_browser_hint_expires_and_origin_is_the_api_site(monkeypatch):
+    import fetch_jobs as fj
+    seen = []
+    def fake_run(c, existing, bridge, mode):
+        seen.append(mode)
+        return [common.job("1", "Software Engineer", "https://x/1", ["Hyderabad, India"])], []
+    monkeypatch.setattr(fj, "run_source", fake_run)
+    class B: available = True
+    c = {"name": "Cisco", "source": {"type": "workday", "host": "cisco.wd5.myworkdayjobs.com", "tenant": "cisco", "site": "Cisco_Careers"}}
+    old = (fj.dt.datetime.now(fj.dt.timezone.utc) - fj.dt.timedelta(hours=30)).isoformat()
+    new = (fj.dt.datetime.now(fj.dt.timezone.utc) - fj.dt.timedelta(hours=2)).isoformat()
+    r = fj.process_company(c, {}, B(), {"Cisco": {"via": "browser", "blocked_at": None}}, False)    # old hint, no block time
+    assert seen == ["http"] and r["via"] == "http" and r["india"] == 1 and r["sample"] == ["Software Engineer"]
+    seen.clear(); fj.process_company(c, {}, B(), {"Cisco": {"via": "browser", "blocked_at": old}}, False)
+    assert seen == ["http"]                                                    # refusal more than a day old: try plain again
+    seen.clear(); fj.process_company(c, {}, B(), {"Cisco": {"via": "browser", "blocked_at": new}}, False)
+    assert seen == ["browser"]                                                 # refused 2 hours ago: browser
+    assert fj._origin_for(c["source"], {"careers_url": "https://www.cisco.com/careers"}) == \
+        "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers"
+
+
+def test_plain_refusal_records_block_and_uses_browser(monkeypatch):
+    import fetch_jobs as fj
+    def fake_run(c, existing, bridge, mode):
+        if mode == "http":
+            raise common.Blocked("HTTP 403")
+        return [common.job("1", "Sales Manager", "https://x/1", ["Austin, TX"])], []
+    monkeypatch.setattr(fj, "run_source", fake_run)
+    class B: available = True
+    r = fj.process_company({"name": "X", "source": {"type": "api", "url": "https://x"}}, {}, B(), {}, False)
+    assert r["via"] == "browser" and r["blocked_at"] and r["india"] == 0 and r["sample"] == ["Sales Manager (Austin, TX)"]
+
+
+def test_health_no_india_vs_no_matches_and_quiet():
+    import health
+    T = lambda d: f"2026-12-{d:02d}T00:00:00+00:00"
+    sig = {"Abroad": "s", "SalesOnly": "s"}
+    hl = {}
+    for day in range(1, 10):
+        hl = health.update(hl, {"Abroad": {"ok": True, "listed": 30, "india": 0, "matched": 0, "sample": ["PM (London)"]},
+                                "SalesOnly": {"ok": True, "listed": 9, "india": 9, "matched": 0, "sample": ["Sales Manager"]}},
+                           sig, T(day))
+    v = {n: r["verdict"] for n, r in hl["companies"].items()}
+    assert v == {"Abroad": "no_india", "SalesOnly": "no_matches"}
+    assert hl["companies"]["SalesOnly"]["sample"] == ["Sales Manager"]
+    assert health.quiet_verdict("no_matches", {"quiet": "sales roles only"}) == "quiet"
+    assert health.quiet_verdict("failing", {"quiet": "sales roles only"}) == "failing"      # errors are never hidden
+
+
+def test_zwayam_url_id_and_oracle_job_base():
+    from connectors import REGISTRY
+    def search(u, b):
+        return Resp({"data": {"data": [{"_source": {"id": 7, "jobTitle": "Java Developer", "jobUrl": "java-dev-7",
+                                                     "locationSeparatedbySlash": "Pune, Maharashtra, India"}}], "hasMoreData": False}})
+    use([(r"public\.zwayam\.com/jobs/search", search)])
+    j = REGISTRY["zwayam"][0]({"domain": "careers.persistent.com", "company_id": "16344", "path": "", "url_id": True}, {"name": "P"})[0]
+    assert j["url"] == "https://careers.persistent.com/jobview/java-dev-7?id=7"
+    req = {"Id": "55", "Title": "Engineer II", "PrimaryLocation": "Gurgaon, India", "PrimaryLocationCountry": "IN"}
+    use([(r"recruitingCEJobRequisitions", lambda u, b: Resp({"items": [{"TotalJobsCount": 1, "requisitionList": [req],
+                                                                       "locationsFacet": [{"Id": 9, "Name": "India"}]}]}))])
+    j = REGISTRY["oracle_hcm"][0]({"host": "egug.fa.us2.oraclecloud.com", "site": "CX_1",
+                                   "job_base": "https://careers.americanexpress.com/en/sites/CX_1"}, {"name": "Amex"})[0]
+    assert j["url"] == "https://careers.americanexpress.com/en/sites/CX_1/job/55"
+
+
+def test_companies_yaml_dec17_fixes_are_valid():
+    import yaml
+    from connectors import REGISTRY
+    cos = {c["name"]: c for c in yaml.safe_load(open(os.path.join(os.path.dirname(__file__), "..", "config", "companies.yaml"), encoding="utf-8"))}
+    assert cos["Flipkart"]["source"]["type"] == "turbohire" and cos["Myntra"]["source"]["type"] == "spire2grow"
+    assert cos["Highspot"].get("skip_discovery") and not cos["Highspot"].get("source")
+    for c in cos.values():
+        if c.get("source"):
+            assert c["source"]["type"] in REGISTRY, c["name"]
+
+
+def test_empty_plain_answer_does_not_replace_a_working_browser(monkeypatch):
+    import fetch_jobs as fj
+    seen = []
+    def fake_run(c, existing, bridge, mode):
+        seen.append(mode)
+        return ([], []) if mode == "http" else ([common.job("1", "Backend Engineer", "https://x/1", ["Pune, India"])], [])
+    monkeypatch.setattr(fj, "run_source", fake_run)
+    class B: available = True
+    r = fj.process_company({"name": "D", "source": {"type": "darwinbox", "host": "d.darwinbox.in"}}, {}, B(),
+                           {"D": {"via": "browser", "blocked_at": None, "listed": 12}}, False)
+    assert seen == ["http", "browser"] and r["via"] == "browser" and r["listed"] == 1 and r["blocked_at"]
+
+
+# ---------------- v2.6: hackathons, hiring challenges, coding contests ----------------
+def test_fetch_events_all_sources(monkeypatch, tmp_path):
+    import fetch_events as fe
+    (tmp_path / "companies.yaml").write_text("- name: Walmart Global Tech India\n- name: Flipkart\n- name: Zeta\n")
+    monkeypatch.setattr(fe, "EVENTS", str(tmp_path / "events.json")); monkeypatch.setattr(fe, "DATA", str(tmp_path))
+    monkeypatch.setattr(fe, "COMPANIES", str(tmp_path / "companies.yaml")); monkeypatch.setattr(sys, "argv", ["fetch_events.py"])
+    import browser; monkeypatch.setattr(browser, "HAVE_PLAYWRIGHT", False)          # no real browser in offline tests
+    fut = lambda days: (fe.now() + fe.dt.timedelta(days=days)).isoformat()
+    def unstop(u, b):
+        if "hiring-challenges" in u:
+            rows = [{"id": 1, "title": "GRiD 8.0 - Software Development Track", "subtype": "online_coding_challenge", "region": "online",
+                     "organisation": {"name": "Flipkart"}, "seo_url": "https://unstop.com/hackathons/grid-1", "end_date": fut(20),
+                     "regnRequirements": {"start_regn_dt": fut(-2), "end_regn_dt": fut(9)},
+                     "filters": [{"name": "Engineering Students", "type": "eligible"}, {"name": "Fresher", "type": "eligible"}],
+                     "prizes": [{"cash": 100000}, {"cash": 50000}], "required_skills": [{"skill_name": "Java"}], "details": "<p>PPI for winners</p>"},
+                    {"id": 2, "title": "Marketing Case Challenge", "subtype": "case_competition", "region": "online",
+                     "organisation": {"name": "SomeBrand"}, "end_date": fut(5), "filters": [], "prizes": []}]
+        else:
+            rows = [{"id": 3, "title": "College Hack", "subtype": "online_coding_challenge", "region": "offline",
+                     "organisation": {"name": "CBIT"}, "seo_url": "https://unstop.com/hackathons/college-3", "end_date": fut(10),
+                     "address_with_country_logo": {"city": "Hyderabad", "state": "Telangana"},
+                     "filters": [{"name": "Engineering Students", "type": "eligible"}], "prizes": [], "details": ""},
+                    {"id": 4, "title": "Old Hack", "subtype": "online_coding_challenge", "region": "online",
+                     "organisation": {"name": "X"}, "end_date": fut(-1), "filters": [], "prizes": []}]
+        return Resp({"data": {"data": rows, "last_page": 1}})
+    use([(r"unstop\.com/api/public/opportunity/search-result", unstop),
+         (r"hackerearth\.com/chrome-extension/events", lambda u, b: Resp({"response": [
+             {"title": "Zeta Hiring Challenge", "url": "https://www.hackerearth.com/challenges/hiring/zeta-1/", "college": False,
+              "start_utc_tz": fut(-1).replace("T", " ")[:19] + "+00:00", "end_utc_tz": fut(6).replace("T", " ")[:19] + "+00:00",
+              "description": "hiring"}]})),
+         (r"api\.devfolio\.co", lambda u, b: Resp({"hits": {"hits": [{"_source": {"name": "Hack Nexus", "slug": "hack-nexus", "is_online": True,
+              "starts_at": fut(30), "ends_at": fut(31), "hackathon_setting": {"reg_ends_at": fut(12)}}}]}})),
+         (r"hack2skill\.com", lambda u, b: Resp({"data": {"flagshipEvents": [{"_id": "h1", "eventUrl": "nest3", "title": "NEST 3.0",
+              "tags": {"mode": {"value": "VIRTUAL"}}, "registrationStart": fut(-3), "registrationEnd": fut(15)}], "communityEvents": []}})),
+         (r"devpost\.com/api/hackathons", lambda u, b: Resp({"meta": {"total_count": 2}, "hackathons": [
+             {"id": 9, "title": "Online AI Hack", "displayed_location": {"location": "Online"}, "url": "https://ai.devpost.com/",
+              "submission_period_dates": "Nov 11, 2026 - Jan 11, 2099", "prize_amount": "$<span>10,000</span>", "themes": [{"name": "AI"}]},
+             {"id": 10, "title": "Boston Hack", "displayed_location": {"location": "Boston, MA"}, "url": "https://b.devpost.com/",
+              "submission_period_dates": "Jan 01 - Jan 02, 2099"}]})),
+         (r"codechef\.com/api/list/contests", lambda u, b: Resp({"present_contests": [], "future_contests": [
+             {"contest_code": "START270", "contest_name": "Starters 270", "contest_start_date_iso": fut(6), "contest_end_date_iso": fut(6.1)}]})),
+         (r"codeforces\.com/api/contest\.list", lambda u, b: Resp({"result": [{"id": 2100, "name": "Codeforces Round 999", "phase": "BEFORE",
+              "startTimeSeconds": int(fe.now().timestamp()) + 86400, "durationSeconds": 7200}, {"id": 1, "name": "old", "phase": "FINISHED"}]})),
+         (r"leetcode\.com/graphql", lambda u, b: Resp(text="blocked", status=403))])
+    fe.main()
+    d = json.load(open(fe.EVENTS))
+    ev = {e["title"]: e for e in d["events"]}
+    assert set(ev) == {"GRiD 8.0 - Software Development Track", "College Hack", "Zeta Hiring Challenge", "Hack Nexus", "NEST 3.0",
+                       "Online AI Hack", "Starters 270", "Codeforces Round 999"}            # closed, non-tech, in-person abroad: gone
+    g = ev["GRiD 8.0 - Software Development Track"]
+    assert g["kind"] == "hiring" and g["tracked_company"] == "Flipkart" and g["open_to"] == "freshers" and g["fresher_ok"]
+    assert g["prize"] == "₹150,000" and g["ppi"] and g["skills"] == ["Java"]
+    c = ev["College Hack"]
+    assert c["hyderabad"] and c["open_to"] == "students" and not c["fresher_ok"] and c["mode"] == "offline"
+    assert ev["Zeta Hiring Challenge"]["kind"] == "hiring" and ev["Zeta Hiring Challenge"]["tracked_company"] == "Zeta"
+    assert ev["Online AI Hack"]["prize"] == "$10,000" and ev["Online AI Hack"]["ends"].startswith("2099-01-11")
+    assert d["sources"]["LeetCode"]["ok"] is False and d["sources"]["Unstop"]["ok"]
+    first = g["first_seen"]
+    fe.main()                                                           # fresh file: skipped
+    sys.argv = ["fetch_events.py", "--force"]; fe.main()
+    assert {e["title"]: e for e in json.load(open(fe.EVENTS))["events"]}["GRiD 8.0 - Software Development Track"]["first_seen"] == first
+
+
+def test_events_tracked_company_matching():
+    import fetch_events as fe
+    names = [("Walmart Global Tech India", " ".join(fe._norm("Walmart Global Tech India"))), ("Zeta", "zeta"), ("Amazon", "amazon")]
+    assert fe.is_tracked("Walmart Global Tech", names) == "Walmart Global Tech India"
+    assert fe.is_tracked("Amazon India", names) == "Amazon" and fe.is_tracked("Zetaverse Labs", names) is None
+
+
+def test_companies_yaml_hyderabad_additions():
+    import yaml
+    from connectors import REGISTRY
+    cos = yaml.safe_load(open(os.path.join(os.path.dirname(__file__), "..", "config", "companies.yaml"), encoding="utf-8"))
+    names = [c["name"] for c in cos]
+    assert len(names) == len(set(names)) and len(cos) >= 510
+    for c in cos:
+        assert c.get("domain") or c.get("careers_url") or c.get("source"), c["name"]
+        for s in ([c["source"]] if (c.get("source") or {}).get("type") else []) + list(c.get("try") or []):
+            assert s["type"] in REGISTRY, (c["name"], s)
+            if s["type"] == "workday":
+                assert {"host", "tenant", "site"} <= set(s), c["name"]
+    by = {c["name"]: c for c in cos}
+    assert by["Vanguard"]["source"]["site"] == "vanguard_external" and by["Vanguard"]["source"]["manual"]
+    assert by["Zenoti"]["source"] == {"type": "greenhouse", "token": "zenoti", "manual": True}
+    assert by["Novartis"]["try"][0]["host"] == "novartis.wd3.myworkdayjobs.com" and "source" not in by["Novartis"]
+    assert sum(1 for c in cos if c.get("group") == "GCC") >= 65

@@ -71,12 +71,27 @@ def annotate(rec, desc, exp=None):
 
 
 def _origin_for(src, c):
+    """The page a browser opens before it reads a source. For job systems with their own API host (Workday,
+    Darwinbox, Oracle, ...) that is the API's own site: from the company's marketing site the API refuses
+    cross-site calls ('Failed to fetch' -- what broke DBS, eBay, Palo Alto and others)."""
+    if src.get("type") == "workday" and src.get("host"):
+        return f"https://{src['host']}/en-US/{src.get('site', '')}"
+    if src.get("host"):
+        return f"https://{src['host']}/"
     for u in (src.get("page_url"), src.get("found_on"), c.get("careers_url"), src.get("url"), src.get("base")):
         if u and u.startswith("http"):
             return u
-    if src.get("host"):
-        return f"https://{src['host']}/"
     return f"https://{c.get('domain')}/" if c.get("domain") else None
+
+
+BROWSER_HINT_HOURS = 24      # after a site refused a plain request, use the browser for it for this long, then retry plain
+
+
+def _hours_since(iso):
+    try:
+        return (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(str(iso).replace("Z", "+00:00"))).total_seconds() / 3600
+    except Exception:
+        return 1e9
 
 
 def run_source(c, existing, bridge, mode):
@@ -132,6 +147,22 @@ def run_source(c, existing, bridge, mode):
         common.use_browser(None, None)
 
 
+def listing_summary(raw, found, src):
+    """How many listed jobs are in India, and a few example titles -- lets the health report tell
+    'this company has no India openings' (fine) from 'we read the wrong list' (broken) at a glance."""
+    india = [j for j in raw if is_india(j.get("locations") or [])]
+    n = max(len(found), len(india) if not src.get("assume_india") else len(raw))
+    pool = india or raw
+    sample = []
+    for j in pool[:40]:
+        t = re.sub(r"\s+", " ", str(j.get("title") or "")).strip()[:60]
+        if t and t not in sample:
+            sample.append(t if india else f"{t} ({'; '.join(l for l in (j.get('locations') or []) if l)[:30] or '?'})")
+        if len(sample) >= 5:
+            break
+    return n, sample
+
+
 def src_sig(src):
     """Fingerprint of a company's source settings. When it changes (a fixed or newly found source), that company's
     jobs on its first read are 'already open', not 'new' -- otherwise a fix like IBM's would flood NEW with 3,000 jobs."""
@@ -141,11 +172,19 @@ def src_sig(src):
 
 
 def process_company(c, existing, bridge, hints, no_browser):
+    """hints[name] = {"via": last run's mode, "blocked_at": when a plain request was last refused}.
+    A refusal sends the company to the browser for BROWSER_HINT_HOURS only; then a plain request is tried again.
+    (Before, one refusal kept a company in the slow browser forever: 48 Workday companies were stuck there,
+    and the big ones -- Cisco, Barclays, GE Vernova, Hitachi -- ran out of time every run.)"""
     src = c["source"]
     t0 = time.time()
-    needs_browser = src["type"] in BROWSER_ONLY or src.get("browser") or hints.get(c["name"])
-    modes = ["browser"] if needs_browser else ["http", "browser"]
-    last_err = None
+    hint = hints.get(c["name"]) or {}
+    blocked_at = hint.get("blocked_at")
+    recently_blocked = blocked_at and _hours_since(blocked_at) < BROWSER_HINT_HOURS
+    forced = src["type"] in BROWSER_ONLY or src.get("browser")
+    modes = ["browser"] if forced or recently_blocked else ["http", "browser"]
+    lenient = hint.get("via") == "browser" and not forced    # used the browser before: any plain-request failure -> browser
+    last_err, new_block = None, None
     for mode in modes:
         if mode == "browser" and (no_browser or not bridge or not bridge.available):
             if last_err:
@@ -153,12 +192,25 @@ def process_company(c, existing, bridge, hints, no_browser):
             raise RuntimeError("needs the browser (install Playwright, or don't use --no-browser)")
         try:
             raw, found = run_source(c, existing, bridge, mode)
-            return {"jobs": found, "listed": len(raw), "secs": round(time.time() - t0, 1), "via": mode}
+            if mode == "http" and lenient and not raw and (hint.get("listed") or 0) > 0 and "browser" in modes:
+                # the browser used to see jobs here and a plain request sees none: some sites answer bots with
+                # an empty list instead of an error. Believe the browser, and keep using it for a day.
+                last_err, new_block = RuntimeError("plain request returned an empty list"), now_iso()
+                continue
+            india, sample = listing_summary(raw, found, src)
+            return {"jobs": found, "listed": len(raw), "india": india, "sample": sample,
+                    "secs": round(time.time() - t0, 1), "via": mode,
+                    "blocked_at": new_block or (blocked_at if recently_blocked else None)}
         except KeyboardInterrupt:
             raise
         except (Blocked, json.JSONDecodeError) as e:   # bot wall / login page / HTML instead of JSON -> try a real browser
-            last_err = e
+            last_err, new_block = e, now_iso()
             continue
+        except Exception as e:
+            if mode == "http" and lenient:
+                last_err, new_block = e, now_iso()
+                continue
+            raise
     raise last_err or RuntimeError("failed")
 
 
@@ -199,7 +251,7 @@ def main():
     first_run = not store.get("jobs")
     existing = {j["key"]: j for j in store["jobs"]}
     prev_status = {s["name"]: s for s in load_json(STATUS, {}).get("companies", [])}
-    hints = {n: s.get("via") == "browser" for n, s in prev_status.items()}
+    hints = {n: {"via": s.get("via"), "blocked_at": s.get("blocked_at"), "listed": s.get("listed")} for n, s in prev_status.items()}
     now = now_iso()
 
     tracked = [c for c in companies if (c.get("source") or {}).get("type") in REGISTRY]
@@ -208,7 +260,8 @@ def main():
         tracked = [c for c in tracked if c["name"].lower() in wanted]
 
     bridge = None
-    need_b = any(c["source"]["type"] in BROWSER_ONLY or c["source"].get("browser") or hints.get(c["name"]) for c in tracked)
+    need_b = any(c["source"]["type"] in BROWSER_ONLY or c["source"].get("browser") or (hints.get(c["name"]) or {}).get("via") == "browser"
+                 for c in tracked)
     if not args.no_browser:
         from browser import get_bridge, HAVE_PLAYWRIGHT
         if HAVE_PLAYWRIGHT:
@@ -224,14 +277,23 @@ def main():
         counter["n"] += 1
         if err is not None:
             msg = f"{type(err).__name__}: {str(err)[:200]}"
-            status[c["name"]] = {"ok": False, "error": msg, "last_ok": (prev_status.get(c["name"]) or {}).get("last_ok")}
+            ps = prev_status.get(c["name"]) or {}
+            status[c["name"]] = {"ok": False, "error": msg, "last_ok": ps.get("last_ok")}
+            for k in ("via", "blocked_at"):      # keep the browser hint across failed runs
+                if ps.get(k):
+                    status[c["name"]][k] = ps[k]
+            if isinstance(err, Blocked):
+                status[c["name"]]["blocked_at"] = now
             print(f"[{counter['n']}/{len(tracked)}] ✗ {c['name']}: {msg}", flush=True)
             if os.environ.get("DEBUG"):
                 traceback.print_exception(type(err), err, err.__traceback__)
             return
         results[c["name"]] = res["jobs"]
-        status[c["name"]] = {"ok": True, "listed": res["listed"], "matched": len(res["jobs"]), "secs": res["secs"],
-                             "via": res["via"], "last_ok": now, "sig": src_sig(c["source"])}
+        status[c["name"]] = {"ok": True, "listed": res["listed"], "india": res["india"], "matched": len(res["jobs"]),
+                             "sample": res["sample"], "secs": res["secs"], "via": res["via"], "last_ok": now,
+                             "sig": src_sig(c["source"])}
+        if res.get("blocked_at"):
+            status[c["name"]]["blocked_at"] = res["blocked_at"]
         print(f"[{counter['n']}/{len(tracked)}] ✓ {c['name']}: {res['listed']} listed, {len(res['jobs'])} match"
               f"{' (browser)' if res['via'] == 'browser' else ''} {res['secs']}s", flush=True)
 
@@ -296,7 +358,7 @@ def main():
         if h and src.get("type") in REGISTRY:
             entry["src"] = json.dumps({k: v for k, v in src.items() if k not in ("manual", "found_on", "checked")},
                                       ensure_ascii=False)[:400]
-            entry["health"] = h.get("verdict")
+            entry["health"] = health.quiet_verdict(h.get("verdict"), c)
             entry["health_since"] = h.get("since")
             entry["last_listed_at"] = h.get("last_listed_at")
         comp_status.append(entry)
@@ -307,7 +369,8 @@ def main():
     ok = sum(1 for s in status.values() if s.get("ok"))
     print(f"\n{'Stopped early. ' if stats['stopped'] else ''}Done in {stats['secs']}s: {ok}/{len(tracked)} companies OK, "
           f"{sum(1 for j in jobs if not j.get('closed'))} open jobs stored, {len(new_jobs)} new this run.")
-    look = [n for n, h in hl["companies"].items() if h.get("verdict") in health.NEEDS_LOOK]
+    byname = {c["name"]: c for c in companies}
+    look = [n for n, h in hl["companies"].items() if health.quiet_verdict(h.get("verdict"), byname.get(n, {})) in health.NEEDS_LOOK]
     if look:
         print(f"Health: {len(look)} companies need a look (failing, never returned a job, or went silent). "
               f"Run: python scripts\\health_report.py")

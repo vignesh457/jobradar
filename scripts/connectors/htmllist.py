@@ -5,6 +5,7 @@ from urllib.parse import urljoin
 from common import get, job, html_to_text, is_india, check_stop
 
 _A = re.compile(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>(.*?)</a>', re.S | re.I)
+_ACRO = {"sde", "sdet", "ai", "ml", "ui", "ux", "qa", "ii", "iii", "iv", "api", "ios", "soc", "llm", "nlp", "devops", "sre"}
 _GENERIC = re.compile(r"^(apply( now)?|view( job| details)?|learn more|read more|details|more|save|share|share this job)$", re.I)
 
 
@@ -48,9 +49,13 @@ def html_list(src, company):
             if src.get("title_from_slug"):          # e.g. /job-details/2026-166102-1081027-senior-associate-python-hyderabad
                 slug = re.sub(r"[?#].*$", "", u).rstrip("/").split("/")[-1]
                 words = [w for w in slug.split("-") if w and not w.isdigit()]
-                city = words[-1].title() if words else ""
-                title = " ".join(words[:-1]).title() if len(words) > 1 else title
-                lines = [city] + lines
+                if src["title_from_slug"] == "full":  # e.g. Tanla: /job-info/sde-ii-iii-voice (links only say "Apply")
+                    title = " ".join(w.upper() if w in _ACRO else w.title() for w in words) or title
+                    lines = []                    # the text after an "Apply" link belongs to the next job
+                else:
+                    city = words[-1].title() if words else ""
+                    title = " ".join(words[:-1]).title() if len(words) > 1 else title
+                    lines = [city] + lines
             seen.add(u)
             new += 1
             locs = [l for l in lines if is_india([l]) or re.search(r",|remote", l, re.I)][:5]

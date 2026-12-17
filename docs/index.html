@@ -97,8 +97,16 @@
   td.num{text-align:right;font-variant-numeric:tabular-nums}
   .st-ok{color:var(--ok);font-weight:600}.st-err{color:var(--bad);font-weight:600}.st-man{color:var(--warn);font-weight:600}
   .hl{font-size:12px;font-weight:600;white-space:nowrap}.hl.healthy{color:var(--ok)}.hl.watch{color:var(--muted)}
-  .hl.failing{color:var(--bad)}.hl.never_listed,.hl.went_silent{color:#f08c3a}.hl.no_matches{color:var(--warn)}
+  .hl.failing{color:var(--bad)}.hl.never_listed,.hl.went_silent{color:#f08c3a}.hl.no_matches,.hl.no_india{color:var(--warn)}.hl.quiet{color:var(--muted)}
   .note{color:var(--muted);font-size:12.5px;margin:0 0 12px}
+  .ev{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:12px 16px;border-top:1px solid var(--line)}
+  .ev:first-child{border-top:0}
+  .ev .row2{grid-column:1}
+  .ev .side{grid-row:1 / span 2;grid-column:2}
+  .tag.hire{background:var(--ok-soft);color:var(--ok);font-weight:600}
+  .tag.trk{background:var(--accent-soft);color:var(--accent);font-weight:600}
+  .tag.stu{background:var(--warn-soft);color:var(--warn)}
+  .due{font-weight:600}.due.soon{color:var(--bad)}
   .kbd{font:11px ui-monospace,monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px;color:var(--faint)}
   @media (max-width:760px){
     .job{grid-template-columns:40px 1fr}.side{grid-row:auto;grid-column:1 / span 2;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;order:4}
@@ -156,6 +164,15 @@
   </div>
 </div>
 
+<div class="wrap" id="evView" hidden>
+  <div class="filters">
+    <input type="search" id="eq" placeholder="Search event, company, skill…">
+    <select id="ewhere" aria-label="Where"><option value="">Online + Hyderabad</option><option value="online">Online only</option><option value="hyd">Hyderabad only</option><option value="all">Anywhere</option></select>
+    <label class="tog" id="t-efresh" title="Hide events only for current college students"><input type="checkbox"> 🎓 Open to graduates / freshers</label>
+    <label class="tog" id="t-etrk" title="Only events run by companies in your list"><input type="checkbox"> Companies you track</label>
+  </div>
+  <div class="chips" id="ekinds"></div>
+</div>
 <main class="wrap"><div id="out"><div class="empty">Loading jobs…</div></div></main>
 <div class="toast" id="toast"><span id="toastText"></span><button id="toastBtn">Show</button></div>
 
@@ -166,14 +183,14 @@ const S = {
   set(k, v){ try{ localStorage.setItem("jr:"+k, JSON.stringify(v)); }catch(e){} }
 };
 const st = Object.assign({ tab:"jobs", q:"", city:"", exp:"3", unk:true, sen:true, entry:false, within:"0", company:"", sort:"match",
-                           cats:[], limit:120, cq:"", cfilter:"all", hydco:false }, S.get("state", {}));
-st.limit = 120; st.q = ""; st.tab = st.tab === "cos" ? "cos" : st.tab;
+                           cats:[], limit:120, cq:"", cfilter:"all", hydco:false, eq:"", ewhere:"", efresh:true, etrk:false, ekinds:["hiring","hackathon"] }, S.get("state", {}));
+st.limit = 120; st.q = ""; st.eq = ""; st.tab = st.tab === "cos" ? "cos" : st.tab;
 const saved = new Map(Object.entries(S.get("saved", {})));      // key -> job snapshot
 const applied = new Map(Object.entries(S.get("applied", {})));  // key -> {at, job}
 const hidden = new Set(S.get("hidden", []));
 const hiddenCos = new Set(S.get("hiddenCos", []));
 let prevVisit = S.get("lastVisit", null);
-let JOBS = [], STATUS = {companies:[]}, GEN = null, pending = null;
+let JOBS = [], STATUS = {companies:[]}, GEN = null, pending = null, EVENTS = {events:[], sources:{}};
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const hoursSince = iso => (Date.now() - new Date(iso).getTime()) / 36e5;
@@ -200,7 +217,7 @@ function ago(iso){
 }
 const fmtDate = d => d ? new Date(d + (d.length === 10 ? "T00:00:00" : "")).toLocaleDateString("en-IN",{day:"numeric",month:"short"}) : "";
 const isNew = j => !j.baseline && prevVisit && j.first_seen > prevVisit;
-function saveState(){ const {tab,city,exp,unk,sen,entry,within,company,sort,cats,cfilter,hydco} = st; S.set("state", {tab,city,exp,unk,sen,entry,within,company,sort,cats,cfilter,hydco}); }
+function saveState(){ const {tab,city,exp,unk,sen,entry,within,company,sort,cats,cfilter,hydco,ewhere,efresh,etrk,ekinds} = st; S.set("state", {tab,city,exp,unk,sen,entry,within,company,sort,cats,cfilter,hydco,ewhere,efresh,etrk,ekinds}); }
 function persist(){ S.set("saved", Object.fromEntries(saved)); S.set("applied", Object.fromEntries(applied)); S.set("hidden", [...hidden]); S.set("hiddenCos", [...hiddenCos]); }
 
 function expLabel(j){
@@ -322,11 +339,13 @@ function renderSaved(kind){
 }
 
 // ---------- source health (is each company's fetching working over time?) ----------
-const HEALTH = {failing:"✖ Failing", never_listed:"⚠ Never any job", went_silent:"⚠ Went silent", no_matches:"• Lists, never matches", watch:"… Watching", healthy:"✓ Healthy"};
+const HEALTH = {failing:"✖ Failing", never_listed:"⚠ Never any job", went_silent:"⚠ Went silent", no_india:"• No India jobs",
+  no_matches:"• India jobs, none for you", quiet:"○ Quiet (checked)", watch:"… Watching", healthy:"✓ Healthy"};
 const HEALTH_TIP = {failing:"Errors on the last 3+ runs in a row", never_listed:"Every run worked, but this source has never returned a single job (3+ days)",
-  went_silent:"Used to list jobs, 0 for 3+ days", no_matches:"Lists jobs, but none matched your filters in 7+ days (maybe a location / role problem)",
-  watch:"0 jobs so far, tracked for less than 3 days", healthy:"Listing jobs normally"};
-const LOOK = ["failing","never_listed","went_silent","no_matches"];
+  went_silent:"Used to list jobs, 0 for 3+ days", no_india:"Lists jobs, but none in India for 7+ days (wrong job board, or no India openings)",
+  no_matches:"Lists India jobs, but none for your roles in 7+ days (usually sales / ops openings only)",
+  quiet:"Checked by hand: the company simply has no openings for you right now", watch:"0 jobs so far, tracked for less than 3 days", healthy:"Listing jobs normally"};
+const LOOK = ["failing","never_listed","went_silent","no_india","no_matches"];
 function healthReport(){
   const cs = STATUS.companies.filter(c => LOOK.includes(c.health));
   const L = [`# Job Radar health report (${new Date().toISOString().slice(0,16).replace("T"," ")} UTC)`, "",
@@ -334,8 +353,9 @@ function healthReport(){
   for(const k of LOOK){
     const g = cs.filter(c => c.health === k); if(!g.length) continue;
     L.push(`## ${HEALTH[k].replace(/^\S+\s/,"")}: ${g.length}`, "");
-    g.forEach(c => L.push(`- **${c.name}**${c.hyderabad_office ? " (Hyderabad)" : ""}: listed ${c.listed ?? "?"}, matches ${c.matched ?? "?"}` +
+    g.forEach(c => L.push(`- **${c.name}**${c.hyderabad_office ? " (Hyderabad)" : ""}: listed ${c.listed ?? "?"}, in India ${c.india ?? "?"}, matches ${c.matched ?? "?"}` +
       `${c.last_listed_at ? `, last listed a job ${c.last_listed_at.slice(0,10)}` : ", never listed a job"}${c.error ? `; error: ${String(c.error).slice(0,160)}` : ""}` +
+      `${(c.sample||[]).length && k !== "failing" ? `; e.g. ${c.sample.slice(0,4).join(" | ")}` : ""}` +
       `\n  - source: \`${c.src || c.type || "?"}\`\n  - careers page: ${c.careers_url || "-"}`));
     L.push("");
   }
@@ -357,7 +377,7 @@ function renderCos(){
     .sort((a,b) => (LOOK.indexOf(a.health) < 0) - (LOOK.indexOf(b.health) < 0) || (b.matched||0)-(a.matched||0) || a.name.localeCompare(b.name));
   const n = k => STATUS.companies.filter(c => sOf(c) === k).length;
   const nl = STATUS.companies.filter(c => LOOK.includes(c.health)).length;
-  out.innerHTML = `<p class="note"><b>${n("ok")}</b> companies are read automatically every 3 hours · <b>${n("err")}</b> had an error this run · <b>${n("man")}</b> need a manual check (open their careers page from here)${nl ? ` · <b>${nl}</b> <a href="#" id="lookLink">need a look</a> (their fetching may be broken)` : ""}.</p>
+  out.innerHTML = `<p class="note"><b>${n("ok")}</b> companies are read automatically every hour · <b>${n("err")}</b> had an error this run · <b>${n("man")}</b> need a manual check (open their careers page from here)${nl ? ` · <b>${nl}</b> <a href="#" id="lookLink">need a look</a> (their fetching may be broken)` : ""}.</p>
    <table><thead><tr><th>Company</th><th>Status</th><th>Health</th><th>Source</th><th class="num">Listed</th><th class="num">Matches</th><th>Careers page</th></tr></thead><tbody>
    ${rows.map(c => {
       const s = sOf(c) === "ok" ? `<span class="st-ok">Tracked</span>` : sOf(c) === "err"
@@ -371,15 +391,68 @@ function renderCos(){
 }
 
 document.addEventListener("click", e => { if(e.target.id === "lookLink"){ e.preventDefault(); st.cfilter = "look"; document.getElementById("cfilter").value = "look"; saveState(); render(); } });
+// ---------- hackathons, hiring challenges, coding contests (docs/data/events.json) ----------
+const EKIND = {hiring:"Hiring challenges", hackathon:"Hackathons", contest:"Coding contests"};
+function evDeadline(e){ return e.reg_ends || e.ends || e.starts; }
+function dueText(iso){
+  if(!iso) return "";
+  const h = (new Date(iso).getTime() - Date.now())/3600000;
+  if(h < 0) return "closed";
+  if(h < 48) return `closes in ${Math.max(1, Math.round(h))} h`;
+  return `closes in ${Math.round(h/24)} days`;
+}
+function evMatches(e){
+  if(!st.ekinds.includes(e.kind)) return false;
+  if(st.efresh && !e.fresher_ok && e.kind !== "contest") return false;
+  if(st.etrk && !e.tracked_company) return false;
+  const online = (e.mode || "online") === "online" || e.mode === "hybrid";
+  if(st.ewhere === "online" && !online) return false;
+  if(st.ewhere === "hyd" && !e.hyderabad) return false;
+  if(st.ewhere === "" && !online && !e.hyderabad) return false;
+  if(st.eq){ const q = st.eq.toLowerCase(); if(![e.title, e.org, e.source, ...(e.skills||[])].join(" ").toLowerCase().includes(q)) return false; }
+  return true;
+}
+function renderEvents(){
+  const all = EVENTS.events || [];
+  document.getElementById("ekinds").innerHTML = '<span class="chiplabel">Show <em>(pick several)</em></span>' +
+    Object.entries(EKIND).map(([k,l]) => `<button class="chip ${st.ekinds.includes(k)?"on":""}" data-ekind="${k}">${st.ekinds.includes(k)?"✓ ":""}${l}<small>${all.filter(e => e.kind === k).length}</small></button>`).join("");
+  const list = all.filter(evMatches).sort((a,b) => (b.tracked_company?1:0) - (a.tracked_company?1:0) || (b.ppi?1:0) - (a.ppi?1:0) ||
+                                         String(evDeadline(a)).localeCompare(String(evDeadline(b))));
+  const srcs = Object.entries(EVENTS.sources || {});
+  const note = `<p class="note">From ${srcs.map(([n,v]) => v.ok ? n : n + " (not reachable this time)").join(", ") || "—"} · updated ${ago(EVENTS.generated_at) || "never"}.
+    Hiring challenges and hackathons that offer interviews (PPI / PPO) come first; ones from companies you track are on top.</p>`;
+  if(!all.length){ document.getElementById("out").innerHTML = note + `<div class="empty">No events yet: they appear after the next GitHub run.</div>`; return; }
+  if(!list.length){ document.getElementById("out").innerHTML = note + `<div class="empty">Nothing matches these filters.</div>`; return; }
+  const rows = list.slice(0, st.limit).map(e => {
+    const due = evDeadline(e), dt = dueText(due), soon = due && (new Date(due) - Date.now()) < 3*86400000;
+    const where = e.hyderabad ? '<span class="tag hyd">Hyderabad</span>' : `<span class="tag">${esc(e.mode === "offline" ? (e.location || "in person") : e.mode === "hybrid" ? "online + in person" : "online")}</span>`;
+    return `<div class="ev">
+      <div class="row1"><span class="company">${esc(e.org === e.source && e.tracked_company ? e.tracked_company : (e.org || e.source))}</span><a class="title" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a></div>
+      <div class="row2">${e.kind === "hiring" ? '<span class="tag hire">Hiring challenge</span>' : e.ppi ? '<span class="tag hire">Interview / PPI</span>' : `<span class="tag">${esc(EKIND[e.kind].replace(/s$/,""))}</span>`}
+        ${e.tracked_company ? `<span class="tag trk" title="${esc(e.tracked_company)} is in your company list">★ you track this company</span>` : ""}
+        ${where}${e.open_to === "students" ? '<span class="tag stu" title="' + esc((e.eligibility||[]).join(", ")) + '">students only</span>' : e.open_to === "freshers" ? '<span class="tag fresh">freshers OK</span>' : e.open_to === "professionals" ? '<span class="tag">professionals</span>' : ""}
+        ${e.prize ? `<span class="tag">🏆 ${esc(e.prize)}</span>` : ""}${(e.skills||[]).slice(0,4).map(k => `<span class="skill">${esc(k)}</span>`).join("")}
+        <span>· ${esc(e.source)}</span></div>
+      <div class="side"><span class="when"><span class="due ${soon ? "soon" : ""}">${esc(dt)}</span><br>${e.starts ? "starts " + esc(fmtDate(e.starts.slice(0,10))) : ""}</span>
+        <a class="btn primary" href="${esc(e.url)}" target="_blank" rel="noopener">Open ↗</a></div></div>`; }).join("");
+  document.getElementById("out").innerHTML = note + `<div class="list">${rows}</div>` +
+    (list.length > st.limit ? `<button class="btn more" id="evMore">Show more (${list.length - st.limit})</button>` : "");
+}
+document.addEventListener("click", e => {
+  const k = e.target.closest("[data-ekind]");
+  if(k){ const v = k.dataset.ekind; st.ekinds = st.ekinds.includes(v) ? st.ekinds.filter(x => x !== v) : [...st.ekinds, v]; render(); return; }
+  if(e.target.id === "evMore"){ st.limit += 120; render(); }
+});
 function renderTabs(){
-  const t = [["jobs","Jobs",""],["saved","Saved",saved.size],["applied","Applied",applied.size],["cos","Companies",""]];
+  const t = [["jobs","Jobs",""],["events","Hackathons & challenges",(EVENTS.events||[]).filter(e => e.kind !== "contest").length || ""],["saved","Saved",saved.size],["applied","Applied",applied.size],["cos","Companies",""]];
   document.getElementById("tabs").innerHTML = t.map(([k,l,n]) => `<button class="tab ${st.tab===k?"on":""}" data-tab="${k}">${l}${n!==""?`<small>${n}</small>`:""}</button>`).join("");
 }
 function render(){
   renderTabs();
   document.getElementById("jobsView").hidden = st.tab !== "jobs";
   document.getElementById("cosView").hidden = st.tab !== "cos";
-  if(st.tab === "jobs") renderJobs(); else if(st.tab === "cos") renderCos(); else renderSaved(st.tab);
+  document.getElementById("evView").hidden = st.tab !== "events";
+  if(st.tab === "jobs") renderJobs(); else if(st.tab === "cos") renderCos(); else if(st.tab === "events") renderEvents(); else renderSaved(st.tab);
   saveState();
 }
 function header(){
@@ -387,10 +460,10 @@ function header(){
   const fresh = live.filter(isNew).length;
   const day = live.filter(j => !j.baseline && hoursSince(j.first_seen) < 24).length;
   const u = document.getElementById("updated");
-  u.textContent = GEN ? `Updated ${ago(GEN)} · checks every 3 hours` : "";
+  u.textContent = GEN ? `Updated ${ago(GEN)} · checks hourly, 6 AM to 11 PM` : "";
   u.classList.toggle("stale", GEN && hoursSince(GEN) > 7);
   if(GEN && hoursSince(GEN) > 7) u.textContent += " — looks stuck, check GitHub Actions";
-  u.insertAdjacentHTML("beforeend", ` <span class="ver" title="Dashboard version">v2.4</span>`);
+  u.insertAdjacentHTML("beforeend", ` <span class="ver" title="Dashboard version">v2.6</span>`);
   document.getElementById("stats").innerHTML =
     (prevVisit ? `<button class="stat new" data-stat="new"><b>${fresh}</b> new since last visit</button>` : "") +
     `<button class="stat" data-stat="24"><b>${day}</b> found in 24 h</button>` +
@@ -407,13 +480,15 @@ const out = document.getElementById("out");
 document.getElementById("tabs").addEventListener("click", e => { const b = e.target.closest("[data-tab]"); if(b){ st.tab = b.dataset.tab; st.limit = 120; render(); window.scrollTo(0,0);} });
 function bindSelect(id, key){ const el = document.getElementById(id); el.value = st[key]; el.onchange = () => { st[key] = el.value; st.limit = 120; render(); }; }
 ["city","exp","within","sort","company","cfilter"].forEach(id => bindSelect(id, {cfilter:"cfilter"}[id] || id));
+bindSelect("ewhere", "ewhere");
 function tog(id, key){ const el = document.getElementById(id), cb = el.querySelector("input");
   cb.checked = !!st[key]; el.classList.toggle("on", cb.checked);
   cb.onchange = () => { st[key] = cb.checked; el.classList.toggle("on", cb.checked); st.limit = 120; render(); }; }
-tog("t-unk","unk"); tog("t-sen","sen"); tog("t-entry","entry"); tog("t-hydco","hydco");
+tog("t-unk","unk"); tog("t-sen","sen"); tog("t-entry","entry"); tog("t-hydco","hydco"); tog("t-efresh","efresh"); tog("t-etrk","etrk");
 let qt; document.getElementById("q").oninput = e => { clearTimeout(qt); qt = setTimeout(() => { st.q = e.target.value.trim(); st.limit = 120; render(); }, 120); };
 document.getElementById("cq").oninput = e => { st.cq = e.target.value.trim(); render(); };
-document.addEventListener("keydown", e => { if(e.key === "/" && document.activeElement.tagName !== "INPUT"){ e.preventDefault(); document.getElementById(st.tab==="cos"?"cq":"q").focus(); } });
+let eqt; document.getElementById("eq").oninput = e => { clearTimeout(eqt); eqt = setTimeout(() => { st.eq = e.target.value.trim(); st.limit = 120; render(); }, 120); };
+document.addEventListener("keydown", e => { if(e.key === "/" && document.activeElement.tagName !== "INPUT"){ e.preventDefault(); document.getElementById(st.tab==="cos"?"cq":st.tab==="events"?"eq":"q").focus(); } });
 document.getElementById("stats").addEventListener("click", e => {
   const b = e.target.closest("[data-stat]"); if(!b) return;
   if(b.dataset.stat === "notify"){ Notification.requestPermission().then(header).catch(()=>{}); return; }
@@ -467,6 +542,7 @@ async function loadData(){
   const bust = "?t=" + Date.now();
   const jd = await fetch("data/jobs.json" + bust).then(r => { if(!r.ok) throw new Error(r.status); return r.json(); });
   let sd = {companies:[]}; try{ sd = await fetch("data/status.json" + bust).then(r => r.json()); }catch(e){}
+  try{ EVENTS = await fetch("data/events.json" + bust).then(r => r.ok ? r.json() : EVENTS); }catch(e){}
   return {jd, sd};
 }
 (async () => {

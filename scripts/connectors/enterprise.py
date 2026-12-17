@@ -79,7 +79,8 @@ def oracle_hcm_list(src, company):
             locs = [r.get("PrimaryLocation") or ""] + [s.get("Name") or "" for s in r.get("secondaryLocations") or []]
             if india_ids and r.get("PrimaryLocationCountry") == "IN":
                 locs.append("India")
-            url = f"https://{src['host']}/hcmUI/CandidateExperience/en/sites/{site}/job/{r['Id']}"
+            url = (f"{src['job_base'].rstrip('/')}/job/{r['Id']}" if src.get("job_base")     # company's own domain
+                   else f"https://{src['host']}/hcmUI/CandidateExperience/en/sites/{site}/job/{r['Id']}")
             out.append(job(r["Id"], r.get("Title"), url, locs, posted=r.get("PostedDate"), ref=r["Id"]))
         offset += 25
         if not reqs or offset >= (it.get("TotalJobsCount") or 0):
