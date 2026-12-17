@@ -2766,7 +2766,7 @@
     host: procore.wd1.myworkdayjobs.com
     tenant: procore
     site: External
-  checked: '2026-12-13'
+  checked: '2026-12-17'
   status: not_found
   careers_url: https://careers.procore.com/
 - name: Samsung R&D Institute India
@@ -3709,7 +3709,7 @@
     host: wayfair.wd1.myworkdayjobs.com
     tenant: wayfair
     site: Wayfair_Careers
-  checked: '2026-12-13'
+  checked: '2026-12-17'
   status: not_found
 - name: Gap Inc.
   hyderabad_office: true
@@ -4233,14 +4233,27 @@
 - name: HSBC
   hyderabad_office: true
   domain: hsbc.com
-  careers_url: https://mycareer.hsbc.com/en_GB/external/SearchJobs
+  careers_url: https://portal.careers.hsbc.com/careers?location=any&amp;pid=563774612287498&amp;domain=hsbc.com&amp;sort_by=relevance&amp;triggerGoButton=false&amp;triggerGoButton=true
   group: GCC
   note: careers site needs a real browser (mycareer.hsbc.com)
+  checked: '2026-12-17'
+  source:
+    type: eightfold
+    host: hsbc.eightfold.ai
+    domain: hsbc.com
+    found_on: https://portal.careers.hsbc.com/careers?location=any&amp;pid=563774612287498&amp;domain=hsbc.com&amp;sort_by=relevance&amp;triggerGoButton=false&amp;triggerGoButton=true
+  status: found
 - name: Synchrony
   hyderabad_office: true
   domain: synchrony.com
   careers_url: https://www.synchronycareers.com/
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: talentbrew
+    base: https://www.synchronycareers.com
+    found_on: https://www.synchronycareers.com/
+  status: found
 - name: Fidelity Investments
   hyderabad_office: true
   domain: fidelity.com
@@ -4257,14 +4270,28 @@
 - name: Franklin Templeton
   hyderabad_office: true
   domain: franklintempleton.com
-  careers_url: https://www.franklintempleton.com/careers
+  careers_url: https://careers.franklintempleton.com/us/en
   group: GCC
   note: Workday guess franklintempleton.wd5 / Primary-External-1 listed 0 jobs on 2026-12-17
+  checked: '2026-12-17'
+  source:
+    type: phenom
+    host: careers.franklintempleton.com
+    refnum: FTGFTMUS
+    locale: en_us
+    found_on: https://careers.franklintempleton.com/us/en
+  status: found
 - name: Intercontinental Exchange (ICE)
   hyderabad_office: true
   domain: ice.com
-  careers_url: https://careers.ice.com/
+  careers_url: https://careers.ice.com/jobs
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: jibe
+    base: https://careers.ice.com
+    found_on: https://careers.ice.com/jobs
+  status: found
 - name: Northern Trust
   hyderabad_office: true
   domain: northerntrust.com
@@ -4281,9 +4308,15 @@
 - name: Principal Financial Group
   hyderabad_office: true
   domain: principal.com
-  careers_url: https://www.principal.com/about-us/careers
+  careers_url: https://careers.principal.com/careers-home
   group: GCC
   note: Workday guess principal.wd5 / Principal gave HTTP 500 on 2026-12-17
+  checked: '2026-12-17'
+  source:
+    type: jibe
+    base: https://careers.principal.com
+    found_on: https://careers.principal.com/careers-home
+  status: found
 - name: Vanguard
   hyderabad_office: true
   domain: vanguard.com
@@ -4303,31 +4336,55 @@
   careers_url: https://www.schwabjobs.com/
   group: GCC
   note: Workday guess schwab.wd1 / Schwab gave HTTP 500 on 2026-12-17
+  checked: '2026-12-17'
+  source:
+    type: talentbrew
+    base: https://www.schwabjobs.com
+    found_on: https://www.schwabjobs.com/
+  status: found
 - name: LPL Financial
   hyderabad_office: true
   domain: lpl.com
-  careers_url: https://www.lpl.com/careers.html
+  careers_url: https://career.lpl.com/
   group: GCC
   try:
   - type: workday
     host: lplfinancial.wd1.myworkdayjobs.com
     tenant: lplfinancial
     site: External
+  checked: '2026-12-17'
+  source:
+    type: phenom
+    host: career.lpl.com
+    refnum: LFMLFFUS
+    locale: en_us
+    found_on: https://career.lpl.com/
+  status: found
 - name: CIBC
   hyderabad_office: true
   domain: cibc.com
-  careers_url: https://jobs.cibc.com/
+  careers_url: https://www.cibc.com/en/about-cibc/careers.html
   group: GCC
   try:
   - type: workday
     host: cibc.wd3.myworkdayjobs.com
     tenant: cibc
     site: search
+  checked: '2026-12-17'
+  status: not_found
 - name: SEI
   hyderabad_office: true
   domain: seic.com
-  careers_url: https://www.seic.com/careers
+  careers_url: https://www.seic.com/careers/home
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: workday
+    host: seic.wd1.myworkdayjobs.com
+    tenant: seic
+    site: SEI_Global_Services
+    found_on: https://www.seic.com/careers/home
+  status: found
 - name: Nationwide
   hyderabad_office: true
   domain: nationwide.com
@@ -4338,6 +4395,8 @@
     host: nationwide.wd1.myworkdayjobs.com
     tenant: nationwide
     site: Nationwide_Career
+  checked: '2026-12-17'
+  status: not_found
 - name: Western Union
   hyderabad_office: true
   domain: westernunion.com
@@ -4348,26 +4407,49 @@
     host: westernunion.wd5.myworkdayjobs.com
     tenant: westernunion
     site: WesternUnionCareers
+  checked: '2026-12-17'
+  source:
+    type: workday
+    host: westernunion.wd5.myworkdayjobs.com
+    tenant: westernunion
+    site: WesternUnionJobs
+    found_on: https://careers.westernunion.com/
+    browser: true
+  status: found
 - name: Voya India
   hyderabad_office: true
   domain: voya.com
   careers_url: https://www.voya.com/page/careers
   group: GCC
+  checked: '2026-12-17'
 - name: MetLife
   hyderabad_office: true
   domain: metlife.com
-  careers_url: https://www.metlifecareers.com/
+  careers_url: https://metlife.avature.net/eventlisting
   group: GCC
+  checked: '2026-12-17'
+  status: not_found
+  careers_system: avature
 - name: Swiss Re
   hyderabad_office: true
   domain: swissre.com
-  careers_url: https://careers.swissre.com/
+  careers_url: https://www.swissre.com/careers/jobSearch.html
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: dom
+    url: https://www.swissre.com/careers/jobSearch.html
+  status: found
 - name: Zurich Insurance
   hyderabad_office: true
   domain: zurich.com
-  careers_url: https://www.careers.zurich.com/
+  careers_url: https://www.careers.zurich.com/search
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: dom
+    url: https://www.careers.zurich.com/search
+  status: found
 - name: Ameriprise Financial
   hyderabad_office: true
   domain: ameriprise.com
@@ -4378,11 +4460,26 @@
     host: ameriprise.wd5.myworkdayjobs.com
     tenant: ameriprise
     site: Ameriprise
+  checked: '2026-12-17'
+  source:
+    type: workday
+    host: ameriprise.wd5.myworkdayjobs.com
+    tenant: ameriprise
+    site: Ameriprise
+    found_on: suggested
+  status: found
 - name: Citizens Financial Group
   hyderabad_office: true
   domain: citizensbank.com
   careers_url: https://jobs.citizensbank.com/
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: oracle_hcm
+    host: hcgn.fa.us2.oraclecloud.com
+    site: CX_1
+    found_on: https://jobs.citizensbank.com/
+  status: found
 - name: Novartis
   hyderabad_office: true
   domain: novartis.com
@@ -4393,6 +4490,8 @@
     host: novartis.wd3.myworkdayjobs.com
     tenant: novartis
     site: Novartis_Careers
+  checked: '2026-12-17'
+  status: not_found
 - name: Sanofi
   hyderabad_office: true
   domain: sanofi.com
@@ -4403,6 +4502,12 @@
     host: sanofi.wd3.myworkdayjobs.com
     tenant: sanofi
     site: SanofiCareers
+  checked: '2026-12-17'
+  source:
+    type: talentbrew
+    base: https://jobs.sanofi.com
+    found_on: https://jobs.sanofi.com/en
+  status: found
 - name: Eli Lilly
   hyderabad_office: true
   domain: lilly.com
@@ -4413,6 +4518,14 @@
     host: lilly.wd5.myworkdayjobs.com
     tenant: lilly
     site: LLY
+  checked: '2026-12-17'
+  source:
+    type: phenom
+    host: careers.lilly.com
+    refnum: LILLUS
+    locale: en_us
+    found_on: https://careers.lilly.com/us/en
+  status: found
 - name: Amgen
   hyderabad_office: true
   domain: amgen.com
@@ -4423,6 +4536,8 @@
     host: amgen.wd1.myworkdayjobs.com
     tenant: amgen
     site: Careers
+  checked: '2026-12-17'
+  status: not_found
 - name: Medtronic
   hyderabad_office: true
   domain: medtronic.com
@@ -4433,6 +4548,7 @@
     host: medtronic.wd1.myworkdayjobs.com
     tenant: medtronic
     site: MedtronicCareers
+  checked: '2026-12-17'
 - name: Carelon Global Solutions
   hyderabad_office: true
   domain: carelon.com
@@ -4443,16 +4559,26 @@
     host: elevancehealth.wd1.myworkdayjobs.com
     tenant: elevancehealth
     site: ANT
+  checked: '2026-12-17'
+  status: not_found
 - name: Zoetis
   hyderabad_office: true
   domain: zoetis.com
-  careers_url: https://www.zoetis.com/careers/
+  careers_url: https://www.zoetis.com/join-us
   group: GCC
   try:
   - type: workday
     host: zoetis.wd5.myworkdayjobs.com
     tenant: zoetis
     site: zoetis
+  checked: '2026-12-17'
+  source:
+    type: workday
+    host: zoetis.wd5.myworkdayjobs.com
+    tenant: zoetis
+    site: zoetis
+    found_on: https://www.zoetis.com/join-us
+  status: found
 - name: Thermo Fisher Scientific
   hyderabad_office: true
   domain: thermofisher.com
@@ -4463,11 +4589,22 @@
     host: thermofisher.wd5.myworkdayjobs.com
     tenant: thermofisher
     site: ThermoFisherCareers
+  checked: '2026-12-17'
+  source:
+    type: phenom
+    host: jobs.thermofisher.com
+    refnum: TFSCGLOBAL
+    locale: en_global
+    found_on: https://jobs.thermofisher.com/global/en
+  status: found
 - name: Cotiviti
   hyderabad_office: true
   domain: cotiviti.com
-  careers_url: https://www.cotiviti.com/careers
+  careers_url: https://careers-cotiviti.icims.com
   group: GCC
+  checked: '2026-12-17'
+  status: not_found
+  careers_system: icims
 - name: IQVIA
   hyderabad_office: true
   domain: iqvia.com
@@ -4478,6 +4615,14 @@
     host: iqvia.wd1.myworkdayjobs.com
     tenant: iqvia
     site: IQVIA
+  checked: '2026-12-17'
+  source:
+    type: workday
+    host: iqvia.wd1.myworkdayjobs.com
+    tenant: iqvia
+    site: IQVIA
+    found_on: suggested
+  status: found
 - name: Cohere Health
   hyderabad_office: true
   domain: coherehealth.com
@@ -4492,38 +4637,83 @@
 - name: Zimmer Biomet
   hyderabad_office: true
   domain: zimmerbiomet.com
-  careers_url: https://careers.zimmerbiomet.com/
+  careers_url: https://careers.zimmerbiomet.com/us/en
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: phenom
+    host: careers.zimmerbiomet.com
+    refnum: ZBUZBRUS
+    locale: en_us
+    found_on: https://careers.zimmerbiomet.com/us/en
+  status: found
 - name: McDonald's
   hyderabad_office: true
   domain: mcdonalds.com
   careers_url: https://careers.mcdonalds.com/
   group: GCC
+  checked: '2026-12-17'
+  status: not_found
 - name: Costco
   hyderabad_office: true
   domain: costco.com
-  careers_url: https://www.costco.com/jobs.html
+  careers_url: https://careers.costco.com/
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: jibe
+    base: https://careers.costco.com
+    found_on: https://careers.costco.com/
+  status: found
 - name: Marriott International
   hyderabad_office: true
   domain: marriott.com
   careers_url: https://careers.marriott.com/
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: oracle_hcm
+    host: ejwl.fa.us2.oraclecloud.com
+    site: CX
+    found_on: https://careers.marriott.com/
+  status: found
 - name: PepsiCo
   hyderabad_office: true
   domain: pepsico.com
   careers_url: https://www.pepsicojobs.com/main/
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: jibe
+    base: https://www.pepsicojobs.com
+    found_on: https://www.pepsicojobs.com/main/
+  status: found
 - name: Procter & Gamble
   hyderabad_office: true
   domain: pg.com
-  careers_url: https://www.pgcareers.com/
+  careers_url: https://www.pgcareers.com/us/en
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: phenom
+    host: www.pgcareers.com
+    refnum: PGBPGNGLOBAL
+    locale: en_us
+    found_on: https://www.pgcareers.com/us/en
+  status: found
 - name: Southwest Airlines
   hyderabad_office: true
   domain: southwest.com
-  careers_url: https://careers.southwestair.com/
+  careers_url: https://careers.southwestair.com/us/en/
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: phenom
+    host: careers.southwestair.com
+    refnum: SOUTUS
+    locale: en_us
+    found_on: https://careers.southwestair.com/us/en/
+  status: found
 - name: Entain
   hyderabad_office: true
   domain: entaingroup.com
@@ -4532,26 +4722,55 @@
   try:
   - type: smartrecruiters
     id: Entain
+  checked: '2026-12-17'
+  source:
+    type: smartrecruiters
+    id: Entain
+    found_on: suggested
+  status: found
 - name: Dell Technologies
   hyderabad_office: true
   domain: dell.com
-  careers_url: https://jobs.dell.com/
+  careers_url: https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs
   group: GCC
   try:
   - type: workday
     host: dell.wd1.myworkdayjobs.com
     tenant: dell
     site: External
+  checked: '2026-12-17'
+  source:
+    type: api
+    url: https://enterpriseplatform.dell.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1001,facetsList=WORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS%3BLOCATIONS,limit=25,sortBy=POSTING_DATES_DESC
+    method: GET
+    items_path:
+    - items
+    - 0
+    - requisitionList
+    fields:
+      title: Title
+      id: Id
+      location: workLocation
+      posted: PostedDate
+    headers:
+      content-type: application/vnd.oracle.adf.resourceitem+json;charset=utf-8
+    page_url: https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs
+    url_template: https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/{id}
+  status: found
 - name: Pegasystems
   hyderabad_office: true
   domain: pega.com
   careers_url: https://www.pega.com/about/careers
   group: GCC
+  checked: '2026-12-17'
+  status: not_found
 - name: SS&C Technologies
   hyderabad_office: true
   domain: ssctech.com
   careers_url: https://www.ssctech.com/careers
   group: GCC
+  checked: '2026-12-17'
+  status: not_found
 - name: Broadcom
   hyderabad_office: true
   domain: broadcom.com
@@ -4562,6 +4781,14 @@
     host: broadcom.wd1.myworkdayjobs.com
     tenant: broadcom
     site: External_Career
+  checked: '2026-12-17'
+  source:
+    type: workday
+    host: broadcom.wd1.myworkdayjobs.com
+    tenant: broadcom
+    site: External_Career
+    found_on: suggested
+  status: found
 - name: Marvell
   hyderabad_office: true
   domain: marvell.com
@@ -4572,6 +4799,15 @@
     host: marvell.wd1.myworkdayjobs.com
     tenant: marvell
     site: MarvellCareers
+  checked: '2026-12-17'
+  source:
+    type: workday
+    host: marvell.wd1.myworkdayjobs.com
+    tenant: marvell
+    site: MarvellCareers
+    found_on: https://www.marvell.com/company/careers.html
+    browser: true
+  status: found
 - name: Microchip Technology
   hyderabad_office: true
   domain: microchip.com
@@ -4582,16 +4818,51 @@
     host: wd5.myworkdaysite.com
     tenant: microchiphr
     site: External
+  checked: '2026-12-17'
+  source:
+    type: workday
+    host: wd5.myworkdaysite.com
+    tenant: microchiphr
+    site: External
+    found_on: suggested
+  status: found
 - name: NXP Semiconductors
   hyderabad_office: true
   domain: nxp.com
-  careers_url: https://www.nxp.com/company/about-nxp/careers:CAREERS
+  careers_url: https://nxp.myworkdayjobs.com/careers
   group: GCC
   try:
   - type: workday
     host: nxp.wd3.myworkdayjobs.com
     tenant: nxp
     site: careers
+  checked: '2026-12-17'
+  source:
+    type: api
+    url: https://nxp.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+    method: POST
+    items_path:
+    - jobPostings
+    fields:
+      title: title
+      url: externalPath
+      location: locationsText
+      posted: postedOn
+    headers:
+      accept: application/json
+      content-type: application/json
+    page_url: https://nxp.myworkdayjobs.com/careers
+    body: '{"appliedFacets":{},"limit":20,"offset":0,"searchText":""}'
+    paging:
+      where: body
+      path:
+      - offset
+      kind: offset
+      start: 0
+      size: 20
+      size_path:
+      - limit
+  status: found
 - name: Analog Devices
   hyderabad_office: true
   domain: analog.com
@@ -4602,21 +4873,32 @@
     host: analogdevices.wd1.myworkdayjobs.com
     tenant: analogdevices
     site: External
+  checked: '2026-12-17'
+  status: not_found
 - name: Applied Materials
   hyderabad_office: true
   domain: appliedmaterials.com
-  careers_url: https://www.appliedmaterials.com/us/en/careers.html
+  careers_url: https://careers.appliedmaterials.com/careers?start=0&pid=790312945109&sort_by=hot
   group: GCC
   try:
   - type: workday
     host: amat.wd1.myworkdayjobs.com
     tenant: amat
     site: External
+  checked: '2026-12-17'
+  source:
+    type: eightfold
+    host: careers.appliedmaterials.com
+    domain: appliedmaterials.com
+    found_on: https://careers.appliedmaterials.com/careers?start=0&pid=790312945109&sort_by=hot
+  status: found
 - name: Silicon Labs
   hyderabad_office: true
   domain: silabs.com
   careers_url: https://www.silabs.com/about-us/careers
   group: GCC
+  checked: '2026-12-17'
+  status: not_found
 - name: Astera Labs
   hyderabad_office: true
   domain: asteralabs.com
@@ -4638,6 +4920,8 @@
     host: akamai.wd1.myworkdayjobs.com
     tenant: akamai
     site: akamai_careers
+  checked: '2026-12-17'
+  status: not_found
 - name: Zoom
   hyderabad_office: true
   domain: zoom.com
@@ -4648,24 +4932,45 @@
     host: zoom.wd5.myworkdayjobs.com
     tenant: zoom
     site: Zoom
+  checked: '2026-12-17'
+  source:
+    type: workday
+    host: zoom.wd5.myworkdayjobs.com
+    tenant: zoom
+    site: Zoom
+    found_on: suggested
+  status: found
 - name: Opendoor
   hyderabad_office: true
   domain: opendoor.com
-  careers_url: https://www.opendoor.com/careers
+  careers_url: https://www.opendoor.com/careers/open-positions
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: dom
+    url: https://www.opendoor.com/careers/open-positions
+  status: found
 - name: Skillsoft
   hyderabad_office: true
   domain: skillsoft.com
-  careers_url: https://www.skillsoft.com/careers
+  careers_url: https://www.skillsoft.com/about/careers/current-opportunities
   group: GCC
   try:
   - type: greenhouse
     token: skillsoft
+  checked: '2026-12-17'
+  source:
+    type: greenhouse
+    token: skillsoft
+    found_on: https://www.skillsoft.com/about/careers/current-opportunities
+  status: found
 - name: Vertafore
   hyderabad_office: true
   domain: vertafore.com
-  careers_url: https://www.vertafore.com/careers
+  careers_url: https://www.vertafore.com/about/join-our-team
   group: GCC
+  checked: '2026-12-17'
+  status: not_found
 - name: Nasuni
   hyderabad_office: true
   domain: nasuni.com
@@ -4693,34 +4998,72 @@
   domain: acumatica.com
   careers_url: https://www.acumatica.com/careers/
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: smartrecruiters
+    id: Acumatica
+    found_on: https://www.acumatica.com/careers/
+  status: found
 - name: Billtrust
   hyderabad_office: true
   domain: billtrust.com
-  careers_url: https://www.billtrust.com/careers
+  careers_url: https://www.billtrust.com/careers/job-openings
   group: GCC
   try:
   - type: greenhouse
     token: billtrust
+  checked: '2026-12-17'
+  source:
+    type: greenhouse
+    token: billtrust
+    found_on: https://www.billtrust.com/careers/job-openings
+  status: found
 - name: Temenos
   hyderabad_office: true
   domain: temenos.com
-  careers_url: https://www.temenos.com/careers/
+  careers_url: https://www.temenos.com/about-us/careers/
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: workday
+    host: temenos.wd103.myworkdayjobs.com
+    tenant: temenos
+    site: Temenoscareers
+    found_on: https://www.temenos.com/about-us/careers/
+    browser: true
+  status: found
 - name: Telstra
   hyderabad_office: true
   domain: telstra.com
-  careers_url: https://careers.telstra.com/
+  careers_url: https://www.telstra.com.au/careers
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: workday
+    host: telstra.wd3.myworkdayjobs.com
+    tenant: telstra
+    site: Telstra_Careers
+    found_on: https://www.telstra.com.au/careers
+    browser: true
+  status: found
 - name: ZF Group
   hyderabad_office: true
   domain: zf.com
-  careers_url: https://jobs.zf.com/
+  careers_url: https://career5.successfactors.eu
   group: GCC
+  checked: '2026-12-17'
+  status: not_found
+  careers_system: successfactors
 - name: TechnipFMC
   hyderabad_office: true
   domain: technipfmc.com
-  careers_url: https://www.technipfmc.com/en/careers/
+  careers_url: https://careers.technipfmc.com/go/View-all-careers/9421700/
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: dom
+    url: https://careers.technipfmc.com/go/View-all-careers/9421700/
+  status: found
 - name: Model N
   hyderabad_office: true
   domain: modeln.com
@@ -4735,8 +5078,14 @@
 - name: Planful
   hyderabad_office: true
   domain: planful.com
-  careers_url: https://planful.com/careers/
+  careers_url: https://planful.com/jobs/careers-list/
   group: GCC
+  checked: '2026-12-17'
+  source:
+    type: greenhouse
+    token: hostanalytics
+    found_on: https://planful.com/jobs/careers-list/
+  status: found
 - name: Gainsight
   hyderabad_office: true
   domain: gainsight.com
@@ -4762,33 +5111,55 @@
 - name: Phenom
   hyderabad_office: true
   domain: phenom.com
-  careers_url: https://www.phenom.com/careers
+  careers_url: https://careers.phenom.com/us/en
   group: product company
+  checked: '2026-12-17'
+  source:
+    type: phenom
+    host: careers.phenom.com
+    refnum: PHENA0059
+    locale: en_us
+    found_on: https://careers.phenom.com/us/en
+  status: found
 - name: ValueMomentum
   hyderabad_office: true
   domain: valuemomentum.com
   careers_url: https://www.valuemomentum.com/careers/
   group: product company
+  checked: '2026-12-17'
+  status: not_found
 - name: Loyalty Juggernaut
   hyderabad_office: true
   domain: lji.io
   careers_url: https://www.lji.io/careers
   group: product company
+  checked: '2026-12-17'
+  status: not_found
 - name: SplashBI
   hyderabad_office: true
   domain: splashbi.com
-  careers_url: https://splashbi.com/careers/
+  careers_url: https://careers.splashbi.com/
   group: product company
+  checked: '2026-12-17'
+  source:
+    type: dom
+    url: https://careers.splashbi.com/
+    assume_india: true
+  status: found
 - name: Innovapptive
   hyderabad_office: true
   domain: innovapptive.com
-  careers_url: https://www.innovapptive.com/careers
+  careers_url: https://www.innovapptive.com/company/careers
   group: product company
+  checked: '2026-12-17'
+  status: not_found
 - name: KFin Technologies
   hyderabad_office: true
   domain: kfintech.com
   careers_url: https://www.kfintech.com/careers/
   group: product company
+  checked: '2026-12-17'
+  status: not_found
 - name: Thoughtworks
   hyderabad_office: true
   domain: thoughtworks.com
@@ -4797,86 +5168,197 @@
   try:
   - type: ashby
     name: thoughtworks
+  checked: '2026-12-17'
+  source:
+    type: api
+    url: https://www.thoughtworks.com/rest/careersv2/jobs
+    method: GET
+    items_path:
+    - jobs
+    fields:
+      title: name
+      location: location
+      posted: updatedAt
+    headers:
+      content-type: application/json
+    page_url: https://www.thoughtworks.com/careers/jobs
+  status: found
 - name: Swipe
   hyderabad_office: true
   domain: getswipe.in
-  careers_url: https://www.getswipe.in/careers
+  careers_url: https://careers.getswipe.in/
   group: startup
+  checked: '2026-12-17'
+  status: not_found
 - name: eKincare
   hyderabad_office: true
   domain: ekincare.com
-  careers_url: https://www.ekincare.com/careers
+  careers_url: https://ekincare.zohorecruit.in/jobs/Careers
   group: startup
+  checked: '2026-12-17'
+  source:
+    type: dom
+    url: https://ekincare.zohorecruit.in/jobs/Careers
+    assume_india: true
+  status: found
 - name: Landeed
   hyderabad_office: true
   domain: landeed.com
-  careers_url: https://landeed.com/careers
+  careers_url: https://www.ycombinator.com/companies/landeed/jobs
   group: startup
+  checked: '2026-12-17'
+  source:
+    type: dom
+    url: https://www.ycombinator.com/companies/landeed/jobs
+    assume_india: true
+  status: found
 - name: Infinity Learn
   hyderabad_office: true
   domain: infinitylearn.com
   careers_url: https://infinitylearn.com/careers
   group: startup
+  checked: '2026-12-17'
+  status: not_found
 - name: Bhanzu
   hyderabad_office: true
   domain: bhanzu.com
-  careers_url: https://bhanzu.com/careers
+  careers_url: https://exploringinfinities.keka.com/careers
   group: startup
+  checked: '2026-12-17'
+  source:
+    type: api
+    url: https://exploringinfinities.keka.com/careers/api/embedjobs/default/active/3f2a7356-33fc-4103-a523-cfd2808fe2d6
+    method: GET
+    items_path: []
+    fields:
+      title: title
+      id: id
+      location: jobLocations
+      desc: description
+      exp_text: experience
+    headers: {}
+    page_url: https://exploringinfinities.keka.com/careers
+    url_template: https://exploringinfinities.keka.com/careers/jobdetails/{id}
+  status: found
 - name: Skyroot Aerospace
   hyderabad_office: true
   domain: skyroot.in
-  careers_url: https://www.skyroot.in/careers
+  careers_url: https://skyroot.zohorecruit.in/jobs/Careers
   group: startup
+  checked: '2026-12-17'
+  source:
+    type: dom
+    url: https://skyroot.zohorecruit.in/jobs/Careers
+    assume_india: true
+  status: found
 - name: Dhruva Space
   hyderabad_office: true
   domain: dhruvaspace.com
   careers_url: https://www.dhruvaspace.com/careers
   group: startup
+  checked: '2026-12-17'
+  status: not_found
 - name: Zen Technologies
   hyderabad_office: true
   domain: zentechnologies.com
   careers_url: https://www.zentechnologies.com/careers
   group: startup
+  checked: '2026-12-17'
+  source:
+    type: api
+    url: https://zenappcenter.com/talent-acquisition/api/v1/public/careers/jobs?limit=100&page=1
+    method: GET
+    items_path:
+    - data
+    - items
+    fields:
+      title: title
+      id: id
+      location: location
+      posted: postedOn
+      exp_text: experience
+    headers:
+      accept: application/json
+    page_url: https://www.zentechnologies.com/careers
+    paging:
+      where: query
+      path:
+      - page
+      kind: page
+      start: 1
+      size: 100
+  status: found
 - name: Fresh Bus
   hyderabad_office: true
   domain: freshbus.com
   careers_url: https://www.freshbus.com/careers
   group: startup
+  checked: '2026-12-17'
+  status: not_found
 - name: Wipro
   hyderabad_office: true
   domain: wipro.com
-  careers_url: https://careers.wipro.com/
+  careers_url: https://careers.wipro.com/search/?q=&locationsearch=&searchResultView=LIST
   group: IT services
+  checked: '2026-12-17'
+  source:
+    type: dom
+    url: https://careers.wipro.com/search/?q=&locationsearch=&searchResultView=LIST
+  status: found
 - name: Tech Mahindra
   hyderabad_office: true
   domain: techmahindra.com
   careers_url: https://careers.techmahindra.com/
   group: IT services
+  checked: '2026-12-17'
+  status: not_found
 - name: CGI
   hyderabad_office: true
   domain: cgi.com
   careers_url: https://www.cgi.com/en/careers
   group: IT services
+  checked: '2026-12-17'
+  status: not_found
 - name: Virtusa
   hyderabad_office: true
   domain: virtusa.com
   careers_url: https://www.virtusa.com/careers
   group: IT services
+  checked: '2026-12-17'
+  status: not_found
 - name: Cyient
   hyderabad_office: true
   domain: cyient.com
   careers_url: https://www.cyient.com/careers
   group: IT services
+  checked: '2026-12-17'
+  status: not_found
 - name: KPMG India
   hyderabad_office: true
   domain: kpmg.com
   careers_url: https://kpmg.com/in/en/careers.html
   group: IT services
+  checked: '2026-12-17'
+  source:
+    type: oracle_hcm
+    host: ejgk.fa.em2.oraclecloud.com
+    site: CX_3
+    found_on: https://kpmg.com/in/en/careers.html
+  status: found
 - name: Synechron
   hyderabad_office: true
   domain: synechron.com
   careers_url: https://www.synechron.com/careers
   group: IT services
+  checked: '2026-12-17'
+  source:
+    type: workday
+    host: synechron.wd1.myworkdayjobs.com
+    tenant: synechron
+    site: SynechronCareers
+    found_on: https://www.synechron.com/careers
+    browser: true
+  status: found
 - name: DXC Technology
   hyderabad_office: true
   domain: dxc.com
@@ -4887,3 +5369,11 @@
     host: dxctechnology.wd1.myworkdayjobs.com
     tenant: dxctechnology
     site: DXCJobs
+  checked: '2026-12-17'
+  source:
+    type: workday
+    host: dxctechnology.wd1.myworkdayjobs.com
+    tenant: dxctechnology
+    site: DXCJobs
+    found_on: suggested
+  status: found

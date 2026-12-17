@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-13T16:54:11+00:00",
- "tracked": 330,
- "total": 419,
+ "generated_at": "2026-12-17T06:59:01+00:00",
+ "tracked": 390,
+ "total": 510,
  "results": [
   {
    "source": {
@@ -30,6 +30,33 @@
   {
    "name": "Accordion India",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "smartrecruiters",
+    "id": "Acumatica",
+    "found_on": "https://www.acumatica.com/careers/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 0,
+    "india": 0,
+    "via": "http",
+    "sample": []
+   },
+   "via": "browser",
+   "careers_url": "https://www.acumatica.com/careers/",
+   "notes": [],
+   "name": "Acumatica"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.akamai.com/careers",
+   "notes": [
+    "suggested workday didn't work: HTTPError: HTTP 422 from https://akamai.wd1.myworkdayjobs.com/wday/cxs/akamai/akamai_careers/jobs"
+   ],
+   "name": "Akamai"
   },
   {
    "source": null,
@@ -104,8 +131,77 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
+   "source": {
+    "type": "workday",
+    "host": "ameriprise.wd5.myworkdayjobs.com",
+    "tenant": "ameriprise",
+    "site": "Ameriprise",
+    "found_on": "suggested"
+   },
+   "verify": {
+    "ok": true,
+    "total": 43,
+    "india": 43,
+    "via": "browser",
+    "sample": [
+     "Settlement Analyst",
+     "Administrative Assistant - Process Trainee",
+     "Lead Business Analyst"
+    ]
+   },
+   "via": "suggested",
+   "careers_url": "https://www.ameriprise.com/careers",
+   "notes": [],
+   "name": "Ameriprise Financial"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.amgen.com/en",
+   "notes": [
+    "suggested workday didn't work: TimeoutError: time budget for this company used up",
+    "eightfold found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at U"
+   ],
+   "name": "Amgen"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [
+    "suggested workday didn't work: TimeoutError: time budget for this company used up"
+   ],
+   "name": "Analog Devices"
+  },
+  {
    "name": "apna",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "eightfold",
+    "host": "careers.appliedmaterials.com",
+    "domain": "appliedmaterials.com",
+    "found_on": "https://careers.appliedmaterials.com/careers?start=0&pid=790312945109&sort_by=hot"
+   },
+   "verify": {
+    "ok": true,
+    "total": 40,
+    "india": 40,
+    "via": "http",
+    "sample": [
+     "Electrical Engineer",
+     "Algorithm Developer",
+     "Mechanical Engineer III"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://careers.appliedmaterials.com/careers?start=0&pid=790312945109&sort_by=hot",
+   "notes": [
+    "suggested workday didn't work: TimeoutError: time budget for this company used up",
+    "talentbrew found but failed: HTTPError: HTTP 404 from https://careers.appliedmaterials.com/search-jobs/results?ActiveFacetID=0&CurrentPage=1&RecordsPerPag"
+   ],
+   "name": "Applied Materials"
   },
   {
    "name": "Arctic Wolf",
@@ -152,8 +248,73 @@
    "name": "Beacon.li"
   },
   {
+   "source": {
+    "type": "api",
+    "url": "https://exploringinfinities.keka.com/careers/api/embedjobs/default/active/3f2a7356-33fc-4103-a523-cfd2808fe2d6",
+    "method": "GET",
+    "items_path": [],
+    "fields": {
+     "title": "title",
+     "id": "id",
+     "location": "jobLocations",
+     "desc": "description",
+     "exp_text": "experience"
+    },
+    "headers": {},
+    "page_url": "https://exploringinfinities.keka.com/careers",
+    "url_template": "https://exploringinfinities.keka.com/careers/jobdetails/{id}",
+    "sample_titles": [
+     "Maths Subject Matter Expert",
+     "English Teacher - US Shift",
+     "Math Teacher (US Shift)",
+     "Business Manager",
+     "Presales - Trainee"
+    ],
+    "found_count": 10
+   },
+   "verify": {
+    "ok": true,
+    "total": 10,
+    "india": 8,
+    "via": "http",
+    "sample": [
+     "Maths Subject Matter Expert",
+     "English Teacher - US Shift",
+     "Math Teacher (US Shift)"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://exploringinfinities.keka.com/careers",
+   "notes": [],
+   "name": "Bhanzu"
+  },
+  {
    "name": "bigbasket",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "billtrust",
+    "found_on": "https://www.billtrust.com/careers/job-openings"
+   },
+   "verify": {
+    "ok": true,
+    "total": 16,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "Account Executive (Corporate)",
+     "Account Executive (Enterprise)",
+     "Account Manager (Corporate)"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.billtrust.com/careers/job-openings",
+   "notes": [
+    "suggested greenhouse didn't work: no India jobs"
+   ],
+   "name": "Billtrust"
   },
   {
    "source": null,
@@ -209,8 +370,42 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
+   "source": {
+    "type": "workday",
+    "host": "broadcom.wd1.myworkdayjobs.com",
+    "tenant": "broadcom",
+    "site": "External_Career",
+    "found_on": "suggested"
+   },
+   "verify": {
+    "ok": true,
+    "total": 76,
+    "india": 76,
+    "via": "browser",
+    "sample": [
+     "Technical Support Engineer",
+     "PCIe Verification Engineer",
+     "STAFF DFT Engineer"
+    ]
+   },
+   "via": "suggested",
+   "careers_url": "https://www.broadcom.com/company/careers",
+   "notes": [],
+   "name": "Broadcom"
+  },
+  {
    "name": "Capillary Technologies",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.elevancehealth.com/",
+   "notes": [
+    "suggested workday didn't work: TimeoutError: time budget for this company used up",
+    "workday found but failed: TimeoutError: time budget for this company used up"
+   ],
+   "name": "Carelon Global Solutions"
   },
   {
    "source": {
@@ -272,13 +467,52 @@
   {
    "source": null,
    "unsupported": null,
+   "careers_url": "https://www.cgi.com/en/careers",
+   "notes": [],
+   "name": "CGI"
+  },
+  {
+   "source": null,
+   "unsupported": null,
    "careers_url": "https://www.linkedin.com/company/chargebee/jobs/",
    "notes": [],
    "name": "Chargebee Technologies Pvt. Ltd."
   },
   {
+   "source": {
+    "type": "talentbrew",
+    "base": "https://www.schwabjobs.com",
+    "found_on": "https://www.schwabjobs.com/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 295,
+    "india": 11,
+    "via": "http",
+    "sample": [
+     "Unified Communications Engineer",
+     "Sr. SRE - Site Reliability Engineer",
+     "Sr. Specialist \u2013 Construction Project Coordination"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.schwabjobs.com/",
+   "notes": [],
+   "name": "Charles Schwab"
+  },
+  {
    "name": "Chubb",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.cibc.com/en/about-cibc/careers.html",
+   "notes": [
+    "suggested workday didn't work: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at U",
+    "workday found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at U"
+   ],
+   "name": "CIBC"
   },
   {
    "source": {
@@ -312,6 +546,29 @@
    "careers_url": null,
    "notes": [],
    "name": "Circles"
+  },
+  {
+   "source": {
+    "type": "oracle_hcm",
+    "host": "hcgn.fa.us2.oraclecloud.com",
+    "site": "CX_1",
+    "found_on": "https://jobs.citizensbank.com/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 75,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "Custodian Tech",
+     "Sr Property Project Manager- Technology",
+     "Senior Business Intelligence & Analytics Analyst - Collections & Recovery"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://jobs.citizensbank.com/",
+   "notes": [],
+   "name": "Citizens Financial Group"
   },
   {
    "source": null,
@@ -488,6 +745,35 @@
    "name": "Coschool"
   },
   {
+   "source": {
+    "type": "jibe",
+    "base": "https://careers.costco.com",
+    "found_on": "https://careers.costco.com/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 0,
+    "india": 0,
+    "via": "http",
+    "sample": []
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.costco.com/",
+   "notes": [],
+   "name": "Costco"
+  },
+  {
+   "source": null,
+   "unsupported": {
+    "type": "unsupported:icims",
+    "careers_url": "https://careers-cotiviti.icims.com",
+    "found_on": "https://www.structurehealth.com/careers"
+   },
+   "careers_url": "https://careers-cotiviti.icims.com",
+   "notes": [],
+   "name": "Cotiviti"
+  },
+  {
    "source": null,
    "unsupported": null,
    "careers_url": null,
@@ -505,6 +791,13 @@
   {
    "name": "Curefit",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.cyient.com/careers",
+   "notes": [],
+   "name": "Cyient"
   },
   {
    "name": "D. E. Shaw India Private Limited",
@@ -609,6 +902,54 @@
   },
   {
    "source": {
+    "type": "api",
+    "url": "https://enterpriseplatform.dell.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFieldsFacet.values,requisitionList.requisitionFlexFields&finder=findReqs;siteNumber=CX_1001,facetsList=WORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS%3BLOCATIONS,limit=25,sortBy=POSTING_DATES_DESC",
+    "method": "GET",
+    "items_path": [
+     "items",
+     0,
+     "requisitionList"
+    ],
+    "fields": {
+     "title": "Title",
+     "id": "Id",
+     "location": "workLocation",
+     "posted": "PostedDate"
+    },
+    "headers": {
+     "content-type": "application/vnd.oracle.adf.resourceitem+json;charset=utf-8"
+    },
+    "page_url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs",
+    "url_template": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/{id}",
+    "sample_titles": [
+     "AI Engineering Undergraduate Intern",
+     "Senior Advisor, Data Science",
+     "Electrical Senior Engineer",
+     "Senior Principal Software Engineer - IT",
+     "Mechanical Senior Principal Engineer"
+    ],
+    "found_count": 25
+   },
+   "verify": {
+    "ok": true,
+    "total": 25,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "AI Engineering Undergraduate Intern",
+     "Senior Advisor, Data Science",
+     "Electrical Senior Engineer"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs",
+   "notes": [
+    "suggested workday didn't work: HTTPError: HTTP 422 from https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs"
+   ],
+   "name": "Dell Technologies"
+  },
+  {
+   "source": {
     "type": "dom",
     "url": "https://delta.avature.net/en_US/careers/SearchJobs",
     "found_count": 30,
@@ -709,6 +1050,13 @@
    "name": "Dezerv"
   },
   {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.dhruvaspace.com/careers",
+   "notes": [],
+   "name": "Dhruva Space"
+  },
+  {
    "name": "DigiCert",
    "error": "TaskTimeout: took longer than 210s"
   },
@@ -797,6 +1145,30 @@
    "name": "Druva"
   },
   {
+   "source": {
+    "type": "workday",
+    "host": "dxctechnology.wd1.myworkdayjobs.com",
+    "tenant": "dxctechnology",
+    "site": "DXCJobs",
+    "found_on": "suggested"
+   },
+   "verify": {
+    "ok": true,
+    "total": 140,
+    "india": 140,
+    "via": "browser",
+    "sample": [
+     "Sr Analyst I Audit & Compliance / RR-0450875",
+     "Analyst II Software Engineering",
+     "Manager Project Management"
+    ]
+   },
+   "via": "suggested",
+   "careers_url": "https://careers.dxc.com/",
+   "notes": [],
+   "name": "DXC Technology"
+  },
+  {
    "name": "eBay",
    "error": "TaskTimeout: took longer than 210s"
   },
@@ -827,6 +1199,36 @@
    "name": "Eightfold"
   },
   {
+   "source": {
+    "type": "dom",
+    "url": "https://ekincare.zohorecruit.in/jobs/Careers",
+    "found_count": 8,
+    "sample_titles": [
+     "Senior Manager - Corporate Sales",
+     "Product Manager",
+     "Associate Product Manager",
+     "Director - Insurtech Partnership",
+     "Director - Affinity Partnership"
+    ],
+    "assume_india": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 8,
+    "india": 8,
+    "via": "browser",
+    "sample": [
+     "Senior Manager - Corporate Sales",
+     "Product Manager",
+     "Associate Product Manager"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://ekincare.zohorecruit.in/jobs/Careers",
+   "notes": [],
+   "name": "eKincare"
+  },
+  {
    "source": null,
    "unsupported": null,
    "careers_url": "https://www.ea.com/careers",
@@ -834,6 +1236,32 @@
     "search: 0 candidate pages"
    ],
    "name": "Electronic Arts (EA)"
+  },
+  {
+   "source": {
+    "type": "phenom",
+    "host": "careers.lilly.com",
+    "refnum": "LILLUS",
+    "locale": "en_us",
+    "found_on": "https://careers.lilly.com/us/en"
+   },
+   "verify": {
+    "ok": true,
+    "total": 22,
+    "india": 22,
+    "via": "http",
+    "sample": [
+     "Principal Application Support Engineering \u2013 AI Products & Agents",
+     "Linux platform engineer",
+     "Advisor / Sr Advisor \u2013 Synthetic Molecule Analytical Chemistry"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.lilly.com/us/en",
+   "notes": [
+    "suggested workday didn't work: HTTPError: HTTP 422 from https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+   ],
+   "name": "Eli Lilly"
   },
   {
    "source": {
@@ -863,6 +1291,27 @@
    "careers_url": null,
    "notes": [],
    "name": "Emiza Inc."
+  },
+  {
+   "source": {
+    "type": "smartrecruiters",
+    "id": "Entain",
+    "found_on": "suggested"
+   },
+   "verify": {
+    "ok": true,
+    "total": 2,
+    "india": 2,
+    "via": "http",
+    "sample": [
+     "Senior Data & Analytics Analyst",
+     "Global Payroll Analyst"
+    ]
+   },
+   "via": "suggested",
+   "careers_url": "https://www.entaincareers.com/",
+   "notes": [],
+   "name": "Entain"
   },
   {
    "name": "Ericsson",
@@ -1000,6 +1449,37 @@
    "careers_url": "https://www.careers.ford.com/en",
    "notes": [],
    "name": "Ford Motor Company"
+  },
+  {
+   "source": {
+    "type": "phenom",
+    "host": "careers.franklintempleton.com",
+    "refnum": "FTGFTMUS",
+    "locale": "en_us",
+    "found_on": "https://careers.franklintempleton.com/us/en"
+   },
+   "verify": {
+    "ok": true,
+    "total": 106,
+    "india": 106,
+    "via": "http",
+    "sample": [
+     "Lead AI Engineer (Technical Architect)",
+     "Customer Service Representative",
+     "Branch Services"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.franklintempleton.com/us/en",
+   "notes": [],
+   "name": "Franklin Templeton"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Fresh Bus"
   },
   {
    "source": {
@@ -1313,6 +1793,29 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
+   "source": {
+    "type": "eightfold",
+    "host": "hsbc.eightfold.ai",
+    "domain": "hsbc.com",
+    "found_on": "https://portal.careers.hsbc.com/careers?location=any&amp;pid=563774612287498&amp;domain=hsbc.com&amp;sort_by=relevance&amp;triggerGoButton=false&amp;triggerGoButton=true"
+   },
+   "verify": {
+    "ok": true,
+    "total": 30,
+    "india": 30,
+    "via": "http",
+    "sample": [
+     "Customer Service Executive",
+     "Data Scientist, CIB Business Risk",
+     "Vice President - Payment Services"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://portal.careers.hsbc.com/careers?location=any&amp;pid=563774612287498&amp;domain=hsbc.com&amp;sort_by=relevance&amp;triggerGoButton=false&amp;triggerGoButton=true",
+   "notes": [],
+   "name": "HSBC"
+  },
+  {
    "name": "IBM",
    "error": "TaskTimeout: took longer than 210s"
   },
@@ -1405,6 +1908,13 @@
   {
    "source": null,
    "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Infinity Learn"
+  },
+  {
+   "source": null,
+   "unsupported": null,
    "careers_url": "https://careers.infoedge.com/",
    "notes": [],
    "name": "Info Edge India Ltd"
@@ -1454,8 +1964,61 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.innovapptive.com/company/careers",
+   "notes": [],
+   "name": "Innovapptive"
+  },
+  {
+   "source": {
+    "type": "jibe",
+    "base": "https://careers.ice.com",
+    "found_on": "https://careers.ice.com/jobs"
+   },
+   "verify": {
+    "ok": true,
+    "total": 37,
+    "india": 36,
+    "via": "http",
+    "sample": [
+     "Automation Engineer I",
+     "Engineer, Automation Engineering",
+     "Accounts Receivable Analyst (Collections)"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.ice.com/jobs",
+   "notes": [],
+   "name": "Intercontinental Exchange (ICE)"
+  },
+  {
    "name": "interface.ai",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "iqvia.wd1.myworkdayjobs.com",
+    "tenant": "iqvia",
+    "site": "IQVIA",
+    "found_on": "suggested"
+   },
+   "verify": {
+    "ok": true,
+    "total": 41,
+    "india": 41,
+    "via": "browser",
+    "sample": [
+     "Intern",
+     "SSU CRA",
+     "Client Services Lead"
+    ]
+   },
+   "via": "suggested",
+   "careers_url": "https://jobs.iqvia.com/",
+   "notes": [],
+   "name": "IQVIA"
   },
   {
    "name": "Ivanti",
@@ -1561,6 +2124,13 @@
   {
    "source": null,
    "unsupported": null,
+   "careers_url": "https://www.kfintech.com/careers/",
+   "notes": [],
+   "name": "KFin Technologies"
+  },
+  {
+   "source": null,
+   "unsupported": null,
    "careers_url": "https://www.kissht.com/careers",
    "notes": [],
    "name": "Kissht"
@@ -1577,11 +2147,64 @@
    "name": "Kotak Mahindra Bank"
   },
   {
+   "source": {
+    "type": "oracle_hcm",
+    "host": "ejgk.fa.em2.oraclecloud.com",
+    "site": "CX_3",
+    "found_on": "https://kpmg.com/in/en/careers.html"
+   },
+   "verify": {
+    "ok": true,
+    "total": 75,
+    "india": 75,
+    "via": "http",
+    "sample": [
+     "Associate Director-GDC",
+     "DEO - Consultant, Event Management Operations",
+     "Swiss-FS-Assistant Manager-GGN"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://kpmg.com/in/en/careers.html",
+   "notes": [],
+   "name": "KPMG India"
+  },
+  {
    "source": null,
    "unsupported": null,
    "careers_url": "https://erikkulu.com/",
    "notes": [],
    "name": "Kulu"
+  },
+  {
+   "source": {
+    "type": "dom",
+    "url": "https://www.ycombinator.com/companies/landeed/jobs",
+    "found_count": 25,
+    "sample_titles": [
+     "Valuation Lead",
+     "People & Operations Associate (HR & Admin)",
+     "Priority Case Manager",
+     "VIP Client Advisor",
+     "Property Advisor - II"
+    ],
+    "assume_india": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 25,
+    "india": 25,
+    "via": "browser",
+    "sample": [
+     "Valuation Lead",
+     "People & Operations Associate (HR & Admin)",
+     "Priority Case Manager"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.ycombinator.com/companies/landeed/jobs",
+   "notes": [],
+   "name": "Landeed"
   },
   {
    "source": null,
@@ -1632,6 +2255,35 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "Loyalty Juggernaut"
+  },
+  {
+   "source": {
+    "type": "phenom",
+    "host": "career.lpl.com",
+    "refnum": "LFMLFFUS",
+    "locale": "en_us",
+    "found_on": "https://career.lpl.com/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 0,
+    "india": 0,
+    "via": "http",
+    "sample": []
+   },
+   "via": "careers page",
+   "careers_url": "https://career.lpl.com/",
+   "notes": [
+    "suggested workday didn't work: TimeoutError: time budget for this company used up"
+   ],
+   "name": "LPL Financial"
+  },
+  {
    "name": "MakeMyTrip",
    "error": "TaskTimeout: took longer than 210s"
   },
@@ -1644,8 +2296,65 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
+   "source": {
+    "type": "oracle_hcm",
+    "host": "ejwl.fa.us2.oraclecloud.com",
+    "site": "CX",
+    "found_on": "https://careers.marriott.com/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 75,
+    "india": 75,
+    "via": "http",
+    "sample": [
+     "Loss Prevention Executive",
+     "Guest Experience Supervisor",
+     "Assistant Purchase Manager"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.marriott.com/",
+   "notes": [],
+   "name": "Marriott International"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "marvell.wd1.myworkdayjobs.com",
+    "tenant": "marvell",
+    "site": "MarvellCareers",
+    "found_on": "https://www.marvell.com/company/careers.html",
+    "browser": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 50,
+    "india": 50,
+    "via": "browser",
+    "sample": [
+     "Staff/Sr Staff/Principal CAD Engineer",
+     "India Operations Manager",
+     "Advanced Package Design & Planning, Sr. Staff/Principal Engineer"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.marvell.com/company/careers.html",
+   "notes": [
+    "suggested workday didn't work: TimeoutError: time budget for this company used up"
+   ],
+   "name": "Marvell"
+  },
+  {
    "name": "Matillion",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.mcdonalds.com/",
+   "notes": [],
+   "name": "McDonald's"
   },
   {
    "name": "McKinsey & Company",
@@ -1659,8 +2368,47 @@
    "name": "Media.net"
   },
   {
+   "name": "Medtronic",
+   "error": "TaskTimeout: took longer than 210s"
+  },
+  {
    "name": "MeltPlan",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": {
+    "type": "unsupported:avature",
+    "careers_url": "https://metlife.avature.net/eventlisting",
+    "found_on": "https://www.metlifecareers.com/en_US/ml"
+   },
+   "careers_url": "https://metlife.avature.net/eventlisting",
+   "notes": [],
+   "name": "MetLife"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "wd5.myworkdaysite.com",
+    "tenant": "microchiphr",
+    "site": "External",
+    "found_on": "suggested"
+   },
+   "verify": {
+    "ok": true,
+    "total": 101,
+    "india": 101,
+    "via": "http",
+    "sample": [
+     "Principal Embedded Solutions Engineer (ESE/FAE)",
+     "Senior Engineer -I - Design",
+     "Senior Engineer \u2013 Design Engineering"
+    ]
+   },
+   "via": "suggested",
+   "careers_url": "https://careers.microchip.com/",
+   "notes": [],
+   "name": "Microchip Technology"
   },
   {
    "source": {
@@ -1845,6 +2593,16 @@
   {
    "source": null,
    "unsupported": null,
+   "careers_url": "https://www.nationwide.com/personal/about-us/careers/",
+   "notes": [
+    "suggested workday didn't work: TimeoutError: time budget for this company used up",
+    "workday found but failed: TimeoutError: time budget for this company used up"
+   ],
+   "name": "Nationwide"
+  },
+  {
+   "source": null,
+   "unsupported": null,
    "careers_url": "https://jobs.natwestgroup.com/",
    "notes": [],
    "name": "NatWest Group"
@@ -1891,6 +2649,16 @@
    "name": "noon"
   },
   {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.novartis.com/careers/career-search",
+   "notes": [
+    "suggested workday didn't work: TimeoutError: time budget for this company used up",
+    "workday found but failed: TimeoutError: time budget for this company used up"
+   ],
+   "name": "Novartis"
+  },
+  {
    "source": {
     "type": "workday",
     "host": "nttglobaldatacenters.wd501.myworkdayjobs.com",
@@ -1917,6 +2685,65 @@
   {
    "name": "Nutanix",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "api",
+    "url": "https://nxp.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+    "method": "POST",
+    "items_path": [
+     "jobPostings"
+    ],
+    "fields": {
+     "title": "title",
+     "url": "externalPath",
+     "location": "locationsText",
+     "posted": "postedOn"
+    },
+    "headers": {
+     "accept": "application/json",
+     "content-type": "application/json"
+    },
+    "page_url": "https://nxp.myworkdayjobs.com/careers",
+    "body": "{\"appliedFacets\":{},\"limit\":20,\"offset\":0,\"searchText\":\"\"}",
+    "paging": {
+     "where": "body",
+     "path": [
+      "offset"
+     ],
+     "kind": "offset",
+     "start": 0,
+     "size": 20,
+     "size_path": [
+      "limit"
+     ]
+    },
+    "sample_titles": [
+     "Senior Application Engineer \u2013 Robotics MCU & Motor Control",
+     "Entry Level Business Intelligence Engineer (AI-Enabled)",
+     "Product Definiter Industrial/Datacenter protection drivers (SSBC, Hot swap)",
+     "IC Design Verification Engineer",
+     "High Speed SerDes System Engineer"
+    ],
+    "found_count": 20
+   },
+   "verify": {
+    "ok": true,
+    "total": 80,
+    "india": 6,
+    "via": "http",
+    "sample": [
+     "Senior Application Engineer \u2013 Robotics MCU & Motor Control",
+     "Entry Level Business Intelligence Engineer (AI-Enabled)",
+     "Product Definiter Industrial/Datacenter protection drivers (SSBC, Hot swap)"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://nxp.myworkdayjobs.com/careers",
+   "notes": [
+    "suggested workday didn't work: HTTPError: HTTP 422 from https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
+   ],
+   "name": "NXP Semiconductors"
   },
   {
    "name": "NxtWave",
@@ -2003,6 +2830,35 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
+   "source": {
+    "type": "dom",
+    "url": "https://www.opendoor.com/careers/open-positions",
+    "found_count": 60,
+    "sample_titles": [
+     "Payroll and Equity Analyst",
+     "Payroll and Equity Analyst",
+     "Senior Financial Analyst",
+     "Senior Manager, Finance",
+     "Senior Manager, Finance"
+    ]
+   },
+   "verify": {
+    "ok": true,
+    "total": 60,
+    "india": 0,
+    "via": "browser",
+    "sample": [
+     "Payroll and Equity Analyst",
+     "Payroll and Equity Analyst",
+     "Senior Financial Analyst"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.opendoor.com/careers/open-positions",
+   "notes": [],
+   "name": "Opendoor"
+  },
+  {
    "name": "Palo Alto Networks",
    "error": "TaskTimeout: took longer than 210s"
   },
@@ -2033,6 +2889,59 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.pega.com/about/careers",
+   "notes": [],
+   "name": "Pegasystems"
+  },
+  {
+   "source": {
+    "type": "jibe",
+    "base": "https://www.pepsicojobs.com",
+    "found_on": "https://www.pepsicojobs.com/main/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 199,
+    "india": 192,
+    "via": "http",
+    "sample": [
+     "BI & Reporting Manager",
+     "BI & Reporting Senior Manager",
+     "BI & Reporting Manager"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.pepsicojobs.com/main/",
+   "notes": [],
+   "name": "PepsiCo"
+  },
+  {
+   "source": {
+    "type": "phenom",
+    "host": "careers.phenom.com",
+    "refnum": "PHENA0059",
+    "locale": "en_us",
+    "found_on": "https://careers.phenom.com/us/en"
+   },
+   "verify": {
+    "ok": true,
+    "total": 24,
+    "india": 24,
+    "via": "http",
+    "sample": [
+     "Application Security Engineer II",
+     "Senior Product Manager, Agents",
+     "Business Development Manager / Sales Manager"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.phenom.com/us/en",
+   "notes": [],
+   "name": "Phenom"
+  },
+  {
    "name": "PhonePe",
    "error": "TaskTimeout: took longer than 210s"
   },
@@ -2061,6 +2970,28 @@
   {
    "name": "Pixxel",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "hostanalytics",
+    "found_on": "https://planful.com/jobs/careers-list/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 8,
+    "india": 1,
+    "via": "http",
+    "sample": [
+     "Customer Success Advocate",
+     "Principal Architect",
+     "Principal Architect"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://planful.com/jobs/careers-list/",
+   "notes": [],
+   "name": "Planful"
   },
   {
    "name": "Planview",
@@ -2098,13 +3029,59 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
+   "source": {
+    "type": "jibe",
+    "base": "https://careers.principal.com",
+    "found_on": "https://careers.principal.com/careers-home"
+   },
+   "verify": {
+    "ok": true,
+    "total": 49,
+    "india": 20,
+    "via": "http",
+    "sample": [
+     "Manager - Accounting",
+     "Disability Nurse Consultant 2",
+     "Senior Analyst - Content Producer"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.principal.com/careers-home",
+   "notes": [],
+   "name": "Principal Financial Group"
+  },
+  {
    "source": null,
    "unsupported": null,
    "careers_url": "https://careers.procore.com/",
    "notes": [
-    "suggested workday didn't work: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at U"
+    "suggested workday didn't work: HTTPError: HTTP 422 from https://procore.wd1.myworkdayjobs.com/wday/cxs/procore/External/jobs"
    ],
    "name": "Procore Technologies"
+  },
+  {
+   "source": {
+    "type": "phenom",
+    "host": "www.pgcareers.com",
+    "refnum": "PGBPGNGLOBAL",
+    "locale": "en_us",
+    "found_on": "https://www.pgcareers.com/us/en"
+   },
+   "verify": {
+    "ok": true,
+    "total": 33,
+    "india": 33,
+    "via": "http",
+    "sample": [
+     "Graphic Specialist",
+     "Senior Manager - Power Systems & Electrical Safety Technology",
+     "Senior Manager - Global Facilities Engineer (Civil Structure)"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.pgcareers.com/us/en",
+   "notes": [],
+   "name": "Procter & Gamble"
   },
   {
    "name": "Progress",
@@ -2284,6 +3261,30 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
+   "source": {
+    "type": "talentbrew",
+    "base": "https://jobs.sanofi.com",
+    "found_on": "https://jobs.sanofi.com/en"
+   },
+   "verify": {
+    "ok": true,
+    "total": 400,
+    "india": 19,
+    "via": "http",
+    "sample": [
+     "M&S-Quality Business Owner-Beijing",
+     "\u5fc3\u8840\u7ba1\u53ca\u79fb\u690d\u4e8b\u4e1a\u90e8-\u533b\u5b66\u4fe1\u606f\u6c9f\u901a\u4ee3\u8868-\u90d1\u5dde",
+     "\u5fc3\u8840\u7ba1\u53ca\u79fb\u690d\u4e8b\u4e1a\u90e8-\u533b\u5b66\u4fe1\u606f\u6c9f\u901a\u4ee3\u8868-\u676d\u5dde"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://jobs.sanofi.com/en",
+   "notes": [
+    "suggested workday didn't work: TimeoutError: time budget for this company used up"
+   ],
+   "name": "Sanofi"
+  },
+  {
    "name": "Sapiens",
    "error": "TaskTimeout: took longer than 210s"
   },
@@ -2312,6 +3313,30 @@
   {
    "name": "Schindler India",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "seic.wd1.myworkdayjobs.com",
+    "tenant": "seic",
+    "site": "SEI_Global_Services",
+    "found_on": "https://www.seic.com/careers/home"
+   },
+   "verify": {
+    "ok": true,
+    "total": 9,
+    "india": 9,
+    "via": "http",
+    "sample": [
+     "Senior Software Engineer",
+     "Senior Software Engineer",
+     "Senior Software Engineer"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.seic.com/careers/home",
+   "notes": [],
+   "name": "SEI"
   },
   {
    "source": null,
@@ -2409,6 +3434,67 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.silabs.com/about-us/careers",
+   "notes": [],
+   "name": "Silicon Labs"
+  },
+  {
+   "source": {
+    "type": "greenhouse",
+    "token": "skillsoft",
+    "found_on": "https://www.skillsoft.com/about/careers/current-opportunities"
+   },
+   "verify": {
+    "ok": true,
+    "total": 8,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "Acquisition Account Executive",
+     "Channel Operations Manager",
+     "Commercial Operations Manager"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.skillsoft.com/about/careers/current-opportunities",
+   "notes": [
+    "suggested greenhouse didn't work: no India jobs"
+   ],
+   "name": "Skillsoft"
+  },
+  {
+   "source": {
+    "type": "dom",
+    "url": "https://skyroot.zohorecruit.in/jobs/Careers",
+    "found_count": 15,
+    "sample_titles": [
+     "HOME",
+     "IT Administrator Lead",
+     "Technician - Assembly",
+     "Instrumentation and control (LabView ) Engineer",
+     "CAD Design Engineer"
+    ],
+    "assume_india": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 15,
+    "india": 15,
+    "via": "browser",
+    "sample": [
+     "HOME",
+     "IT Administrator Lead",
+     "Technician - Assembly"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://skyroot.zohorecruit.in/jobs/Careers",
+   "notes": [],
+   "name": "Skyroot Aerospace"
+  },
+  {
    "name": "slice",
    "error": "TaskTimeout: took longer than 210s"
   },
@@ -2425,6 +3511,56 @@
    "careers_url": null,
    "notes": [],
    "name": "Snabbit"
+  },
+  {
+   "source": {
+    "type": "phenom",
+    "host": "careers.southwestair.com",
+    "refnum": "SOUTUS",
+    "locale": "en_us",
+    "found_on": "https://careers.southwestair.com/us/en/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 0,
+    "india": 0,
+    "via": "http",
+    "sample": []
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.southwestair.com/us/en/",
+   "notes": [],
+   "name": "Southwest Airlines"
+  },
+  {
+   "source": {
+    "type": "dom",
+    "url": "https://careers.splashbi.com/",
+    "found_count": 8,
+    "sample_titles": [
+     "Java Developer",
+     "Sr.BI Developer",
+     "Senior Consultant \u2013 Data Pipeline / Data Integration",
+     "Pre-Sales Technical Consultant",
+     "Senior Solutions Architect"
+    ],
+    "assume_india": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 8,
+    "india": 8,
+    "via": "browser",
+    "sample": [
+     "Java Developer",
+     "Sr.BI Developer",
+     "Senior Consultant \u2013 Data Pipeline / Data Integration"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://careers.splashbi.com/",
+   "notes": [],
+   "name": "SplashBI"
   },
   {
    "source": {
@@ -2465,6 +3601,13 @@
    "careers_url": "https://www.sprinto.com/careers",
    "notes": [],
    "name": "Sprinto"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": null,
+   "notes": [],
+   "name": "SS&C Technologies"
   },
   {
    "source": null,
@@ -2524,6 +3667,89 @@
   {
    "name": "Sutherland",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://careers.getswipe.in/",
+   "notes": [],
+   "name": "Swipe"
+  },
+  {
+   "source": {
+    "type": "dom",
+    "url": "https://www.swissre.com/careers/jobSearch.html",
+    "found_count": 202,
+    "sample_titles": [
+     "Senior Client and Innovation Manager, Hong Kong (HongKongSAR, HK)",
+     "Sr Treaty Underwriting Analyst, Mexico City (MX)",
+     "Engineering Director - Productivity Engineering, Madrid (M, ES)",
+     "Projekt- und Fachspezialist - Environment & Risk Governance (befristet; Hybrid; ",
+     "Business Process Excellence Manager, Credit Insurance (Hybrid; m/f/x/d; 80-100%)"
+    ]
+   },
+   "verify": {
+    "ok": true,
+    "total": 202,
+    "india": 31,
+    "via": "browser",
+    "sample": [
+     "Senior Client and Innovation Manager, Hong Kong (HongKongSAR, HK)",
+     "Legal Counsel - Competition, Trade & Economic Sanctions (80-100% FTE), London (GB)",
+     "Senior Underwriter Facultative Property - UKI Market (Hybrid; 80-100%), London (GB)"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.swissre.com/careers/jobSearch.html",
+   "notes": [],
+   "name": "Swiss Re"
+  },
+  {
+   "source": {
+    "type": "talentbrew",
+    "base": "https://www.synchronycareers.com",
+    "found_on": "https://www.synchronycareers.com/"
+   },
+   "verify": {
+    "ok": true,
+    "total": 20,
+    "india": 8,
+    "via": "http",
+    "sample": [
+     "AVP , Quality Engineering (QE) Automation Architect ( L11 )",
+     "VP, Credit Strategy Validation & Oversight",
+     "AVP, Solution Architect (L11)"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.synchronycareers.com/",
+   "notes": [],
+   "name": "Synchrony"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "synechron.wd1.myworkdayjobs.com",
+    "tenant": "synechron",
+    "site": "SynechronCareers",
+    "found_on": "https://www.synechron.com/careers",
+    "browser": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 42,
+    "india": 42,
+    "via": "browser",
+    "sample": [
+     "Cloud Engineer \u2013 Azure, Entra ID & DevOps (GitHub, Buildkite, Terraform)",
+     "RPGLE Developer \u2013 IBM i/AS400, Production Support & DB2/400",
+     "Production L2 Support Engineer - Authentic"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.synechron.com/careers",
+   "notes": [],
+   "name": "Synechron"
   },
   {
    "source": {
@@ -2614,9 +3840,45 @@
   {
    "source": null,
    "unsupported": null,
+   "careers_url": "https://careers.techmahindra.com/",
+   "notes": [],
+   "name": "Tech Mahindra"
+  },
+  {
+   "source": null,
+   "unsupported": null,
    "careers_url": "https://techmojo.com/company/careers/",
    "notes": [],
    "name": "TechMojo Solutions"
+  },
+  {
+   "source": {
+    "type": "dom",
+    "url": "https://careers.technipfmc.com/go/View-all-careers/9421700/",
+    "found_count": 25,
+    "sample_titles": [
+     "Senior Engineer, Well Control",
+     "Quality Analyst",
+     "Engineer II-Installation Analysis",
+     "Blaster and Painter",
+     "Production Supervisor"
+    ]
+   },
+   "verify": {
+    "ok": true,
+    "total": 25,
+    "india": 0,
+    "via": "browser",
+    "sample": [
+     "Senior Engineer, Well Control",
+     "Quality Analyst",
+     "Engineer II-Installation Analysis"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://careers.technipfmc.com/go/View-all-careers/9421700/",
+   "notes": [],
+   "name": "TechnipFMC"
   },
   {
    "source": {
@@ -2647,6 +3909,54 @@
   {
    "name": "TEKsystems",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "telstra.wd3.myworkdayjobs.com",
+    "tenant": "telstra",
+    "site": "Telstra_Careers",
+    "found_on": "https://www.telstra.com.au/careers",
+    "browser": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 1,
+    "india": 1,
+    "via": "browser",
+    "sample": [
+     "Assurance Consultant"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.telstra.com.au/careers",
+   "notes": [],
+   "name": "Telstra"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "temenos.wd103.myworkdayjobs.com",
+    "tenant": "temenos",
+    "site": "Temenoscareers",
+    "found_on": "https://www.temenos.com/about-us/careers/",
+    "browser": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 4,
+    "india": 4,
+    "via": "browser",
+    "sample": [
+     "ServiceNow Architect",
+     "ServiceNow Configuration Management Specialist",
+     "ServiceNow Administrator"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.temenos.com/about-us/careers/",
+   "notes": [],
+   "name": "Temenos"
   },
   {
    "source": {
@@ -2740,6 +4050,76 @@
     "suggested oracle_hcm didn't work: Blocked: not JSON from https://careers.ti.com/errors/404: '<!doctype html>\\n<html lang=\"en\">\\n    <head>\\n        <meta ch'"
    ],
    "name": "Texas Instruments"
+  },
+  {
+   "source": {
+    "type": "phenom",
+    "host": "jobs.thermofisher.com",
+    "refnum": "TFSCGLOBAL",
+    "locale": "en_global",
+    "found_on": "https://jobs.thermofisher.com/global/en"
+   },
+   "verify": {
+    "ok": true,
+    "total": 150,
+    "india": 150,
+    "via": "http",
+    "sample": [
+     "Instrument Software Developer",
+     "CGT Lead",
+     "Manager, Customer Service"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://jobs.thermofisher.com/global/en",
+   "notes": [
+    "suggested workday didn't work: TimeoutError: time budget for this company used up"
+   ],
+   "name": "Thermo Fisher Scientific"
+  },
+  {
+   "source": {
+    "type": "api",
+    "url": "https://www.thoughtworks.com/rest/careersv2/jobs",
+    "method": "GET",
+    "items_path": [
+     "jobs"
+    ],
+    "fields": {
+     "title": "name",
+     "location": "location",
+     "posted": "updatedAt"
+    },
+    "headers": {
+     "content-type": "application/json"
+    },
+    "page_url": "https://www.thoughtworks.com/careers/jobs",
+    "sample_titles": [
+     "Lead Technology Advisory Analyst",
+     "Technology Advisory - Engagement Lead",
+     "Senior Full Stack Developer ",
+     "Senior Machine Learning Engineer",
+     "Consultant Developer (R15042)"
+    ],
+    "found_count": 51
+   },
+   "verify": {
+    "ok": true,
+    "total": 46,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "Lead Technology Advisory Analyst",
+     "Technology Advisory - Engagement Lead",
+     "Senior Full Stack Developer"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.thoughtworks.com/careers/jobs",
+   "notes": [
+    "suggested ashby didn't work: no India jobs"
+   ],
+   "name": "Thoughtworks"
   },
   {
    "name": "Tide",
@@ -2887,6 +4267,13 @@
    "name": "Unisys"
   },
   {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.valuemomentum.com/careers/",
+   "notes": [],
+   "name": "ValueMomentum"
+  },
+  {
    "name": "Vegapay",
    "error": "TaskTimeout: took longer than 210s"
   },
@@ -2897,9 +4284,27 @@
   {
    "source": null,
    "unsupported": null,
+   "careers_url": "https://www.vertafore.com/about/join-our-team",
+   "notes": [],
+   "name": "Vertafore"
+  },
+  {
+   "source": null,
+   "unsupported": null,
    "careers_url": null,
    "notes": [],
    "name": "VIRGIO"
+  },
+  {
+   "source": null,
+   "unsupported": null,
+   "careers_url": "https://www.virtusa.com/careers",
+   "notes": [],
+   "name": "Virtusa"
+  },
+  {
+   "name": "Voya India",
+   "error": "TaskTimeout: took longer than 210s"
   },
   {
    "source": null,
@@ -2916,6 +4321,31 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
+   "source": {
+    "type": "workday",
+    "host": "westernunion.wd5.myworkdayjobs.com",
+    "tenant": "westernunion",
+    "site": "WesternUnionJobs",
+    "found_on": "https://careers.westernunion.com/",
+    "browser": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 1,
+    "india": 1,
+    "via": "browser",
+    "sample": [
+     "Specialist, Customer Analytics"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.westernunion.com/",
+   "notes": [
+    "suggested workday didn't work: HTTPError: HTTP 404 from https://westernunion.wd5.myworkdayjobs.com/wday/cxs/westernunion/WesternUnionCareers/jobs"
+   ],
+   "name": "Western Union"
+  },
+  {
    "source": null,
    "unsupported": null,
    "careers_url": "https://whatfix.com/careers/",
@@ -2928,6 +4358,35 @@
    "careers_url": null,
    "notes": [],
    "name": "Wint Wealth"
+  },
+  {
+   "source": {
+    "type": "dom",
+    "url": "https://careers.wipro.com/search/?q=&locationsearch=&searchResultView=LIST",
+    "found_count": 10,
+    "sample_titles": [
+     "Configurator - L4",
+     "TECHNO FUNCTIONAL CONSULTANT L1",
+     "BMC Helix ITSM- Senior Developer",
+     "BMC Control M - Architect",
+     "Retail Associate"
+    ]
+   },
+   "verify": {
+    "ok": true,
+    "total": 90,
+    "india": 0,
+    "via": "browser",
+    "sample": [
+     "Configurator - L4",
+     "TECHNO FUNCTIONAL CONSULTANT L1",
+     "BMC Helix ITSM- Senior Developer"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://careers.wipro.com/search/?q=&locationsearch=&searchResultView=LIST",
+   "notes": [],
+   "name": "Wipro"
   },
   {
    "name": "Wise",
@@ -3013,6 +4472,58 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
+   "source": {
+    "type": "api",
+    "url": "https://zenappcenter.com/talent-acquisition/api/v1/public/careers/jobs?limit=100&page=1",
+    "method": "GET",
+    "items_path": [
+     "data",
+     "items"
+    ],
+    "fields": {
+     "title": "title",
+     "id": "id",
+     "location": "location",
+     "posted": "postedOn",
+     "exp_text": "experience"
+    },
+    "headers": {
+     "accept": "application/json"
+    },
+    "page_url": "https://www.zentechnologies.com/careers",
+    "paging": {
+     "where": "query",
+     "path": [
+      "page"
+     ],
+     "kind": "page",
+     "start": 1,
+     "size": 100
+    },
+    "sample_titles": [
+     "System Administrator (IT Support)",
+     "Sr Technician (CNC)",
+     "Executive (Marketing)"
+    ],
+    "found_count": 3
+   },
+   "verify": {
+    "ok": true,
+    "total": 3,
+    "india": 1,
+    "via": "http",
+    "sample": [
+     "System Administrator (IT Support)",
+     "Sr Technician (CNC)",
+     "Executive (Marketing)"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.zentechnologies.com/careers",
+   "notes": [],
+   "name": "Zen Technologies"
+  },
+  {
    "source": null,
    "unsupported": null,
    "careers_url": null,
@@ -3021,10 +4532,94 @@
   },
   {
    "source": null,
+   "unsupported": {
+    "type": "unsupported:successfactors",
+    "careers_url": "https://career5.successfactors.eu",
+    "found_on": "https://jobs.zf.com/"
+   },
+   "careers_url": "https://career5.successfactors.eu",
+   "notes": [],
+   "name": "ZF Group"
+  },
+  {
+   "source": {
+    "type": "phenom",
+    "host": "careers.zimmerbiomet.com",
+    "refnum": "ZBUZBRUS",
+    "locale": "en_us",
+    "found_on": "https://careers.zimmerbiomet.com/us/en"
+   },
+   "verify": {
+    "ok": true,
+    "total": 45,
+    "india": 45,
+    "via": "http",
+    "sample": [
+     "District Manager, Pune",
+     "Senior Internal Auditor",
+     "Senior IT Business Analyst"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.zimmerbiomet.com/us/en",
+   "notes": [],
+   "name": "Zimmer Biomet"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "zoetis.wd5.myworkdayjobs.com",
+    "tenant": "zoetis",
+    "site": "zoetis",
+    "found_on": "https://www.zoetis.com/join-us"
+   },
+   "verify": {
+    "ok": true,
+    "total": 160,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "Formulation Specialist I (3rd Shift)",
+     "Diagnostics Technical Specialist",
+     "Diagnostics Solutions Consultant"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://www.zoetis.com/join-us",
+   "notes": [
+    "suggested workday didn't work: TimeoutError: time budget for this company used up"
+   ],
+   "name": "Zoetis"
+  },
+  {
+   "source": null,
    "unsupported": null,
    "careers_url": "https://www.eternal.com/careers/",
    "notes": [],
    "name": "Zomato"
+  },
+  {
+   "source": {
+    "type": "workday",
+    "host": "zoom.wd5.myworkdayjobs.com",
+    "tenant": "zoom",
+    "site": "Zoom",
+    "found_on": "suggested"
+   },
+   "verify": {
+    "ok": true,
+    "total": 2,
+    "india": 2,
+    "via": "browser",
+    "sample": [
+     "Account Executive - Commercial (Mumbai based)",
+     "Account Executive, Mid-Market"
+    ]
+   },
+   "via": "suggested",
+   "careers_url": "https://careers.zoom.us/",
+   "notes": [],
+   "name": "Zoom"
   },
   {
    "name": "ZoomInfo",
@@ -3067,6 +4662,35 @@
   {
    "name": "Zuora",
    "error": "TaskTimeout: took longer than 210s"
+  },
+  {
+   "source": {
+    "type": "dom",
+    "url": "https://www.careers.zurich.com/search",
+    "found_count": 25,
+    "sample_titles": [
+     "Senior Product Underwriting Manager Casualty (m/w/d)",
+     "Head of Claims Advocacy & Technical (Commercial Insurance)",
+     "Claims Intern",
+     "Working Student Finance Transformation (80%-100%) 12 months",
+     "Head of Business Analysis (m/w/d)"
+    ]
+   },
+   "verify": {
+    "ok": true,
+    "total": 25,
+    "india": 0,
+    "via": "browser",
+    "sample": [
+     "Senior Product Underwriting Manager Casualty (m/w/d)",
+     "Head of Claims Advocacy & Technical (Commercial Insurance)",
+     "Claims Intern"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://www.careers.zurich.com/search",
+   "notes": [],
+   "name": "Zurich Insurance"
   }
  ]
 }
