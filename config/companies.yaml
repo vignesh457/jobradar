@@ -36,14 +36,14 @@
 - name: Rupeek
   hyderabad_office: false
   domain: rupeek.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://rupeek.com/careers
 - name: Avaamo
   hyderabad_office: false
   domain: avaamo.ai
   careers_url: https://avaamo.ai/career
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Mindtickle
   hyderabad_office: false
@@ -65,17 +65,17 @@
   hyderabad_office: false
   domain: smallcase.com
   careers_url: https://app.pyjamahr.com/careers?company=smallcase&company_uuid=2615584222
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: noon
   hyderabad_office: false
   domain: noon.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: ScanPay
   hyderabad_office: false
   domain: scanpay.ai
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Mindbody
   hyderabad_office: false
@@ -88,7 +88,7 @@
   hyderabad_office: false
   domain: goldcast.io
   careers_url: https://www.goldcast.io/company/careers
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Inkle
   hyderabad_office: false
@@ -140,18 +140,18 @@
   hyderabad_office: false
   domain: quickads.ai
   careers_url: https://www.quickads.ai/careers
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: StepOut
   hyderabad_office: false
   domain: stepout.studio
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Powerplay
   hyderabad_office: false
   domain: getpowerplay.in
   careers_url: https://www.freshteam.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_system: freshteam
 - name: Tripadvisor
@@ -257,12 +257,12 @@
   careers_url: https://www.eternal.com/careers/
   researched: true
   note: Eternal group (Zomato/Blinkit/District) hires only through employee referrals; no public job list.
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: GoodScore
   hyderabad_office: false
   domain: goodscore.app
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: CommerceIQ
   hyderabad_office: false
@@ -331,7 +331,7 @@
   hyderabad_office: false
   domain: octave.com
   careers_url: https://career5.successfactors.eu/career?site=&amp;company=intergraphP2&amp;lang=en_US&amp;login_ns=register&amp;career_ns=home&amp;navBarLevel=MY_PROFILE
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_system: successfactors
 - name: Zelis
@@ -346,7 +346,7 @@
 - name: ShopDeck
   hyderabad_office: false
   domain: shopdeck.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://shopdeck.com/?utm_campaign=Invalid%20Web%20Prefix%20for%20Seller&utm_medium=weberror&utm_source=careers.shopdeck.com&utm_content=%7B%22headers%22:%7B%22connection%22:%22upgrade%22,%22host%22:%22careers.shopdeck.com%22,%22x-nginx-proxy%22:%22true%22,%22x-real-ip%22:%2220.246.55.5%22,%22x-forwarded-for%22:%2220.246.55.5%22,%22x-forwarded-proto%22:%22https%22,%22x-wm-forwarded-proto%22:%22https%22,%22user-agent%22:%22Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0.0.0%20Safari/537.36%22,%22accept-encoding%22:%22gzip,%20deflate%22,%22accept%22:%22text/html,application/json;q=0.9,*/*;q=0.8%22,%22accept-language%22:%22en-US,en;q=0.9%22%7D,%22additionalHeaders%22:%7B%22wm_visitor_id%22:%22e86ecaabf5db443d82977a6d842bab34%22,%22wm_lang%22:%22en%22,%22wm_platform%22:%22web%22,%22wm_device_type%22:%22desktop%22,%22wm_seller_website%22:%22careers.shopdeck.com%22,%22wm_viewport%22:%22desktop%22%7D%7D
 - name: Nanonets
@@ -360,7 +360,7 @@
 - name: Country Delight
   hyderabad_office: false
   domain: countrydelight.in
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Wissen Technology
   hyderabad_office: true
@@ -375,7 +375,7 @@
 - name: Kulu
   hyderabad_office: false
   domain: kulu.ai
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://erikkulu.com/
 - name: ixigo
@@ -390,18 +390,18 @@
   domain: pw.live
   note: pw.live/careers returns 404.
   researched: true
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: OLX India
   hyderabad_office: false
   domain: olx.in
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://careers.olx.in/
 - name: Kenyt.AI
   hyderabad_office: false
   domain: kenyt.ai
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://www.kenyt.ai/careers
 - name: Cleartrip
@@ -457,7 +457,7 @@
   careers_url: https://www.indeed.com/careers
   researched: true
   note: indeed.jobs shows a bot check; check manually.
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Oracle
   hyderabad_office: true
@@ -471,12 +471,12 @@
 - name: JobTwine
   hyderabad_office: false
   domain: jobtwine.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Bright Money
   hyderabad_office: false
   domain: brightmoney.co
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://www.brightmoney.co/careers
 - name: PayPal
@@ -498,14 +498,14 @@
 - name: Birla Pivot
   hyderabad_office: false
   domain: birlapivot.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://www.birlapivot.com/careers
 - name: Phronetic AI
   hyderabad_office: false
   domain: phronetic.ai
   careers_url: https://phronetic.keka.com/careers
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_system: keka
 - name: Omnissa
@@ -523,7 +523,7 @@
 - name: GeekyAnts
   hyderabad_office: false
   domain: geekyants.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://geekyants.com/
 - name: Kotak Mahindra Bank
@@ -533,13 +533,13 @@
   domain: kotak.com
   note: moved to kotak.bank.in; careers page not found there.
   researched: true
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://www.kotak.bank.in/error/err.html
 - name: DreamStreet
   hyderabad_office: false
   domain: dreamstreet.in
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Finmo
   hyderabad_office: false
@@ -551,7 +551,7 @@
 - name: Zact
   hyderabad_office: false
   domain: zact.ai
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Habuild
   hyderabad_office: false
@@ -576,7 +576,7 @@
 - name: Gupshup
   hyderabad_office: false
   domain: gupshup.io
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://www.gupshup.ai:443/careers
 - name: Narvar
@@ -590,7 +590,7 @@
 - name: Kissht
   hyderabad_office: false
   domain: kissht.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://www.kissht.com/careers
 - name: GoTo Group
@@ -615,7 +615,7 @@
 - name: Traya
   hyderabad_office: false
   domain: traya.health
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Warner Bros. Discovery
   hyderabad_office: true
@@ -709,7 +709,7 @@
 - name: Wint Wealth
   hyderabad_office: false
   domain: wintwealth.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: NTT Data
   hyderabad_office: true
@@ -727,7 +727,7 @@
 - name: Pixis
   hyderabad_office: false
   domain: pixis.ai
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://pixis.ai/careers/
 - name: JazzX AI
@@ -781,7 +781,7 @@
 - name: Snabbit
   hyderabad_office: false
   domain: snabbit.in
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Hitachi Vantara
   hyderabad_office: true
@@ -838,7 +838,7 @@
 - name: Zenduty
   hyderabad_office: false
   domain: zenduty.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: ModMed India
   hyderabad_office: true
@@ -890,7 +890,7 @@
 - name: Recykal.com
   hyderabad_office: true
   domain: recykal.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Signzy
   hyderabad_office: false
@@ -968,7 +968,7 @@
 - name: Obvitree
   hyderabad_office: false
   domain: obvitree.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Tide
   hyderabad_office: true
@@ -1074,7 +1074,7 @@
 - name: Draup
   hyderabad_office: true
   domain: draup.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Pragmatyc
   hyderabad_office: false
@@ -1190,7 +1190,7 @@
 - name: ClairLabs
   hyderabad_office: false
   domain: clairlabs.ai
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://clairlabs.ai/careers
 - name: Progress
@@ -1333,7 +1333,7 @@
 - name: Clazar
   hyderabad_office: false
   domain: clazar.io
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: PhonePe
   hyderabad_office: true
@@ -1370,7 +1370,7 @@
 - name: Mitti Labs
   hyderabad_office: false
   domain: mittilabs.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://daaz.com/lander/?name=mittilabs.com
 - name: Springworks
@@ -1442,7 +1442,7 @@
 - name: Prosperr.io
   hyderabad_office: false
   domain: prosperr.io
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Komodo Health
   hyderabad_office: false
@@ -1458,7 +1458,7 @@
   hyderabad_office: false
   domain: beacon.li
   careers_url: https://www.beacon.li/careers
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: GlobalLogic
   hyderabad_office: true
@@ -1500,7 +1500,7 @@
 - name: IndiQube
   hyderabad_office: true
   domain: indiqube.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Treebo Hospitality Ventures
   hyderabad_office: false
@@ -1543,12 +1543,12 @@
 - name: NEWME
   hyderabad_office: false
   domain: newme.asia
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Arkahub
   hyderabad_office: false
   domain: arkahub.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: MeltPlan
   hyderabad_office: false
@@ -1623,7 +1623,7 @@
 - name: Algoquant
   hyderabad_office: false
   domain: algoquant.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: ConverzAI
   hyderabad_office: false
@@ -1678,12 +1678,12 @@
   hyderabad_office: true
   domain: runo.in
   careers_url: https://runo.ai/
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Riva Money
   hyderabad_office: false
   domain: rivamoney.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: GoKwik
   hyderabad_office: false
@@ -1710,7 +1710,7 @@
   hyderabad_office: false
   domain: quadeye.com
   careers_url: https://www.quadeye.com/jobs
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Planview
   hyderabad_office: true
@@ -1800,12 +1800,12 @@
 - name: VIRGIO
   hyderabad_office: false
   domain: virgio.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Circles
   hyderabad_office: false
   domain: circles.life
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Cisco
   hyderabad_office: true
@@ -1820,7 +1820,7 @@
 - name: Hakimo
   hyderabad_office: false
   domain: hakimo.ai
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://www.hakimo.ai/careers
 - name: Compass
@@ -1860,7 +1860,7 @@
   domain: sensehq.com
   careers_url: https://careers.sensehq.com/
   researched: true
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: HighLevel
   hyderabad_office: false
@@ -1885,7 +1885,7 @@
 - name: Whatfix
   hyderabad_office: false
   domain: whatfix.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://whatfix.com/careers/
 - name: Matillion
@@ -1902,7 +1902,7 @@
   hyderabad_office: false
   domain: flexmoney.in
   careers_url: https://www.flexmoney.in/careers
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Storable India
   hyderabad_office: true
@@ -1918,7 +1918,7 @@
   hyderabad_office: false
   domain: lightmetrics.co
   careers_url: https://www.lightmetrics.ai/company/careers
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Broadridge India
   hyderabad_office: true
@@ -1931,7 +1931,7 @@
 - name: Coschool
   hyderabad_office: false
   domain: coschool.ai
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://www.coschool.ai/careers
 - name: Accordion India
@@ -2042,7 +2042,7 @@
   domain: chargebee.com
   careers_url: https://www.linkedin.com/company/chargebee/jobs/
   researched: true
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Loop
   hyderabad_office: false
@@ -2057,7 +2057,7 @@
 - name: Emiza Inc.
   hyderabad_office: false
   domain: emiza.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Ather Energy
   hyderabad_office: false
@@ -2073,7 +2073,7 @@
 - name: IndiGo (InterGlobe Aviation Ltd)
   hyderabad_office: false
   domain: goindigo.in
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://careers.goindigo.in/
 - name: NoBroker.com
@@ -2159,7 +2159,7 @@
   domain: zaggle.in
   careers_url: https://www.zaggle.in/careers
   researched: true
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Publicis Sapient
   hyderabad_office: true
@@ -2193,7 +2193,7 @@
 - name: Mojro
   hyderabad_office: false
   domain: mojro.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: interface.ai
   hyderabad_office: false
@@ -2248,12 +2248,12 @@
 - name: Stable Money
   hyderabad_office: false
   domain: stablemoney.in
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Scapia
   hyderabad_office: false
   domain: scapia.cards
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://www.scapia.cards/careers
 - name: Chubb
@@ -2316,7 +2316,7 @@
   careers_url: https://careers.nykaa.com/
   careers_url_manual: true
   researched: true
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Commvault
   hyderabad_office: true
@@ -2588,7 +2588,7 @@
 - name: ALLEN Digital
   hyderabad_office: true
   domain: allen.in
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://www.allen.in/careers
 - name: Arctic Wolf
@@ -2606,7 +2606,7 @@
 - name: Sprinto
   hyderabad_office: false
   domain: sprinto.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://www.sprinto.com/careers
 - name: Pocket FM
@@ -2634,7 +2634,7 @@
 - name: Tesco
   hyderabad_office: false
   domain: tesco.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://careers.tesco.com/en_GB/careers
 - name: Zscaler
@@ -2649,7 +2649,7 @@
 - name: Wishlink
   hyderabad_office: false
   domain: wishlink.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://www.wishlink.com/careers
 - name: slice
@@ -2766,7 +2766,7 @@
     host: procore.wd1.myworkdayjobs.com
     tenant: procore
     site: External
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://careers.procore.com/
 - name: Samsung R&D Institute India
@@ -2860,7 +2860,7 @@
 - name: NatWest Group
   hyderabad_office: false
   domain: natwestgroup.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://jobs.natwestgroup.com/
 - name: Eightfold
@@ -2894,7 +2894,7 @@
   careers_url: https://www.eternal.com/careers/
   researched: true
   note: Eternal group (Zomato/Blinkit/District) hires only through employee referrals; no public job list.
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Grab
   hyderabad_office: false
@@ -2926,7 +2926,7 @@
 - name: Redpin
   hyderabad_office: false
   domain: redpin.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Capillary Technologies
   hyderabad_office: true
@@ -2966,7 +2966,7 @@
 - name: Cohesity
   hyderabad_office: false
   domain: cohesity.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://careers.cohesity.com/
 - name: Morgan Stanley
@@ -2997,7 +2997,7 @@
 - name: super.money
   hyderabad_office: false
   domain: super.money
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Harness
   hyderabad_office: false
@@ -3116,7 +3116,7 @@
 - name: TechMojo Solutions
   hyderabad_office: true
   domain: techmojo.in
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://techmojo.com/company/careers/
 - name: State Street
@@ -3239,7 +3239,7 @@
 - name: Navi
   hyderabad_office: false
   domain: navi.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://navi.com:443/careers
 - name: AVEVA
@@ -3258,7 +3258,7 @@
 - name: Media.net
   hyderabad_office: false
   domain: media.net
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://careers.media.net/
 - name: Acko
@@ -3336,7 +3336,7 @@
 - name: Atomicwork
   hyderabad_office: false
   domain: atomicwork.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://www.atomicwork.com/company/careers
 - name: Dezerv
@@ -3401,7 +3401,7 @@
   domain: infoedge.in
   note: infoedge.in/careers returns 404; check manually.
   researched: true
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://careers.infoedge.com/
 - name: Postman
@@ -3498,7 +3498,7 @@
   careers_url: https://www.eternal.com/careers/
   researched: true
   note: Eternal group (Zomato/Blinkit/District) hires only through employee referrals; no public job list.
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Siemens EDA (Siemens Digital Industries Software)
   hyderabad_office: true
@@ -3709,7 +3709,7 @@
     host: wayfair.wd1.myworkdayjobs.com
     tenant: wayfair
     site: Wayfair_Careers
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Gap Inc.
   hyderabad_office: true
@@ -3735,7 +3735,7 @@
 - name: CoinDCX
   hyderabad_office: false
   domain: coindcx.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://coindcx.com/about-us
 - name: Nike
@@ -3821,12 +3821,26 @@
   domain: dream11.com
   careers_url: https://www.dreamsports.group/lifeatdreamsports
   researched: true
-  checked: '2026-12-13'
-  status: not_found
+  checked: '2026-12-20'
+  status: found
+  source:
+    type: api
+    url: https://www.dreamsports.group/api/public/page/careers
+    method: GET
+    items_path:
+    - testimonials
+    fields:
+      title: designation
+      id: id
+      posted: created_at
+      desc: content
+    headers:
+      accept: application/json, text/plain, */*
+    page_url: https://www.dreamsports.group/lifeatdreamsports
 - name: CoinSwitch
   hyderabad_office: false
   domain: coinswitch.co
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Capgemini
   hyderabad_office: true
@@ -3910,7 +3924,7 @@
   domain: confluent.io
   careers_url: https://www.ibm.com/careers/search?q=confluent
   researched: true
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Adobe
   hyderabad_office: false
@@ -3923,7 +3937,7 @@
 - name: Namma Yatri
   hyderabad_office: false
   domain: nammayatri.in
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Autodesk
   hyderabad_office: false
@@ -4077,7 +4091,7 @@
   hyderabad_office: false
   domain: juspay.in
   careers_url: https://juspay.io/careers
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
 - name: Intuit
   hyderabad_office: false
@@ -4227,7 +4241,7 @@
 - name: CleverTap
   hyderabad_office: false
   domain: clevertap.com
-  checked: '2026-12-13'
+  checked: '2026-12-20'
   status: not_found
   careers_url: https://clevertap.com/careers/
 - name: HSBC
@@ -4370,7 +4384,7 @@
     host: cibc.wd3.myworkdayjobs.com
     tenant: cibc
     site: search
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: SEI
   hyderabad_office: true
@@ -4388,15 +4402,22 @@
 - name: Nationwide
   hyderabad_office: true
   domain: nationwide.com
-  careers_url: https://www.nationwide.com/personal/about-us/careers/
+  careers_url: https://careers.nationwide.com/
   group: GCC
   try:
   - type: workday
     host: nationwide.wd1.myworkdayjobs.com
     tenant: nationwide
     site: Nationwide_Career
-  checked: '2026-12-17'
-  status: not_found
+  checked: '2026-12-20'
+  status: found
+  source:
+    type: workday
+    host: nationwide.wd1.myworkdayjobs.com
+    tenant: nationwide
+    site: Nationwide_Career
+    found_on: https://careers.nationwide.com/
+    browser: true
 - name: Western Union
   hyderabad_office: true
   domain: westernunion.com
@@ -4419,15 +4440,23 @@
 - name: Voya India
   hyderabad_office: true
   domain: voya.com
-  careers_url: https://www.voya.com/page/careers
+  careers_url: https://godirect.wd5.myworkdayjobs.com/voya_jobs
   group: GCC
-  checked: '2026-12-17'
+  checked: '2026-12-20'
+  source:
+    type: workday
+    host: godirect.wd5.myworkdayjobs.com
+    tenant: godirect
+    site: voya_jobs
+    found_on: https://godirect.wd5.myworkdayjobs.com/voya_jobs
+    browser: true
+  status: found
 - name: MetLife
   hyderabad_office: true
   domain: metlife.com
-  careers_url: https://metlife.avature.net/eventlisting
+  careers_url: https://metlife.avature.net/en_US/eventlisting
   group: GCC
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
   careers_system: avature
 - name: Swiss Re
@@ -4490,7 +4519,7 @@
     host: novartis.wd3.myworkdayjobs.com
     tenant: novartis
     site: Novartis_Careers
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Sanofi
   hyderabad_office: true
@@ -4536,7 +4565,7 @@
     host: amgen.wd1.myworkdayjobs.com
     tenant: amgen
     site: Careers
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Medtronic
   hyderabad_office: true
@@ -4548,7 +4577,14 @@
     host: medtronic.wd1.myworkdayjobs.com
     tenant: medtronic
     site: MedtronicCareers
-  checked: '2026-12-17'
+  checked: '2026-12-20'
+  source:
+    type: workday
+    host: medtronic.wd1.myworkdayjobs.com
+    tenant: medtronic
+    site: MedtronicCareers
+    found_on: suggested
+  status: found
 - name: Carelon Global Solutions
   hyderabad_office: true
   domain: carelon.com
@@ -4559,8 +4595,15 @@
     host: elevancehealth.wd1.myworkdayjobs.com
     tenant: elevancehealth
     site: ANT
-  checked: '2026-12-17'
-  status: not_found
+  checked: '2026-12-20'
+  status: found
+  source:
+    type: workday
+    host: elevancehealth.wd1.myworkdayjobs.com
+    tenant: elevancehealth
+    site: ANT
+    found_on: https://careers.elevancehealth.com/
+    browser: true
 - name: Zoetis
   hyderabad_office: true
   domain: zoetis.com
@@ -4602,7 +4645,7 @@
   domain: cotiviti.com
   careers_url: https://careers-cotiviti.icims.com
   group: GCC
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
   careers_system: icims
 - name: IQVIA
@@ -4652,7 +4695,7 @@
   domain: mcdonalds.com
   careers_url: https://careers.mcdonalds.com/
   group: GCC
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Costco
   hyderabad_office: true
@@ -4762,14 +4805,14 @@
   domain: pega.com
   careers_url: https://www.pega.com/about/careers
   group: GCC
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: SS&C Technologies
   hyderabad_office: true
   domain: ssctech.com
   careers_url: https://www.ssctech.com/careers
   group: GCC
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Broadcom
   hyderabad_office: true
@@ -4873,8 +4916,14 @@
     host: analogdevices.wd1.myworkdayjobs.com
     tenant: analogdevices
     site: External
-  checked: '2026-12-17'
-  status: not_found
+  checked: '2026-12-20'
+  status: found
+  source:
+    type: workday
+    host: analogdevices.wd1.myworkdayjobs.com
+    tenant: analogdevices
+    site: External
+    found_on: suggested
 - name: Applied Materials
   hyderabad_office: true
   domain: appliedmaterials.com
@@ -4897,7 +4946,7 @@
   domain: silabs.com
   careers_url: https://www.silabs.com/about-us/careers
   group: GCC
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Astera Labs
   hyderabad_office: true
@@ -4920,7 +4969,7 @@
     host: akamai.wd1.myworkdayjobs.com
     tenant: akamai
     site: akamai_careers
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Zoom
   hyderabad_office: true
@@ -4969,7 +5018,7 @@
   domain: vertafore.com
   careers_url: https://www.vertafore.com/about/join-our-team
   group: GCC
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Nasuni
   hyderabad_office: true
@@ -5051,7 +5100,7 @@
   domain: zf.com
   careers_url: https://career5.successfactors.eu
   group: GCC
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
   careers_system: successfactors
 - name: TechnipFMC
@@ -5126,14 +5175,14 @@
   domain: valuemomentum.com
   careers_url: https://www.valuemomentum.com/careers/
   group: product company
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Loyalty Juggernaut
   hyderabad_office: true
   domain: lji.io
   careers_url: https://www.lji.io/careers
   group: product company
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: SplashBI
   hyderabad_office: true
@@ -5151,14 +5200,14 @@
   domain: innovapptive.com
   careers_url: https://www.innovapptive.com/company/careers
   group: product company
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: KFin Technologies
   hyderabad_office: true
   domain: kfintech.com
   careers_url: https://www.kfintech.com/careers/
   group: product company
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Thoughtworks
   hyderabad_office: true
@@ -5188,7 +5237,7 @@
   domain: getswipe.in
   careers_url: https://careers.getswipe.in/
   group: startup
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: eKincare
   hyderabad_office: true
@@ -5217,7 +5266,7 @@
   domain: infinitylearn.com
   careers_url: https://infinitylearn.com/careers
   group: startup
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Bhanzu
   hyderabad_office: true
@@ -5256,7 +5305,7 @@
   domain: dhruvaspace.com
   careers_url: https://www.dhruvaspace.com/careers
   group: startup
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Zen Technologies
   hyderabad_office: true
@@ -5293,7 +5342,7 @@
   domain: freshbus.com
   careers_url: https://www.freshbus.com/careers
   group: startup
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Wipro
   hyderabad_office: true
@@ -5310,28 +5359,28 @@
   domain: techmahindra.com
   careers_url: https://careers.techmahindra.com/
   group: IT services
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: CGI
   hyderabad_office: true
   domain: cgi.com
   careers_url: https://www.cgi.com/en/careers
   group: IT services
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Virtusa
   hyderabad_office: true
   domain: virtusa.com
   careers_url: https://www.virtusa.com/careers
   group: IT services
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: Cyient
   hyderabad_office: true
   domain: cyient.com
   careers_url: https://www.cyient.com/careers
   group: IT services
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   status: not_found
 - name: KPMG India
   hyderabad_office: true

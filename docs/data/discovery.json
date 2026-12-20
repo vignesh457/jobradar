@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T06:59:01+00:00",
- "tracked": 390,
+ "generated_at": "2026-12-20T09:08:21+00:00",
+ "tracked": 396,
  "total": 510,
  "results": [
   {
@@ -165,12 +165,27 @@
    "name": "Amgen"
   },
   {
-   "source": null,
-   "unsupported": null,
-   "careers_url": null,
-   "notes": [
-    "suggested workday didn't work: TimeoutError: time budget for this company used up"
-   ],
+   "source": {
+    "type": "workday",
+    "host": "analogdevices.wd1.myworkdayjobs.com",
+    "tenant": "analogdevices",
+    "site": "External",
+    "found_on": "suggested"
+   },
+   "verify": {
+    "ok": true,
+    "total": 65,
+    "india": 65,
+    "via": "browser",
+    "sample": [
+     "Embedded Intern",
+     "Senior Analyst",
+     "Director, Digital Design Engineering"
+    ]
+   },
+   "via": "suggested",
+   "careers_url": "https://www.analog.com/en/about-adi/careers.html",
+   "notes": [],
    "name": "Analog Devices"
   },
   {
@@ -398,12 +413,29 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
-   "source": null,
-   "unsupported": null,
+   "source": {
+    "type": "workday",
+    "host": "elevancehealth.wd1.myworkdayjobs.com",
+    "tenant": "elevancehealth",
+    "site": "ANT",
+    "found_on": "https://careers.elevancehealth.com/",
+    "browser": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 160,
+    "india": 0,
+    "via": "browser",
+    "sample": [
+     "SCA Provider Enrollment Representative I",
+     "Nurse Case Manager lI",
+     "Subrogation Examiner"
+    ]
+   },
+   "via": "careers page",
    "careers_url": "https://careers.elevancehealth.com/",
    "notes": [
-    "suggested workday didn't work: TimeoutError: time budget for this company used up",
-    "workday found but failed: TimeoutError: time budget for this company used up"
+    "suggested workday didn't work: TimeoutError: time budget for this company used up"
    ],
    "name": "Carelon Global Solutions"
   },
@@ -1107,12 +1139,46 @@
    "name": "Draup"
   },
   {
-   "source": null,
-   "unsupported": null,
+   "source": {
+    "type": "api",
+    "url": "https://www.dreamsports.group/api/public/page/careers",
+    "method": "GET",
+    "items_path": [
+     "testimonials"
+    ],
+    "fields": {
+     "title": "designation",
+     "id": "id",
+     "posted": "created_at",
+     "desc": "content"
+    },
+    "headers": {
+     "accept": "application/json, text/plain, */*"
+    },
+    "page_url": "https://www.dreamsports.group/lifeatdreamsports",
+    "sample_titles": [
+     "Vice President - Product Design, FanCode [testing]",
+     "Senior Manager - Sales, DreamSetGo",
+     "Vice President - Strategy & Partnerships, FanCode",
+     "Senior Audio Designer, Dream Cricket",
+     "AVP - Product, DreamSetGo"
+    ],
+    "found_count": 6
+   },
+   "verify": {
+    "ok": true,
+    "total": 6,
+    "india": 0,
+    "via": "http",
+    "sample": [
+     "Vice President - Product Design, FanCode [testing]",
+     "Senior Manager - Sales, DreamSetGo",
+     "Vice President - Strategy & Partnerships, FanCode"
+    ]
+   },
+   "via": "browser",
    "careers_url": "https://www.dreamsports.group/lifeatdreamsports",
-   "notes": [
-    "lever found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at U"
-   ],
+   "notes": [],
    "name": "Dream11"
   },
   {
@@ -2368,8 +2434,28 @@
    "name": "Media.net"
   },
   {
-   "name": "Medtronic",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": {
+    "type": "workday",
+    "host": "medtronic.wd1.myworkdayjobs.com",
+    "tenant": "medtronic",
+    "site": "MedtronicCareers",
+    "found_on": "suggested"
+   },
+   "verify": {
+    "ok": true,
+    "total": 70,
+    "india": 70,
+    "via": "browser",
+    "sample": [
+     "Remote Sales Representative I - Virtual Engagement Solutions",
+     "IT Developer",
+     "Area Manager - Coronary Vascular - Madurai"
+    ]
+   },
+   "via": "suggested",
+   "careers_url": "https://jobs.medtronic.com/",
+   "notes": [],
+   "name": "Medtronic"
   },
   {
    "name": "MeltPlan",
@@ -2379,10 +2465,10 @@
    "source": null,
    "unsupported": {
     "type": "unsupported:avature",
-    "careers_url": "https://metlife.avature.net/eventlisting",
-    "found_on": "https://www.metlifecareers.com/en_US/ml"
+    "careers_url": "https://metlife.avature.net/en_US/eventlisting",
+    "found_on": "https://metlife.avature.net/en_US/eventlisting"
    },
-   "careers_url": "https://metlife.avature.net/eventlisting",
+   "careers_url": "https://metlife.avature.net/en_US/eventlisting",
    "notes": [],
    "name": "MetLife"
   },
@@ -2591,12 +2677,29 @@
    "error": "TaskTimeout: took longer than 210s"
   },
   {
-   "source": null,
-   "unsupported": null,
-   "careers_url": "https://www.nationwide.com/personal/about-us/careers/",
+   "source": {
+    "type": "workday",
+    "host": "nationwide.wd1.myworkdayjobs.com",
+    "tenant": "nationwide",
+    "site": "Nationwide_Career",
+    "found_on": "https://careers.nationwide.com/",
+    "browser": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 133,
+    "india": 0,
+    "via": "browser",
+    "sample": [
+     "Contract Underwriter (Underwriter I)",
+     "Counsel - Corporate Real Estate and Nationwide Realty Investors",
+     "Specialist, Technology Engineer (Enterprise Release Specialist)"
+    ]
+   },
+   "via": "careers page",
+   "careers_url": "https://careers.nationwide.com/",
    "notes": [
-    "suggested workday didn't work: TimeoutError: time budget for this company used up",
-    "workday found but failed: TimeoutError: time budget for this company used up"
+    "suggested workday didn't work: TimeoutError: time budget for this company used up"
    ],
    "name": "Nationwide"
   },
@@ -2653,8 +2756,7 @@
    "unsupported": null,
    "careers_url": "https://www.novartis.com/careers/career-search",
    "notes": [
-    "suggested workday didn't work: TimeoutError: time budget for this company used up",
-    "workday found but failed: TimeoutError: time budget for this company used up"
+    "suggested workday didn't work: TimeoutError: time budget for this company used up"
    ],
    "name": "Novartis"
   },
@@ -4303,8 +4405,31 @@
    "name": "Virtusa"
   },
   {
-   "name": "Voya India",
-   "error": "TaskTimeout: took longer than 210s"
+   "source": {
+    "type": "workday",
+    "host": "godirect.wd5.myworkdayjobs.com",
+    "tenant": "godirect",
+    "site": "voya_jobs",
+    "found_on": "https://godirect.wd5.myworkdayjobs.com/voya_jobs",
+    "browser": true
+   },
+   "verify": {
+    "ok": true,
+    "total": 131,
+    "india": 0,
+    "via": "browser",
+    "sample": [
+     "Account Consolidation Representative",
+     "Business Analyst, Investment Data",
+     "Senior Communications Consultant- Participant Engagement"
+    ]
+   },
+   "via": "browser",
+   "careers_url": "https://godirect.wd5.myworkdayjobs.com/voya_jobs",
+   "notes": [
+    "workday found but failed: TimeoutError: time budget for this company used up"
+   ],
+   "name": "Voya India"
   },
   {
    "source": null,
