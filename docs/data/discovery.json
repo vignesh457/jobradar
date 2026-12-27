@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T09:08:21+00:00",
- "tracked": 396,
+ "generated_at": "2026-12-27T09:47:38+00:00",
+ "tracked": 397,
  "total": 510,
  "results": [
   {
@@ -155,13 +155,27 @@
    "name": "Ameriprise Financial"
   },
   {
-   "source": null,
-   "unsupported": null,
+   "source": {
+    "type": "workday",
+    "host": "amgen.wd1.myworkdayjobs.com",
+    "tenant": "amgen",
+    "site": "Careers",
+    "found_on": "suggested"
+   },
+   "verify": {
+    "ok": true,
+    "total": 140,
+    "india": 140,
+    "via": "browser",
+    "sample": [
+     "Data Science Senior Manager \u2013 Computational Chemistry",
+     "Data Science Senior Manager \u2013 Computational Chemistry",
+     "Data Scientist \u2013 Computational Chemistry"
+    ]
+   },
+   "via": "suggested",
    "careers_url": "https://careers.amgen.com/en",
-   "notes": [
-    "suggested workday didn't work: TimeoutError: time budget for this company used up",
-    "eightfold found but failed: Error: Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30), <anonymous>:4:31)\n    at UtilityScript.evaluate (<anonymous>:384:18)\n    at U"
-   ],
+   "notes": [],
    "name": "Amgen"
   },
   {
@@ -2756,7 +2770,7 @@
    "unsupported": null,
    "careers_url": "https://www.novartis.com/careers/career-search",
    "notes": [
-    "suggested workday didn't work: TimeoutError: time budget for this company used up"
+    "suggested workday didn't work: Blocked: HTTP 429 from https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs"
    ],
    "name": "Novartis"
   },
@@ -3714,7 +3728,7 @@
   {
    "source": null,
    "unsupported": null,
-   "careers_url": null,
+   "careers_url": "https://stablemoney.in/careers",
    "notes": [],
    "name": "Stable Money"
   },
